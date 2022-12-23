@@ -1,3 +1,7 @@
+variables:
+  URL: 'https://pcom.pages.upb.ro'
+  BASE_URL: '/pcom/'
+
 pages:
   stage: deploy
   script:
@@ -10,4 +14,4 @@ pages:
     paths:
     - public
   only:
-  - master
+  - main
