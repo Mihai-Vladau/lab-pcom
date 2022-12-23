@@ -1,4 +1,4 @@
-# mdbook Pages template
+# Laboratorul 01 - Networking warmup
 
 <!-- toc -->
 
