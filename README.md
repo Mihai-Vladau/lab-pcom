@@ -1,38 +1,31 @@
-# mdbook Pages template
+# Text for the PCom labs
 
-An mdbook template for GitLab pages. This template automatically builds your mdbook with CI/CD using the following `.gitlab-ci.yml`:
+## How to use
+
+We use Markdown for the lab text. We use pull requests to update the content. The `main` branch is automatically published at the following address: https://protocoale-de-comunicatie.pages.upb.ro/pcom-labs
+
+### Directly (easies)
+
+We can edit the contents directly from the browser by using the GitLab IDE. The content for each lab is in the `src` folder. For example,
+to edit the first lab, we can go the the [lab's text](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-labs/-/blob/main/src/chapter_1.md),
+click on the `Open in Web IDE` button and edit the markdown.
+
+### Locally (hardest)
+
+You have to install [mdbook](https://github.com/rust-lang/mdBook). The easiest way is to use cargo:
+
+We install rust:
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+And then we install mdbook
+```
+cargo install mdbook
+```
+
+And finally in the source folder
 
 ```
-pages:
-  stage: deploy
-  script:
-  - wget https://github.com/badboy/mdbook-toc/releases/download/0.2.4/mdbook-toc-0.2.4-x86_64-unknown-linux-gnu.tar.gz
-  - wget https://github.com/rust-lang/mdBook/releases/download/v0.3.7/mdbook-v0.3.7-x86_64-unknown-linux-gnu.tar.gz
-  - tar xvzf mdbook-v0.3.7-x86_64-unknown-linux-gnu.tar.gz
-  - tar xvzf mdbook-toc-0.2.4-x86_64-unknown-linux-gnu.tar.gz
-  - ./mdbook build
-  artifacts:
-    paths:
-    - public
-  only:
-  - master
+mdbook serve
 ```
-
-## Features
-
-### mdbook-toc
-
-This template comes with `mdbook-toc`. That means you can insert `<!-- toc -->` into your pages to generate a table of contents.
-
-### kdb-Element Style
-
-A custom.css file for styled `<kdb>` elements to display keyboard inputs like <kbd>Ctrl</kbd> + <kbd>C</kbd> from the [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd).
-
-## Links
-
-More Information:
-
-- [https://yethiel.gitlab.io/post/mdbook-with-gitlab-ci-cd/](https://yethiel.gitlab.io/post/mdbook-with-gitlab-ci-cd/)
-- [https://gitlab.com/yethiel/pages-mdbook](https://gitlab.com/yethiel/pages-mdbook)
-
-
