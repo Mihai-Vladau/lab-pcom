@@ -1,6 +1,4 @@
-variables:
-  URL: 'https://pcom.pages.upb.ro'
-  BASE_URL: '/pcom/'
+image: ubuntu:jammy
 
 pages:
   stage: deploy
