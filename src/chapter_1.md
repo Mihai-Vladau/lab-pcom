@@ -1,7 +1,5 @@
 # Laboratorul 01 - Networking warmup
 
-<!-- toc -->
-
 ## Lectură laborator
 
 De citit înainte de laborator:
