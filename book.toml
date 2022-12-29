@@ -9,7 +9,8 @@ title = "Laboratoare Protocoale de Comunicatii"
 build-dir = "public"
 
 [output.html]
-additional-css = ["./assets/custom.css"]
+additional-css = ["./assets/custom.css", "tabbed-code-blocks.css"]
+additional-js = ["tabbed-code-blocks.js"]
 
 [preprocessor.toc]
 command = "./mdbook-toc"

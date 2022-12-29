@@ -218,7 +218,9 @@ programul de mai jos, care copiază fișierul ”sursă” în fișierul
 ”destinație”. Urmăriți comentările pentru a înțelege mai bine
 funcționalitatea.
 
-```C
+<div class="tabbed-blocks">
+
+```cpp
 #include <unistd.h> /* pentru open(), exit() */
 #include <fcntl.h> /* O_RDWR */
 #include <stdio.h> /* perror() */
@@ -285,6 +287,11 @@ int main(void)
     return 0;
 }
 ```
+```rust
+fn test() -> ! {
+}
+```
+</div>
 
 ### Exerciții
 
