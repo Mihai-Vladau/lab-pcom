@@ -2,12 +2,12 @@
 
 ## How to use
 
-We use Markdown for the lab text. We use pull requests to update the content. The `main` branch is automatically published at the following address: https://protocoale-de-comunicatie.pages.upb.ro/pcom-labs
+We use Markdown for the lab text. We use pull requests to update the content. The `main` branch is automatically published at the following address: https://pcom.pages.upb.ro/labs/
 
 ### Directly (easies)
 
 We can edit the contents directly from the browser by using the GitLab IDE. The content for each lab is in the `src` folder. For example,
-to edit the first lab, we can go the the [lab's text](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-labs/-/blob/main/src/chapter_1.md),
+to edit the first lab, we can go the the [lab's text](https://gitlab.cs.pub.ro/pcom/labs/-/blob/main/src/chapter_1.md),
 click on the `Open in Web IDE` button and edit the markdown.
 
 ### Locally (hardest)
