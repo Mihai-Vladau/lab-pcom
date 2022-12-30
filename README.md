@@ -7,7 +7,7 @@ We use Markdown for the lab text. We use pull requests to update the content. Th
 ### Directly (easies)
 
 We can edit the contents directly from the browser by using the GitLab IDE. The content for each lab is in the `src` folder. For example,
-to edit the first lab, we can go the the [lab's text](https://gitlab.cs.pub.ro/pcom/labs/-/blob/main/src/chapter_1.md),
+to edit the first lab, we can go to any of the [lab's markdown files](https://gitlab.cs.pub.ro/pcom/labs/-/blob/main/src/lab1/about.md),
 click on the `Open in Web IDE` button and edit the markdown.
 
 ### Locally (hardest)
