@@ -15,3 +15,7 @@ additional-js = ["tabbed-code-blocks.js"]
 [preprocessor.toc]
 command = "./mdbook-toc"
 renderer = ["html"]
+
+[output.html.fold]
+enable = true
+level = 0
