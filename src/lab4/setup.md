@@ -11,6 +11,12 @@ sudo apt install mininet openvswitch-testcontroller tshark python3-click python3
 sudo pip3 install mininet
 ```
 
+Pentru a avea un font mai mare in terminalele deschise de mininet:
+
+```
+echo "xterm*font: *-fixed-*-*-*-18-*" >> ~/.Xresources 
+xrdb -merge ~/.Xresources
+```
 
 ---
 **NOTE**
