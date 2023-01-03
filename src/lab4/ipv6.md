@@ -1,0 +1,58 @@
+# IPv6 (optional)
+
+Header IPv6
+
+    +----+---------------+---------------+---------------+---------------+
+    |Word|       1       |       2       |       3       |       4       |
+    +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    |Byte|0|1|2|3|4|5|6|7|8|9|0|1|2|3|4|5|6|7|8|9|0|1|2|3|4|5|6|7|8|9|0|1|
+    +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    |   0|Version| Traffic Class |           Flow Label                  |
+    +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    |   4|         Payload Length        |  Next Header  |   Hop Limit   |
+    +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    |   8|                                                               |
+    +----+                                                               +
+    |  12|                                                               |
+    +----+                         Source Address                        +
+    |  16|                                                               |
+    +----+                                                               +
+    |  20|                                                               |
+    +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    |  24|                                                               |
+    +----+                                                               +
+    |  28|                                                               |
+    +----+                      Destination Address                      +
+    |  32|                                                               |
+    +----+                                                               +
+    |  36|                                                               |
+    +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+In cadrul laboratorului puteti folosi urmatoarea structura pentru un
+pachet IPv6.
+
+``` C
+struct ip6_hdr
+  {
+    union
+      {
+        struct ip6_hdrctl
+          {
+            uint32_t ip6_un1_flow;   /* 4 bits version, 8 bits TC,
+                                        20 bits flow-ID */
+            uint16_t ip6_un1_plen;   /* payload length */
+            uint8_t  ip6_un1_nxt;    /* next header */
+            uint8_t  ip6_un1_hlim;   /* hop limit */
+          } ip6_un1;
+        uint8_t ip6_un2_vfc;       /* 4 bits version, top 4 bits tclass */
+      } ip6_ctlun;
+    struct in6_addr ip6_src;      /* source address */
+    struct in6_addr ip6_dst;      /* destination address */
+  };
+```
+---
+**Note**
+
+`struct ip6_hdr` poate fi gasit in `<netinet/ip6.h>`.
+
+---
