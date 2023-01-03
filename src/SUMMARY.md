@@ -30,9 +30,37 @@
 - [Exercitii](lab2/exercises.md)
 
 # 03. Detectia și corectarea erorilor
+----
 
 - [Lectură laborator](lab3/lecture.md)
 - [Detectarea și corectarea erorilor de transmisie](lab3/error_detection.md)
 - [Sume de control](lab3/checksum.md)
 - [Coduri corectoare de erori](lab3/error_correction.md)
 - [Exercitii](lab3/exercises.md)
+
+# 04. Forwarding
+----
+
+# 05. Mininet. ICMP
+----
+
+# 06. Sockets I. Protocolul UDP
+----
+
+# 07. Sockets II. Protocolul TCP
+----
+
+# 08. Sockets III. Multiplexare I/O
+----
+
+# 09. TBD.
+----
+
+# 10. Protocolul HTTP
+----
+
+# 11. DNS & E-mail
+----
+
+# 12. Transport Layer Security (TLS)
+----
