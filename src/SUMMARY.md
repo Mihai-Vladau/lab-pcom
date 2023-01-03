@@ -61,7 +61,24 @@
 
 # 06. Sockets I. Protocolul UDP
 ----
-
+- [Lectură laborator](lab6/lecture.md)
+- [Setup](lab6/setup.md)
+- [Nivelul Transport](lab6/transport.md)
+  - [Porturi](lab6/ports.md)
+- [Protocolul UDP](lab6/udp.md)
+  - [Header UDP](lab6/udp_header.md)
+- [Transport reliable peste UDP](lab6/reliable_udp.md)
+- [Sockets](lab6/sockets.md)
+  - [Comunicare client-server UNIX](lab6/client_serv.md)
+  - [socket()](lab6/create_socket.md)
+  - [bind()](lab6/bind.md)
+  - [struct sockaddr_in](lab6/sockaddr.md)
+  - [recvfrom()/ sendto()](lab6/recv.md)
+  - [close()/ shutdown()](lab6/close.md)
+- [Sockets in alte limbaje](lab6/beyond.md)
+- [Exercitii](lab6/exercises.md)
+- [Extra](lab6/extra.md)
+  
 # 07. Sockets II. Protocolul TCP
 ----
 
