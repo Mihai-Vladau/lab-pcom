@@ -2,7 +2,7 @@
 
 [Laboratoare PCom 🌐](labs.md)
 
-# Laboratorul 01 - Networking warmup
+# 01. Networking warmup
 ----
 
 - [Lectură laborator](lab1/lecture.md)
@@ -18,7 +18,7 @@
   - [Apeluri de sistem pentru operații cu fișiere](lab1/files.md)
 - [Exerciții](lab1/exercises.md)
 
-# Laboratorul 02 - Datalink. Framing.
+# 02. Datalink. Framing
 ----
 
 - [Lectură laborator](lab2/lecture.md)
@@ -28,3 +28,11 @@
   - [Metrici](lab2/metrics.md)
 - [Character (byte) stuffing în practică](lab2/practical_bit_stuffing.md)
 - [Exercitii](lab2/exercises.md)
+
+# 03. Detectia și corectarea erorilor
+
+- [Lectură laborator](lab3/lecture.md)
+- [Detectarea și corectarea erorilor de transmisie](lab3/error_detection.md)
+- [Sume de control](lab3/checksum.md)
+- [Coduri corectoare de erori](lab3/error_correction.md)
+- [Exercitii](lab3/exercises.md)
