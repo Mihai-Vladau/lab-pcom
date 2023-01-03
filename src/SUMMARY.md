@@ -38,7 +38,7 @@
 - [Coduri corectoare de erori](lab3/error_correction.md)
 - [Exercitii](lab3/exercises.md)
 
-# 04. Forwarding
+# 04. Protocolul IP. Forwarding
 ----
 
 - [Lectură laborator](lab4/lecture.md)
