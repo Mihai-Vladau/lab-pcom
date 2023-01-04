@@ -27,7 +27,7 @@
   - [Unde se intampla transmisia?](lab2/transmission.md)
   - [Metrici](lab2/metrics.md)
 - [Character (byte) stuffing în practică](lab2/practical_bit_stuffing.md)
-- [Exercitii](lab2/exercises.md)
+- [Exerciții](lab2/exercises.md)
 
 # 03. Detectia și corectarea erorilor
 ----
@@ -36,7 +36,7 @@
 - [Detectarea și corectarea erorilor de transmisie](lab3/error_detection.md)
 - [Sume de control](lab3/checksum.md)
 - [Coduri corectoare de erori](lab3/error_correction.md)
-- [Exercitii](lab3/exercises.md)
+- [Exerciții](lab3/exercises.md)
 
 # 04. Protocolul IP. Forwarding
 ----
@@ -51,8 +51,8 @@
   - [IPV6](lab4/ipv6.md)
 - [Implementare Dataplane](lab4/dataplane.md)
 - [Testare](lab4/testing.md)
-- [Exercitii](lab4/exercises.md)
-- [Exercitii extra](lab4/extra.md)
+- [Exerciții](lab4/exercises.md)
+- [Exerciții extra](lab4/extra.md)
 - [FAQ](lab4/faq.md)
 
 
@@ -76,11 +76,22 @@
   - [recvfrom()/ sendto()](lab6/recv.md)
   - [close()/ shutdown()](lab6/close.md)
 - [Sockets in alte limbaje](lab6/beyond.md)
-- [Exercitii](lab6/exercises.md)
+- [Exerciții](lab6/exercises.md)
 - [Extra](lab6/extra.md)
   
 # 07. Sockets II. Protocolul TCP
 ----
+- [Lectură laborator](lab7/lecture.md)
+- [Protocolul TCP](lab7/tcp.md)
+  - [Header TCP](lab7/tcp_header.md)
+- [API Sockets pentru TCP](lab7/tcp_sockets.md)
+  - [connect()](lab7/connect.md)
+  - [listen()](lab7/listen.md)
+  - [accept()](lab7/accept.md)
+  - [send()/recv()](lab7/send.md)
+  - [Exemplu client](lab7/client.md)
+  - [Exemplu server](lab7/server.md)
+- [Exerciții](lab7/exercises.md)
 
 # 08. Sockets III. Multiplexare I/O
 ----
