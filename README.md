@@ -3,6 +3,7 @@
 ## How to use
 
 We use Markdown for the lab text. We use pull requests to update the content. The `main` branch is automatically published at the following address: https://pcom.pages.upb.ro/labs/
+We recommend using [language tool](https://languagetool.org/) for spell checking.
 
 ### Directly (easies)
 
