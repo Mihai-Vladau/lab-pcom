@@ -95,6 +95,8 @@
 
 # 08. Sockets III. Multiplexare I/O
 ----
+- [Multiplexare I/O](lab8/multiplexing.md)
+- [Exerciții](lab8/exercises.md)
 
 # 09. TBD.
 ----
