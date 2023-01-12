@@ -98,14 +98,25 @@
 - [Multiplexare I/O](lab8/multiplexing.md)
 - [Exerciții](lab8/exercises.md)
 
-# 09. TBD.
+# 09. Congestion Control
 ----
 
 # 10. Protocolul HTTP
 ----
+- [Lectură laborator](lab10/lecture.md)
+- [Protocolul HTTP](lab10/http.md)
+  - [Cereri HTTP](lab10/http_req.md)
+  - [Cookies](lab10/cookies.md)
+  - [Raspunsuri HTTP](lab10/responses.md)
+  - [Sesiune si autentificare](lab10/session.md)
+- [Exerciții](lab10/exercises.md)
+
 
 # 11. DNS & E-mail
 ----
 
 # 12. Transport Layer Security (TLS)
+----
+
+# 13. Masurarea performantei
 ----
