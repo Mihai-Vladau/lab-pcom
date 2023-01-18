@@ -7,9 +7,7 @@
 
 - [Lectură laborator](lab1/lecture.md)
 - [Despre laboratoarele de PCom](lab1/about.md)
-- [Notiuni teoretice](lab1/theoretica_into.md)
-  - [Internetul](lab1/internet.md)
-  - [Linux](lab1/linux.md)
+- [Internetul](lab1/internet.md)
 - [Networking de mână](lab1/manual_networking.md)
 - [Monitorizarea traficului](lab1/monitoring.md)
 - [Noțiuni generale de programare](lab1/basic_c.md)
