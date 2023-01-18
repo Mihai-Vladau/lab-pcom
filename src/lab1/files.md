@@ -87,8 +87,4 @@ int main(void)
     return 0;
 }
 ```
-```rust
-fn test() -> ! {
-}
-```
 </div>
