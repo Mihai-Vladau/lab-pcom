@@ -1,5 +1,8 @@
 # Procesul de forward
 
+<iframe width="750" height="700" marginheight="0" marginwidth="0" src="slides/forwarding.html">
+</iframe>
+
 Procesul de forward constă în primirea unui pachet, investigarea tabelei
 de rutare, descoprirea rutei corespunzătoare și rutarea pachetului,
 adică transmiterea pachetului mai departe conform rutei.
