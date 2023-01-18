@@ -12,3 +12,6 @@ kbd {
     white-space: nowrap;
 }
 
+.is-fullwidth {
+    width: 100%;
+}
