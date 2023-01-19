@@ -4,7 +4,7 @@
 **De parcurs înainte de laborator:**
 
   - [The reference
-    models](https://www.computer-networking.info/2nd/html/principles/referencemodels.html)
+    models](https://beta.computer-networking.info/syllabus/default/principles/referencemodels.html)
   - [Sending digital information over a wire (4
     minute)](https://www.youtube.com/watch?v=XaGXPObx2Gs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=2)
 ---
