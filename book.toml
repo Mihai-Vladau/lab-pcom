@@ -3,7 +3,7 @@ authors = [""]
 language = "en"
 multilingual = false
 src = "src"
-title = "Protocoale de Comunicatii 🌐"
+title = "Protocoale de Comunicație 🌐"
 
 [build]
 build-dir = "public"
