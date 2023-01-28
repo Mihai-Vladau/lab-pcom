@@ -8,6 +8,7 @@
 - [Lectură laborator](lab1/lecture.md)
 - [Despre laboratoarele de PCom](lab1/about.md)
 - [Internetul](lab1/internet.md)
+- [Nivelul fizic](lab1/physical.md)
 - [Networking de mână](lab1/manual_networking.md)
 - [Monitorizarea traficului](lab1/monitoring.md)
 - [Noțiuni generale de programare](lab1/basic_c.md)
