@@ -1,4 +1,5 @@
 # Exercitii
+In cele ce urmeaza vom incerca sa dam un raspuns practic la intrebarea: **Cum face expeditorul codarea cadrelor (frames) astfel încât receptorul să le poată extrage eficient din fluxul de biți pe care îl primește de la nivelul fizic?**
 
 1\. (3p) Calculați bandwidth-ul și latency-ul pentru următoarele medii
 de transmisie:
