@@ -3,7 +3,7 @@
 ---
 **De parcurs înainte de laborator:**
 
-  - [Framing](https://www.computer-networking.info/2nd/html/principles/reliability.html#framing)
+  - [Framing](https://beta.computer-networking.info/syllabus/default/principles/reliability.html#framing)
   - [The importance of framing (9 minute)](https://www.youtube.com/watch?v=xrVN9jKjIKQ&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=5)
 ---
 
