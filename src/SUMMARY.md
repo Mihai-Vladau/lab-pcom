@@ -28,7 +28,7 @@
 - [Character (byte) stuffing în practică](lab2/practical_bit_stuffing.md)
 - [Exerciții](lab2/exercises.md)
 
-# 03. Detectia și corectarea erorilor
+# 03. Transfer de date peste un link imperfect. Detectia și corectarea erorilor
 ----
 
 - [Lectură laborator](lab3/lecture.md)
