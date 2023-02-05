@@ -1,7 +1,7 @@
 
 # Despre laboratoarele de PCom
 
-Laboratoarele de PCom presupun cunoștințe de USO și PC. În cadrul
+Laboratoarele de PCom presupun cunoștințe de USO, PC, SD si SO. În cadrul
 laboratoarelor vom implementa și utiliza protocoalele de comunicație(set
 de reguli bine definite pe care interlocutorii le urmeaza) discutate la
 curs. Vom vedea cum funcționează internetul și înțelege cum sunt
