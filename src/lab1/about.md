@@ -8,7 +8,7 @@ curs. Vom vedea cum funcționează internetul și înțelege cum sunt
 dezvoltate aplicațiile peste acesta.
 
 O animatie a celor ce urmeaza sa le facem la laborator o gasiti mai jos:
-<iframe class="is-fullwidth" height="700" marginheight="0" marginwidth="0" src="slides/labs_overview.html">
+<iframe class="is-fullwidth" height="500" marginheight="0" marginwidth="0" src="slides/labs_overview.html">
 </iframe>
 
 
