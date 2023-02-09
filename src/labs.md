@@ -1,7 +1,14 @@
 # Laboratoare PCom
 
 ## Recomandari
-Va recomandam sa utilizati un IDE precum VS Code. Vom folosi Linux in cadrul laboratoarelor. **Este recomandat ca inaintea oricariu laborator sa treceti prin lectura sugerata.** Laboratoarele si temele pot fi facute in C sau C++.
+Vă recomandăm să utilizați un IDE precum VS Code. Vom folosi Linux în cadrul
+laboratoarelor. **Este recomandat ca înainte de orice laborator să parcurgeți
+lectura indicată**. Laboratoarele și temele pot fi făcute în C sau C++.
 
 ## Contributii laborator
-Oricine poate contribui pentru a imbunatatii laboratoarelor. Scheletul laboratoarelor se gaseste pe [Gitlab](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public). Textul laboratoarelor se gaseste in acest [repo](https://gitlab.cs.pub.ro/pcom/labs). In partea de sus dreapta a fiecarei pagini exista un buton de edit pe care il puteti folosi pentru a sugera modificari.
+Oricine poate contribui pentru a îmbunătăți laboratoarele. Șcheletul
+laboratoarelor se găsește pe
+[Gitlab](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public). Textul
+laboratoarelor il găsiti în acest [repo](https://gitlab.cs.pub.ro/pcom/labs).
+În partea de sus dreaptă a fiecărei pagini există un buton de edit pe care îl
+puteți folosi pentru a sugera modificări.
