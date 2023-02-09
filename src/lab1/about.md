@@ -9,7 +9,7 @@ de comunicație** poate fi foarte divers, de la utilizarea unui cablu electric l
 semnale de fum.
 
 O prezentare scurtă a laboratoarelor o puteți găsi în următorul slideshow:
-<iframe class="is-fullwidth" height="500" marginheight="0" marginwidth="0" src="slides/labs_overview.html">
+<iframe class="is-fullwidth" height="600" marginheight="0" marginwidth="0" src="slides/labs_overview.html">
 </iframe>
 
 Înainte de fiecare laborator, vă recomandăm să parcurgeti lectura recomandată in
