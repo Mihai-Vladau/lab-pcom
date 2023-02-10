@@ -1,7 +1,9 @@
 # Noțiuni generale de programare
 
-Va recomandăm următorul [crash course de
-C](https://people.duke.edu/~ccc14/sta-663/CrashCourseInC.html) pentru a
-vă reaminti concepte precum structuri, pointeri si alocarea de memorie.
+Vă recomandăm următorul [crash course de
+C](https://people.duke.edu/~ccc14/sta-663/CrashCourseInC.html) pentru a vă
+reaminti concepte precum structurile, pointerii și alocarea de memorie.
 
-Daca alegeti sa lucrati in Rust, va recomandam urmatoarea [resurs](https://google.github.io/comprehensive-rust) ca punct de plecare.
+Dacă alegeți să lucrați în C++, vă recomandăm [acest
+ghid](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) despre cum să
+scrieți cod mai simplu, mai eficient și mai ușor de întreținut.

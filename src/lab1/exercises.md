@@ -22,7 +22,7 @@
     noi, iar telnet îl afișează pe ecran (`stdout`). Mai multe astfel de
     exemple le găsiți
     [aici](https://store.chipkin.com/articles/telnet-list-of-telnet-servers)
-3.  **(2p)** Monitorizati folosind Wireshark traficul generat de catre telnet.
+3.  **(2p)** Monitorizati folosind `Wireshark` traficul generat de catre telnet.
 4.  **(2p)** Monitorizati folosind `tcpdump` traficul generat de catre telnet.
 4.  **(2p)** Pentru a ne obișnui cu programarea low level, scrieți un
     utilitar similar cu `cat` în C/C++. Acesta trebuie să afișeze
