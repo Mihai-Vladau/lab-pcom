@@ -90,12 +90,11 @@
   - [send()/recv()](lab7/send.md)
   - [Exemplu client](lab7/client.md)
   - [Exemplu server](lab7/server.md)
+- [Multiplexare I/O](lab7/multiplexing)
 - [Exerciții](lab7/exercises.md)
 
-# 08. Sockets III. Multiplexare I/O
+# 08. Reliable transport over UDP
 ----
-- [Multiplexare I/O](lab8/multiplexing.md)
-- [Exerciții](lab8/exercises.md)
 
 # 09. Congestion Control
 ----
