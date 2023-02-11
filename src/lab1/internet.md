@@ -1,9 +1,12 @@
 # Internetul
 
-Complexitatea internetului a crescut rapid, dacă la începutul anilor 1970
-internetul se rezuma la comunicarea peste un cablu între două dispozitive
-printr-un protocol simplu, în doar câțiva ani complexitatea a crescut enorm. In
-figura de mai jos vedem precursorul internetului de astăzi,
+Pe baza celor discutate in seciunea precedenta, pe parcursul laboratorului
+vom pune bazele intenretului pe care cu totii il folosim astazi.
+
+La începutul anilor 1970 internetul se rezuma la comunicarea peste un cablu
+între două dispozitive printr-un protocol simplu, dar în doar câțiva ani
+complexitatea a crescut enorm. In figura de mai jos vedem precursorul
+internetului de astăzi,
 [ARPANET](https://www.cybertelecom.org/notes/internet_history70s.htm).
 
 ![](images/arpanet_1970_map.png)
@@ -18,8 +21,7 @@ bottom-up. Vom porni de la protocoale simple pentru a conecta două calculatoare
 și vom ajunge să implementăm protocoale de nivel aplicație, precum HTTP, folosit
 astăzi mai ales de web browsers. În general, protocoalele sunt descrise în
 documente numite [Request for Comment
-(RFC)](https://en.wikipedia.org/wiki/Request_for_Comments). De exemplu, (RFC
-791)[RFC 791](https://datatracker.ietf.org/doc/html/rfc791) descrie protocolul
-IP.
+(RFC)](https://en.wikipedia.org/wiki/Request_for_Comments). De exemplu, [RFC
+791](https://datatracker.ietf.org/doc/html/rfc791) descrie protocolul IP.
 
 ![](images/osi_tcp.jpg)

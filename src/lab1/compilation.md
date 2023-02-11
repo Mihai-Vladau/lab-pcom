@@ -1,16 +1,14 @@
-
 # Compilare
 
-Sistemul de operare Unix/Linux dispune de un compilator pentru compilarea
-fișierelor scrise în C, numit **gcc**. Pentru C++ vom folosi `g++`, tot gcc. Să
-presupunem că avem un fișier sursă numit `hello.cpp`. Compilarea standard a
-acestui fișier este `g++ hello.cpp`. 
+Cel mai popular compilator de C/C++ este **gcc**. Să presupunem că avem un
+fișier sursă numit `hello.c`. Compilarea standard a acestui fișier se face
+folosind `gcc hello.c`. 
 
 Ca rezultat se obține un fișier `a.out` care se poate executa. Dacă însă
-compilăm folosind `g++ hello.cpp -o hello` se va obține fișierul executabil
+compilăm folosind `gcc hello.c -o hello` se va obține fișierul executabil
 `hello`.
 
-Pentru fisiere C, vom folosi `gcc`.
+Pentru un cod scris in C++, `.cpp`, vom folosi `g++`.
 
 - Opțiunea **-g** va permite obținerea unui executabil care va conține
 informații de debug. Această opțiune este utilă în combinație cu un program de

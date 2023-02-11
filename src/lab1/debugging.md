@@ -1,7 +1,7 @@
 # Debugging
 
-Cum networking-ul, în general, înseamnă programare la nivel joasă, ne vom lovi
-de probleme precum `Segmentation Fault`. În cazul în care nu putem identifica
+Cum networking-ul deseori înseamnă programare low level, ne vom lovi de
+probleme precum `Segmentation Fault`. În cazul în care nu putem identifica
 problema folosind `valgrind`, `printf debugging`, sau opțiunile de sanitizare,
 va trebui să folosim un debugger.
 

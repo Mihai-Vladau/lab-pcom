@@ -6,11 +6,11 @@
 
 2\. Vom realiza același lucru de mână:
 
-  - Din CLI, rulați telnet example.com 80. Această comandă deschide o conexiune
-  (flux de octeți) către un alt calculator, example.com, care funcționează ca un
-  server și rulează un serviciu HTTP (Hypertext Transfer Protocol), folosit de
-  World Wide Web. Dacă totul decurge conform planului, veți vedea mesajul
-  `Connected to example.com.`.
+  - Din CLI, rulați `telnet example.com 80`. Această comandă deschide o
+  conexiune (flux de octeți) către un alt calculator, example.com, care
+  funcționează ca un server și rulează un serviciu HTTP (Hypertext Transfer
+  Protocol), folosit de World Wide Web. Dacă totul decurge conform planului,
+  veți vedea mesajul `Connected to example.com.`.
   - Scrieți `GET / HTTP/1.1`. Aceasta reprezintă calea către resursa pe care dorim
   să o accesăm.
   - Scrieți `Host: example.com` - Specifică gazda, de la care dorim să accesăm

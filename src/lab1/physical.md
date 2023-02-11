@@ -26,7 +26,7 @@ Receptor (Receiver):
 ---
 
 **Rată de transmisie (bit rate)** reprezintă numărul de biți transmisi pe
-*secundă.
-În exemplul cu cablul electric, rata de transmisie este de 1 bit pe milisecundă.
+secundă. În exemplul cu cablul electric, rata de transmisie este de 1 bit pe
+milisecundă.
 
 ---

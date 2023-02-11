@@ -4,11 +4,10 @@
 Laboratoarele de PCom presupun cunoștințe despre USO, PC, SD și SO. În aceste
 laboratoare vom implementa și utiliza protocoalele de comunicație. Un protocol
 de comunicație este un set de reguli bine definite pe care interlocutorii
-trebuie să le urmeze în timpul comunicarii. De remarcat este faptul că **mediul
-de comunicație** poate fi foarte divers, de la utilizarea unui cablu electric la
-semnale de fum.
+trebuie să le urmeze în timpul comunicatiei. 
 
-O prezentare scurtă a laboratoarelor o puteți găsi în următorul slideshow:
+Urmatorul slideshow prezinta ceea ce vom face la laboratoarele de PCom:
+
 <iframe class="is-fullwidth" height="600" marginheight="0" marginwidth="0" src="slides/labs_overview.html">
 </iframe>
 
