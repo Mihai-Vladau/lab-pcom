@@ -1,10 +1,10 @@
 # Character stuffing în practică
 
-Cum in software ne este mult mai ușor sa lucram la nivel de byte decât
-bit, nivelul fizic ne oferă și un serviciu de trimitere de fluxuri de
-bytes. În mod similar cu bit stuffing, vom folosi mai multe caractere
-speciale pentru a ne delimita frame-ul. [ASCII
-table](https://www.rapidtables.com/code/text/ascii-table.html)
+Cum in software ne este mult mai ușor sa lucram la nivel de byte decât bit,
+nivelul fizic ne oferă și un serviciu de trimitere de fluxuri de bytes. În mod
+similar cu bit stuffing, vom folosi mai multe caractere speciale pentru a ne
+delimita frame-ul. Vom folosi `DEL`, `STX` si `ETX` definiti in [tabela
+ASCII](https://www.rapidtables.com/code/text/ascii-table.html)
 
 `A B C => DLE STX A B C DLE ETX`
 
@@ -15,6 +15,9 @@ framing. Vedem cum la nivelul DataLink folosind protocolul nostru simplu
 cu bytes de separare putem oferi un serviciu de trimitere de frames.
 
 ![](images/byte_stuffing.png)
+
+Observam ca serviciul pus la dispozitie de nivelul Data Link catre nivele
+superioare permite transferul direct de siruri de caractere.
 
 Următorul exemplu prezintă o posibila implementare de character stuffing
 folosind `DEL`,`STX` si `ETX`. Presupunem că am cumpărat o placa de
@@ -79,5 +82,3 @@ void send_frame(char *frame, int frame_size)
    send_byte(ETX);
 }
 ```
-
-\</spoiler\>

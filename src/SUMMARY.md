@@ -23,11 +23,13 @@
 ----
 
 - [Lectură laborator](lab2/lecture.md)
-- [Notiuni teoretice](lab2/theoretical_intro.md)
+- [Framing](lab2/theoretical_intro.md)
   - [Bit Stuffing](lab2/bit_stuffing.md)
-  - [Unde se intampla transmisia?](lab2/transmission.md)
-  - [Metrici](lab2/metrics.md)
-- [Character (byte) stuffing în practică](lab2/practical_bit_stuffing.md)
+  - [Character (byte) stuffing](lab2/practical_bit_stuffing.md)
+- [Tipuri de comunicatie](lab2/types.md)
+  - [Point-to-Point](lab2/point_to_point.md)
+  - [Point-to-Multipoint](lab2/point_to_multipoint.md)
+- [Metrici](lab2/metrics.md)
 - [Exerciții](lab2/exercises.md)
 
 # 03. Transfer de date peste un link imperfect.

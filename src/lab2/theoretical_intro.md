@@ -1,13 +1,32 @@
-# Notiuni teoretice
+# Framing
 
-Astăzi vom lucra la nivelul legăturii de date sau datalink. Vom folosi
-terminologia sender/receiver pentru a ne referi la cele două dispozitive
-care sunt conectate. Am văzut la curs faptul că nivelul physical ne pune
-la dispoziție un serviciu pentru a trimite un flux de biți între două
-dispozitive direct conectate. Prin urmare, ne putem imagina un nivel
-data-link naiv, care presupune că toate perechile de dispozitive sunt
-conectate direct. De ex, o rețea de telefonie fără centrală. Dar, ce ne
-facem dacă vrem să conectăm 1000 de dispozitive(e.g. WiFi)? Dar
-1000000?. O optimizarea ar fi adăugarea unor cabluri partajate de mai
-multe semnale. Astfel, apare conceptul de frame, o unitate de transmisie
-delimitată în timp pe un mediu fizic.
+În general, nu suntem interesați in a lucra cu date la nivel de biți.
+Aplicațiile pe care le dezvoltăm lucrează cu mesaje, structuri sau fișiere
+complete. Nivelul fizic ne permite să transmitem un flux de biți de la un
+dispozitiv la altul, dar datele pe care le transmitem sunt structurate în
+**blocuri la nivel logic**. Astfel, **protocoalele definite la nivelul
+DataLink** se ocupă printre altele de interactiunea 
+
+În exemplul de mai sus, un astfel de bloc logic este reprezentat de biți care
+alcătuiesc un byte. Receptorul trebuie să știe să delimiteze între aceste
+blocuri pentru a extrage datele corect. Cum **nivelul fizic nu este ideal**, pot
+apărea probleme precum desincronizări, astfel că soluția naivă în care spunem că
+fiecare 8 biți reprezintă un frame nu este valabilă.
+
+```
+010|01000001|01000010|10101
+      'A'       'B'
+```
+
+Unitatea de informație pe care o vom folosi la nivelul DataLink este **cadrul
+(frame)** și reprezintă fluxul de biți care constitue un bloc logic de date.
+
+---
+**Note**
+
+Intrebarea la care vrem sa raspundem astazi este:
+**Cum face expeditorul (sender) codificarea cadrelor (frames) astfel încât
+receptorul (receiver) să le poată extrage eficient din fluxul de biți pe care îl
+primește de la nivelul fizic?**
+
+---
