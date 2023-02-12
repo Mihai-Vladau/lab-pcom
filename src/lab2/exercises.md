@@ -31,15 +31,20 @@ pornind simulatorul de data link, rulând `./recv` si `./send`.
 
 2\. (2p) Acum ca am reușit sa trimitem primele noastre frame-uri care
 conțin șiruri de caractere, vrem sa extindem funcționalitatea pentru a
-trimite data in format binar. Vrem să trimitem următoarea structura de
-date.
+include si un identificator al destinatiei. Avem mai multe dispozitive
+legate la acelasi cablu si fiecare este identificat printr-un intreg.
+
+Structura de date de mai jos reprezinta continutul frame-ului pe care vrem sa il trimitem.
+Avem size ce reprezinta numarul de bytes folositi din cei 30 transmisi, id reprezinta destinatia
+si source id-ul nostru.
 
 ```C
 struct Packet {
-int size; /* size inainte lui payload pentru a sti dinainte dimensiunea
-*/
-char payload[30];
-int sum;
+	int size; /* size inainte lui payload pentru a sti dinainte dimensiunea
+	*/
+	int dest;
+	int source;
+	char payload[30];
 };
 ```
 
