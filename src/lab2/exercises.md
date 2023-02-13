@@ -12,13 +12,13 @@ exercitiu o sa presupunem o transmisie de tip Point-to-Point asa ca nu trebuie
 sa specificam destinatia in protocol. Frame-ul il putem structura astfel:
 
 ```C
-/* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
-__attribute__((packed))
-/* DELIM | DATE | DELIM */
-struct Frame {
-	char[2]frame_delim; /* DEL STX */
-	char payload[30];  /* Datele pe care vrem sa le transmitem */
-	char[2]frame_delim; /* DEL ETX */
+/* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */    
+__attribute__((packed))    
+/* DELIM | DATE | DELIM */    
+struct Frame {    
+    char frame_delim_start[2]; /* DEL STX */    
+    char payload[30];  /* Datele pe care vrem sa le transmitem */    
+    char frame_delim_end[2]; /* DEL ETX */    
 };
 ```
 
@@ -50,11 +50,11 @@ care vrem sa il transmitem.
 __attribute__((packed))
 /* DELIM | SOURCE | DEST | PAYLOAD | DELIM */
 struct Frame {
-	char[2]frame_delim; /* DEL STX */
+	char frame_delim_start[2]; /* DEL STX */
 	int source; /* Identificator SURSA */
 	int dest; /* Identificator DESTINATIE */
 	char payload[30]; /* Datele pe care vrem sa le transmitem */
-	char[2]frame_delim; /* DEL ETX */
+	char frame_delim_end[2]; /* DEL ETX */
 };
 ```
 
