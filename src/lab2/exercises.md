@@ -1,16 +1,11 @@
 # Exercitii
-In cele ce urmeaza vom punele bazele unui mic protocol de nivel DataLink peste un **mediu fizic**
-ideal (fara pierderi/coruperi). Laboratorul poate fi implementat atât in C cat si C++.
+In cele ce urmeaza vom punele bazele unui mic protocol de nivel DataLink peste un **mediu fizic
+ideal** (fara pierderi/coruperi).
 
 **Scheletul laboratorului se găsește
 [aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab2),
-tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
-
-
-1\. (4p) Vrem sa implementam un protocol de nivel datalink care folosește
-tehnica byte stuffing pentru a trimite siruri de caractere ca payload. Avem la
-dispoziție următorul API expus de către nivelul Physical. Momentan avem
-transmisie Point-to-Point.
+tot acolo se găsește și un README.md cu funcționalitatea disponibila**.  Avem la
+dispoziție următorul API expus de către nivelul fizic.
 
 ```C
 // Trimite un caracter celuilalt capăt prin nivelul fizic
@@ -20,47 +15,60 @@ transmis, returnează un caracter aleator */
 char recv_byte(); 
 ```
 
----
-**NOTE**
-
-Executați scriptul `./run_experiment.sh` pentru a observa un demo al
-funcționalitaților disponibile. Îl puteți folosi în testarea codului, acesta
-pornind simulatorul de data link, rulând `./recv` si `./send`.
-
----
-
-2\. (2p) Acum ca am reușit sa trimitem primele noastre frame-uri care
-conțin șiruri de caractere, vrem sa extindem funcționalitatea pentru a
-include si un identificator al destinatiei. Avem mai multe dispozitive
-legate la acelasi cablu si fiecare este identificat printr-un intreg.
-
-Structura de date de mai jos reprezinta continutul frame-ului pe care vrem sa il trimitem.
-Avem size ce reprezinta numarul de bytes folositi din cei 30 transmisi, id reprezinta destinatia
-si source id-ul nostru.
+1\. **(6p)** Vrem sa implementam un protocol de nivel datalink care folosește
+tehnica byte stuffing pentru a trimite siruri de caractere ca payload. La aceast
+exercitiu o sa presupunem o transmisie de tip Point-to-Point asa ca nu trebuie
+sa specificam destinatia in protocol. Frame-ul il putem structura astfel:
 
 ```C
-struct Packet {
-	int size; /* size inainte lui payload pentru a sti dinainte dimensiunea
-	*/
-	int dest;
-	int source;
-	char payload[30];
+/* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
+__attribute__((packed))
+struct Frame {
+	char[2]frame_delim; /* DEL STX */
+	char payload[30];  /* Datele pe care vrem sa le transmitem */
+	char[2]frame_delim; /* DEL ETX */
 };
 ```
 
 ---
 **NOTE**
 
-Un sir de caractere precum `char buffer[1024]` reprezintă un
-sir de bytes, astfel putem face operații precum `(struct Packet) buffer`
-sau `memcpy(buffer, &packet, sizeof(struct Packet)`.
+Executați scriptul `./run_experiment.sh` pentru a observa un demo al
+funcționalitaților disponibile. Acesta porneste un simulator de nivel
+fizic si ruleaza `./recv` si `./send`.
+
+Un sir de caractere precum `char buffer[1024]` reprezintă un sir de bytes,
+astfel putem face operații precum `((struct Frame) buffer)->frame_delim[0]` sau
+`memcpy(buffer, &frame, sizeof(struct Frame))`.
 
 ---
 
-3\. (1p)
-Vrem sa masuram latency-ul pentru a transmite un frame de 100 bytes si
-unul de 300. In sender vom trimite un frame ce contine un timestamp, in
-receiver vom masura latenta(diferenta de timp intre timestamp si timpul
-curent). Ce observam? (Puteti folosi orice metoda de masurare a timpului
-precum cele prezente [articolul
+2\. **(4p)** Acum ca am reușit sa trimitem primele noastre frame-uri care conțin
+șiruri de caractere, vrem sa extindem protocolul pentru a functionea intr-un
+mediu de transmisie Point-to-Multipoint. Avem mai multe dispozitive legate la
+acelasi cablu (e.g. poate masura tensiunea de pe cablu) si fiecare este
+identificat printr-un intreg. 
+
+Extindem protocolului nostru prin adaugarea a doua noi campuri, sursa si
+destinatie. Structura de date de mai jos reprezinta continutul frame-ului pe
+care vrem sa il trimitem. 
+
+```C
+/* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
+__attribute__((packed))
+struct Frame {
+	char[2]frame_delim; /* DEL STX */
+	int source; /* Identificator SURSA */
+	int dest; /* Identificator DESTINATIE */
+	char payload[30]; /* Datele pe care vrem sa le transmitem */
+	char[2]frame_delim; /* DEL ETX */
+};
+```
+
+3\. **(1p bonus)**
+Vrem sa masuram delay-ul pentru a transmite un frame de 100 bytes si unul de
+300. In sender vom trimite un frame ce contine un timestamp, in receiver vom
+masura latenta(diferenta de timp intre timestamp si timpul curent). Ce observam?
+(Puteti folosi orice metoda de masurare a timpului precum cele prezente
+[articolul
 urmator](https://levelup.gitconnected.com/8-ways-to-measure-execution-time-in-c-c-48634458d0f9).

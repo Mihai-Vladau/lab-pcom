@@ -1,25 +1,22 @@
 ## Metrici
 
-Ne interesează sa definim următoarele metrici:
+Pentru a putea studia performanta unui protocol de nivel DataLink ne intereseaza
+urmatoarele metrici:
 
   - **Bandwidth** - se măsoară în biți / secunda și reprezinta
     cantitatea de informație care poate fi transmisa într-o unitate de
     timp pe legătura de date
-  - **Latency** - se măsoară în secunde și reprezinta timpul care le ia
+  - **Delay** - se măsoară în secunde și reprezinta timpul care le ia
     unor date trimise printr-un mediu să ajungă la destinație
-  - \*\*Round Trip Time (RTT) \*\* - reprezinta timpul scurs din
-    momentul în care un cadru este trimis pana în momentul în care este
-    primită confirmarea.
+  - **Bandwidth delay product** - reprezinta numarul total de biti ce se pot afla
+    pe un link la un anumit moment de timp  
 
----
-**NOTE**
 
-Legătura de date poate fi asemănata cu un cilindru în care
-datele sunt introduse de către transmițător și primite de către
-receptor. Aria secțiunii cilindrului reprezinta viteza de transmisie,
-iar înălțimea este timpul de propagare. Volumul cilindrului determina
-cantitatea de informație aflată pe legătura de date, la un anumit moment
-de timp. Deci, cantitatea de informație aflata pe fir la un anumit
-moment de timp este: Bandwidth × Delay.
+Legătura de date poate fi asemănata cu un cilindru în care datele sunt introduse
+de către transmițător și primite de către receptor. Aria secțiunii cilindrului
+reprezinta viteza de transmisie, iar înălțimea este timpul de propagare. Volumul
+cilindrului determina cantitatea de informație aflată pe legătura de date, la un
+anumit moment de timp. Deci, cantitatea de informație aflata pe link la un
+anumit moment de timp este: Bandwidth × Delay.
 
----
+![](images/bdp.png)
