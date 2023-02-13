@@ -28,11 +28,13 @@ apar mai multe interfete precum `wlp0s20f3`, `vmnet`, etc.
 Pentru a incepe capturarea traficului de pe o interfata, trebuie sa selectam
 interfata, si dupa sa dam click pe butonul `Capture` din stanga sus.
 
-Pachetele care sunt capturate apar in prima fereastra. Aici putem vedea diferite
-informatii, precum adresa sursa, protocolul, timpul. Daca dam click pe un
-pachet, in fereastra de la mijloc vor aparea toate informatiile despre acesta.
-In cazul de fata, vedem un pachet ce este compus din trei protocoale: Ethernet,
-IP si TCP. Fereastra de jos indica continutul pachetului sub forma de bytes.
+Pachetele care sunt capturate apar in prima fereastra. Aici putem vedea
+diferite informatii, precum adresa sursa, protocolul, timpul. Daca dam click pe
+un pachet, in fereastra de la mijloc vor aparea toate informatiile despre
+acesta. In cazul de fata, vedem un pachet ce este compus din trei protocoale:
+**Ethernet, Internet Protocol 4 (IPv4) si Transmission Control Protocol (TCP)**. In fereastra
+am extins doar continutul TCP al pachetului. Fereastra de jos indica continutul
+pachetului sub forma de bytes.
 
 ![](images/wireshark2.png)
 

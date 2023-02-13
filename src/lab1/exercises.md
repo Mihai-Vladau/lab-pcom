@@ -19,9 +19,9 @@
     };
     ```
 2.  **(1p)** Vom folosi `telnet -4 towel.blinkenlights.nl` pentru a ne conecta
-la un server TCP. Acest server trimite un șir de biți către noi, iar telnet îl
-afișează pe ecran (`stdout`). Daca totul a mers bine, ar trebui sa vedeti prima
-scena din Star Wars in format ASCII.
+la un **server TCP**. Acest server trimite un șir de biți către noi, iar telnet
+îl afișează pe ecran (`stdout`). Daca totul a mers bine, ar trebui sa vedeti
+prima scena din Star Wars in format ASCII.
 
 3.  **(3p)** Folosind `Wireshark` vom analiza traficul generat de catre comanda
 `telnet` de la exercitiul precedent. Identificati un pachet ce contine bucati
@@ -35,6 +35,7 @@ din textul ce apare in terminal.
     `towel.blinkenlights.nl` vom folosi `host towel.blinkenlights.nl`.
 
     ---
+
 4.  **(1p)** Realizati aceasi analiza ca si in exercitiul precedent, dar de data
 aceasta folosind `tcpdump`.
 
