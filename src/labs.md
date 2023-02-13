@@ -4,6 +4,7 @@
 Vă recomandăm să utilizați un IDE precum VS Code. Vom folosi Linux în cadrul
 laboratoarelor. **Este recomandat ca înainte de orice laborator să parcurgeți
 lectura indicată**. Laboratoarele și temele pot fi făcute în C sau C++.
+Laboratoarele pot fi navigate folosind sagetile de pe tastatura → ←.
 
 ## Contributii laborator
 Oricine poate contribui pentru a îmbunătăți laboratoarele. Șcheletul
