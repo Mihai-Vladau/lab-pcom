@@ -23,7 +23,7 @@ la un server TCP. Acest server trimite un șir de biți către noi, iar telnet �
 afișează pe ecran (`stdout`). Daca totul a mers bine, ar trebui sa vedeti prima
 scena din Star Wars in format ASCII.
 
-3.  **(2p)** Folosind `Wireshark` vom analiza traficul generat de catre comanda
+3.  **(3p)** Folosind `Wireshark` vom analiza traficul generat de catre comanda
 `telnet` de la exercitiul precedent. Identificati un pachet ce contine bucati
 din textul ce apare in terminal.
 
@@ -35,7 +35,7 @@ din textul ce apare in terminal.
     `towel.blinkenlights.nl` vom folosi `host towel.blinkenlights.nl`.
 
     ---
-4.  **(2p)** Realizati aceasi analiza ca si in exercitiul precedent, dar de data
+4.  **(1p)** Realizati aceasi analiza ca si in exercitiul precedent, dar de data
 aceasta folosind `tcpdump`.
 
 5.  **(2p)** Pentru a ne obișnui cu programarea low level, scrieți un utilitar

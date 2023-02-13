@@ -34,24 +34,30 @@ int recv_frame(char *buffer, int max_size)
       c1 = recv_byte();
       c2 = recv_byte();
       
+      /* Cat timp nu am primit DLE STX citim bytes */
       while((c1 != DLE) && (c2 != STX)) {
          c1 = c2;
          c2 = recv_byte();
       }
       
+      /* Am primit inceputul unui frame: DLE STX */
       for (int i = 0; i < max_size; i++) {
         char byte = recv_byte();
         
         if (byte == DLE) {
           byte = recv_byte();
           
+          /* Am primit DLE ETX */
           if (byte == ETX)
             return i;
-            
+
+          /* Dupa DLE, trebuie sa primim alt DLE,
+             altfel frame-ul nu este bine structurat */ 
           else if (byte != DLE)
             return -1;
         }
-             
+
+        /* Punem in buffer continutul frame-ului */    
         buffer[i] = byte; 
       }
       

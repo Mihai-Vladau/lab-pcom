@@ -1,4 +1,4 @@
-## Bit stuffing
+# Bit stuffing
 
 O posibila metoda de framing o reprezinta **bit stuffing**. Vom folosi
 folosi `01111110` ca și delimitator de cadre.

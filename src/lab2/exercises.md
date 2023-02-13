@@ -4,18 +4,9 @@ ideal** (fara pierderi/coruperi).
 
 **Scheletul laboratorului se găsește
 [aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab2),
-tot acolo se găsește și un README.md cu funcționalitatea disponibila**.  Avem la
-dispoziție următorul API expus de către nivelul fizic.
+tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
 
-```C
-// Trimite un caracter celuilalt capăt prin nivelul fizic
-int send_byte(char c);
-/* Primește un caracter de la celalalt capăt, dacă nu a fost nimic
-transmis, returnează un caracter aleator */
-char recv_byte(); 
-```
-
-1\. **(6p)** Vrem sa implementam un protocol de nivel datalink care folosește
+1\. **(6p)** Vrem sa implementam un protocol de nivel DataLink care folosește
 tehnica byte stuffing pentru a trimite siruri de caractere ca payload. La aceast
 exercitiu o sa presupunem o transmisie de tip Point-to-Point asa ca nu trebuie
 sa specificam destinatia in protocol. Frame-ul il putem structura astfel:
@@ -23,6 +14,7 @@ sa specificam destinatia in protocol. Frame-ul il putem structura astfel:
 ```C
 /* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
 __attribute__((packed))
+/* DELIM | DATE | DELIM */
 struct Frame {
 	char[2]frame_delim; /* DEL STX */
 	char payload[30];  /* Datele pe care vrem sa le transmitem */
@@ -51,11 +43,12 @@ identificat printr-un intreg.
 
 Extindem protocolului nostru prin adaugarea a doua noi campuri, sursa si
 destinatie. Structura de date de mai jos reprezinta continutul frame-ului pe
-care vrem sa il trimitem. 
+care vrem sa il transmitem. 
 
 ```C
 /* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
 __attribute__((packed))
+/* DELIM | SOURCE | DEST | PAYLOAD | DELIM */
 struct Frame {
 	char[2]frame_delim; /* DEL STX */
 	int source; /* Identificator SURSA */
