@@ -38,12 +38,13 @@ astfel putem face operații precum `((struct Frame) buffer)->frame_delim[0]` sau
 2\. **(4p)** Acum ca am reușit sa trimitem primele noastre frame-uri care conțin
 șiruri de caractere, vrem sa extindem protocolul pentru a functionea intr-un
 mediu de transmisie Point-to-Multipoint. Avem mai multe dispozitive legate la
-acelasi cablu (e.g. poate masura tensiunea de pe cablu) si fiecare este
+acelasi cablu (e.g. dispozitivele masoarara tensiunea de pe cablu) si fiecare este
 identificat printr-un intreg. 
 
 Extindem protocolului nostru prin adaugarea a doua noi campuri, sursa si
 destinatie. Structura de date de mai jos reprezinta continutul frame-ului pe
-care vrem sa il transmitem. 
+care vrem sa il transmitem. Adaptati atat implementarea protocolului din
+sender cat si din receiver pentru a functiona peste noile constrangeri.
 
 ```C
 /* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
