@@ -4,7 +4,6 @@
 
 # 01. Networking warmup
 ----
-
 - [Lectură laborator](lab1/lecture.md)
 - [Despre laboratoarele de PCom](lab1/about.md)
 - [Nivelul fizic](lab1/physical.md)
@@ -59,10 +58,7 @@
 - [FAQ](lab4/faq.md)
 
 
-# 05. Mininet. ICMP
-----
-
-# 06. Sockets I. Protocolul UDP
+# 05. Procolul UDP. Fereastra glisanta. Mininet.
 ----
 - [Lectură laborator](lab6/lecture.md)
 - [Setup](lab6/setup.md)
@@ -70,7 +66,6 @@
   - [Porturi](lab6/ports.md)
 - [Protocolul UDP](lab6/udp.md)
   - [Header UDP](lab6/udp_header.md)
-- [Transport reliable peste UDP](lab6/reliable_udp.md)
 - [Sockets](lab6/sockets.md)
   - [Comunicare client-server UNIX](lab6/client_serv.md)
   - [socket()](lab6/create_socket.md)
@@ -81,8 +76,12 @@
 - [Sockets in alte limbaje](lab6/beyond.md)
 - [Exerciții](lab6/exercises.md)
 - [Extra](lab6/extra.md)
+
+# 06. Transport reliable peste UDP
+----
+- [Transport reliable peste UDP](lab6/reliable_udp.md)
   
-# 07. Sockets II. Protocolul TCP
+# 07. Protocolul TCP. Multiplexare IO.
 ----
 - [Lectură laborator](lab7/lecture.md)
 - [Protocolul TCP](lab7/tcp.md)
@@ -97,13 +96,10 @@
 - [Multiplexare I/O](lab7/multiplexing)
 - [Exerciții](lab7/exercises.md)
 
-# 08. Reliable transport over UDP
+# 08. Congestion Control
 ----
 
-# 09. Congestion Control
-----
-
-# 10. Protocolul HTTP
+# 09. Protocolul HTTP
 ----
 - [Lectură laborator](lab10/lecture.md)
 - [Protocolul HTTP](lab10/http.md)
@@ -114,11 +110,14 @@
 - [Exerciții](lab10/exercises.md)
 
 
-# 11. DNS & E-mail
+# 10. DNS & E-mail
 ----
 
-# 12. Transport Layer Security (TLS)
+# 11. Masurarea performantei
 ----
 
-# 13. Masurarea performantei
+# 12. Securitate
+----
+
+# 13. QUIC
 ----
