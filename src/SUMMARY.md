@@ -37,7 +37,7 @@
 - [Lectură laborator](lab3/lecture.md)
 - [Detectarea și corectarea erorilor de transmisie](lab3/error_detection.md)
 - [Sume de control](lab3/checksum.md)
-- [Coduri corectoare de erori](lab3/error_correction.md)
+- [Cyclic Redundancy Codes (CRCs)](lab3/crc.md)
 - [Exerciții](lab3/exercises.md)
 
 # 04. Protocolul IP. Forwarding

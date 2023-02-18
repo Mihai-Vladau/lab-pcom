@@ -9,7 +9,9 @@ tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
 1\. **(6p)** Vrem sa implementam un protocol de nivel DataLink care folosește
 tehnica byte stuffing pentru a trimite siruri de caractere ca payload. La aceast
 exercitiu o sa presupunem o transmisie de tip Point-to-Point asa ca nu trebuie
-sa specificam destinatia in protocol. Frame-ul il putem structura astfel:
+sa specificam destinatia in protocol. Pentru simplitate, payload va avea mereu
+30 de bytes si nu vom include un camp `size` in header. Frame-ul il putem
+structura astfel:
 
 ```C
 /* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */    

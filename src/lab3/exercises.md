@@ -1,41 +1,51 @@
-### Exerciții
+## Exerciții
 
-Pentru laboratorul acesta veți folosi scheletul oferit la adresa:
-[lab3](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab3)
+**Pentru laboratorul acesta vom folosi scheletul oferit la adresa:
+[lab3](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab3).**
 
-1\. (5p) In funcția inet\_csum din schelet, implementați algoritmul
-Internet Checksum, asa cum a fost descris in laborator. Verificați ca au
-fost transmise corect pachetele. **In scriptul `run_experiment.sh` avem
-campurile CORRUPTION care manipuleaza rata de corupere a pachetelor.**
+Vom construi un protocol DataLink peste cel de data trecuta, astfel, avem deja
+implementata functionalitatea de transmisie de cadre. Avem la
+dispozitie doua servicii: `link_recv` si `link_send` ce se ocupa de framing si
+transmisia cadrelor. Procolul nostru este **encapsulat** in payload-ul acelui
+protocol.
 
-2\. (3p) In funcția hamming\_4to7 din schelet, implementați codarea
-Hamming, cum a fost descrisa in laborator. Ca input veti primi un byte
-ce are ultimii 4 biti setati la nibbleul ce trebuie codat, restul
-bitilor vor fi 0. La output veti returna un byte cu utlimii 7 biti
-setati la valoare codata a inputului.
+```
+   |----------------|
+   |CHECKSUM|PAYLOAD|
+   |----------------|
+     \    /
+DELIM|PAYLOAD|DELIM -> Laboratorul trecut
+```
+
+**1\.** In funcția `simple\_csum` din schelet, implementați algoritmul
+de checksum asa cum a fost descris in laborator. Adaugati in header-ul
+protocolului campul checksum cu dimensiunea de 1 byte. Receptorul va afisa
+`Frame corrupted` atunci cand detecteaza un cadru corupt.
 
 ---
-**NOTE**
+**Note**
 
-Vom folosi [bitmasks](https://www.learn-c.org/en/Bitmasks)
-pentru a lucra la nivel de biti.
+In scriptul `run_experiment.sh` avem campul `CORRUPTION` care manipuleaza rata
+de corupere a pachetelor.
 
 ---
 
-3\. (2p) In funcția `hamming_7to4` din schelet (in `send.c`), implementati
-decodarea Hamming, cum a fost descrisa în laborator Inputul și outputul
-vor fi interschimbate fata de cele de la exercițiul 1. Deocamdată nu
-este necesara calcularea sindromului sau corectarea erorilor.
+**2\.** (4p) Vom modifica implementarea precedenta pentru a folosi **CRC 32** in
+loc de checksum. Vom inlocui campul de checksum cu unul de 32 de biti numit
+`Frame check sequence` ce va contine valoarea `CRC32` calculata. 
 
-4\. (1p) In funcția `hamming_7to4` din schelet (in `recv.c`), implementați
-corectarea erorilor folosind sindromul. Adaugați erori la poziții
-aleatoare în pachete. Tratând atât cazul în care are loc o eroare pe
-octet, cat și mai multe. Observați daca checksum-ul încă este corect.
+**3\.** (1p) Vom modifica protocolul pentru a realiza o **retransmisie simpla**.
+Transmitatorul va trimite un cadru si va astepta un raspuns de la receptor.
+Receptorul daca detecteaza un cadru corupt, va trimite un cadru prin care il va
+informa pe transmitator de acest lucru (NACK), altfel, **va trimite o confirmare
+(ACK)**. Este la latitudinea voastra de cum veti codifica cele doua tipuri de
+raspunsuri.
 
 ---
 **NOTE**
 Pentru a depana problemele va recomandam crash
 course-ul de
-[Debugging](https://ocw.cs.pub.ro/courses/programare/tutoriale/debugging).
+[Debugging](https://ocw.cs.pub.ro/courses/programare/tutoriale/debugging). Nu
+uitati de optiunile de compilare precum address sanitization sau valgrind.
 
 ---
