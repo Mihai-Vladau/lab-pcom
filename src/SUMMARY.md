@@ -45,16 +45,14 @@
 
 - [Lectură laborator](lab4/lecture.md)
 - [Routing](lab4/routing.md)
-- [Procesul de forward](lab4/forwarding.md)
 - [Protocoale utilizate](lab4/protocols.md)
   - [Ethernet](lab4/ethernet.md)
   - [IPV4](lab4/ipv4.md)
-  - [IPV6](lab4/ipv6.md)
-- [Implementare Dataplane](lab4/dataplane.md)
+- [Procesul de forward](lab4/forwarding.md)
+  - [Longest Prefix Match](lab4/lpm.md)
+- [Infrastrucutra](lab4/setup.md)
 - [Testare](lab4/testing.md)
-- [Setup](lab4/setup.md)
 - [Exerciții](lab4/exercises.md)
-- [Exerciții extra](lab4/extra.md)
 - [FAQ](lab4/faq.md)
 
 

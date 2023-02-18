@@ -38,8 +38,6 @@ utilizate pentru o intrare din tabela este **rtable\_entry** din
 ---
 **Note**
 
-* Pentru structurile care au legatura cu IPv6 (e.g. proto) vom putea pune orice valoare deoarece nu le folosim la acest exercitiu.
-
 * Structura `struct in_addr` are un singur membru, `s_addr` de tip `unsigned long` (`uint32_t`)
 
 ---
@@ -54,11 +52,11 @@ Structura de date utilizate pentru o intrare din tabela este
 
 Hostii vor avea urmatoarele adrese alocate:
 
-    Host  IPv4        IPv6 Site-Local IPv6 Link-Local MAC   
-    host0 192.168.0.2 fd00::0:2       fe80::0:2       de:ad:be:ef:00:00
-    host1 192.168.1.2 fd00::1:2       fe80::1:2       de:ad:be:ef:00:01
-    host2 192.168.2.2 fd00::2:2       fe80::2:2       de:ad:be:ef:00:02
-    host3 192.168.3.2 fd00::3:2       fe80::3:2       de:ad:be:ef:00:03
+    Host  IPv4         MAC   
+    host0 192.168.0.2  de:ad:be:ef:00:00
+    host1 192.168.1.2  de:ad:be:ef:00:01
+    host2 192.168.2.2  de:ad:be:ef:00:02
+    host3 192.168.3.2  de:ad:be:ef:00:03
 
 ---
 **Note**
@@ -86,8 +84,3 @@ este pozitiv, recalculati checksum-ul.
 5\. Folosind tshark sau wireshark, observati schimbarile care au loc
 asupra pachetelor de la sursa la destinatie(TTL, Hop Limit, checksum,
 MAC, etc)
-
-6\. Calcule IPv4. Completati tabelul de mai jos pentru diferite retele
-IP.
-
-![](images/extra.png)

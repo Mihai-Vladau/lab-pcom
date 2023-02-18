@@ -1,11 +1,30 @@
 # Procesul de forward
 
-<iframe class="is-fullwidth" height="700" marginheight="0" marginwidth="0" src="slides/forwarding.html">
-</iframe>
 
 Procesul de forward constă în primirea unui pachet, investigarea tabelei
 de rutare, descoprirea rutei corespunzătoare și rutarea pachetului,
 adică transmiterea pachetului mai departe conform rutei.
+
+Procesul complet de forwarding este urmatorul:
+
+1.  Routerul primeste un pachet apeland functia get\_packet.
+2.  Routerul face LPM pentru a gasi urmatorul hop.
+3.  In cazul in care nici o intrare din tabela nu face match, ruterul
+    arunca datagrama.
+4.  Pentru IPv4, este verificat checksum-ul. Daca acesta este incorect,
+    pachetul este aruncat.
+5.  Routerul decrementeaza campul TTL din header-ul IPv4 sau Hop Limit
+    pentru IPv6. In cazul in care TTL sau Hop Limit sunt 0 sau mai mici,
+    pachetul este aruncat. Se recalculeaza checksum-ul la acest pas,
+    doar pentru IPv4
+6.  Routerul face update la adresa MAC sursa a pachetului in adresa
+    proprie inainte de a il trimite la urmatorul HOP si adresa MAC
+    destinatie a urmatorului HOP.
+7.  Routerul foloseste functia `send_packet` pentru a trimite pachetul la
+    next hop.
+
+<iframe class="is-fullwidth" height="700" marginheight="0" marginwidth="0" src="slides/forwarding.html">
+</iframe>
 
 Rutele se găsesc în tabela de rutare și constau din două elemente:
 
@@ -29,10 +48,3 @@ exemplul de mai jos.
     192.168.1.0 255.255.255.0                        192.168.1.2 100    1
     192.168.2.0 255.255.255.0                        192.168.2.2 100    2
     192.168.3.0 255.255.255.0                        192.168.3.2 100    3
-
-Ulterior, pentru bonus tabela va contine si intrari IPv6.
-
-    fd00::0:0   ffff:ffff:ffff:ffff:ffff:ffff:ffff:: fe80::0:2   100    0
-    fd00::1:0   ffff:ffff:ffff:ffff:ffff:ffff:ffff:: fe80::1:2   100    1
-    fd00::2:0   ffff:ffff:ffff:ffff:ffff:ffff:ffff:: fe80::2:2   100    2
-    fd00::3:0   ffff:ffff:ffff:ffff:ffff:ffff:ffff:: fe80::3:2   100    3

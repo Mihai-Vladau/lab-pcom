@@ -1,5 +1,7 @@
 # Routing
 
+TODO: Ben eater IP example and why we need it
+
 În primele laboratoare am implementat protocoale de nivel DataLink
 pentru a comunica între două dispozitive. Astăzi vom face o implementare
 priliminara a protocolului IP de nivel Network pentru a permite

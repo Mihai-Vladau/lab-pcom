@@ -31,13 +31,8 @@ uint16_t ntohs(uint16_t netshort)
 struct iphdr *ip_hdr = (struct iphdr *)(packet.payload + sizeof(struct ether_header));
 ```
 
-- Cum pot vedea traficul de pe o interfata? ` tcpdump  `
+- Cum pot vedea traficul de pe o interfata a unui host sau router? Folosind `Wireshark` 
 
-- Cum afisez interfetele unui host? ` ip addr show  `
+- Cum afisez interfetele unui dispozitiv? Din terminalul dispozitivului `ip addr show`
   
 - Ce face daca se trimit multe pachete duplicate? **make distclean** din Linux si **make distclean && make** din cadrul terminalului deschis pentru router.
-
-- Cum folosesc `ip_checksum`?
-```C
-ip\_checksum(ip\_hdr, sizeof(struct iphdr)); /\* initial header checksum = 0 */
-```

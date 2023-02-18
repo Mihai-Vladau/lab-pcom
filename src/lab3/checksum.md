@@ -11,17 +11,17 @@ Un exemplu simplu functie de checksum este suma tuturor octetilor din cadru `mod
 256`. Mai jos gasiti o astfel de implementare.
 
 ```C
-    /* Ca input primim un buffer char *buf de dimensiune int count */
-    uint32_t sum = 0;
-    uint8_t checksum
+/* Ca input primim un buffer char *buf de dimensiune int count */
+uint32_t sum = 0;
+uint8_t checksum
 
-    /* Adaugam in sum fiecare byte din buffer */
-    while (count > 0) {
-        sum += *((uint8_t *) buff)
-        buf += 1;
-        count -= 1;
-    }
-    checksum = sum % 256;
+/* Adaugam in sum fiecare byte din buffer */
+while (count > 0) {
+    sum += *((uint8_t *) buff)
+    buf += 1;
+    count -= 1;
+}
+checksum = sum % 256;
 ```
 
 **Ce facem daca am detectat o erorare?** De cele mai multe ori, la

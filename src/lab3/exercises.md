@@ -4,10 +4,9 @@
 [lab3](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab3).**
 
 Vom construi un protocol DataLink peste cel de data trecuta, astfel, avem deja
-implementata functionalitatea de transmisie de cadre. Avem la
-dispozitie doua servicii: `link_recv` si `link_send` ce se ocupa de framing si
-transmisia cadrelor. Procolul nostru este **encapsulat** in payload-ul acelui
-protocol.
+implementata functionalitatea de transmisie de cadre. Avem la dispozitie doua
+servicii: `link_recv` si `link_send` ce se ocupa de framing si transmisia
+cadrelor. Procolul nostru este **encapsulat** in payload-ul acelui protocol.
 
 ```
    |----------------|
