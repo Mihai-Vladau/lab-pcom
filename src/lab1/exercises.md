@@ -36,9 +36,6 @@ din textul ce apare in terminal.
 
     ---
 
-4.  **(1p)** Realizati aceasi analiza ca si in exercitiul precedent, dar de data
-aceasta folosind `tcpdump`.
-
-5.  **(2p)** Pentru a ne obișnui cu programarea low level, scrieți un utilitar
+4.  **(2p)** Pentru a ne obișnui cu programarea low level, scrieți un utilitar
 similar cu `cat` în C/C++. Acesta trebuie să afișeze conținutul unui fișier,
 linie cu linie la `stdout`.
