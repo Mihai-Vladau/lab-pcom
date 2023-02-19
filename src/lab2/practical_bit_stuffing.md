@@ -23,9 +23,33 @@ Următorul exemplu prezintă o posibila implementare de character stuffing
 folosind `DEL`,`STX` si `ETX`. Presupunem că am cumpărat o placa de
 rețea (NIC) care are în firmware doua funcții `send_byte` si
 `recv_byte`. In general, implementarea unui protocol se face intr-o biblioteca
-pe care atat programul ce ruleaza de la transmitatorul cat si cel de la receptor
+pe care atat programul ce ruleaza la transmitator cat si cel de la receptor
 o folosesc.
 
+Transmiterea este relativ simpla.
+
+``` C
+/* Transmitem date aflae in buffer */
+/* Trimite delimitator */
+send_byte(DLE);
+send_byte(STX);
+
+/* Trimite bytes din frame */
+for (int i = 0; i < size; i++) {
+  /* Facem escape la escape */
+  if (buffer[i] == DLE)
+    send_byte(DLE);
+    
+  send_byte(buffer[i]);
+}
+
+/* Trimite delimitator final */
+send_byte(DLE);
+send_byte(ETX);
+```
+
+Receptia cadrului are o complexitate mai mare, deoarce in exemplul nostru
+`recv_byte` intoarce date aleatoare cand transmitatorul nu trimite nimic.
 
 ``` C
 char c1, c2;
@@ -63,24 +87,3 @@ for (int i = 0; i < max_size; i++) {
 }
 ```
 
-Transmiterea folosind byte stuffing este mult mai usoara.
-
-``` C
-/* Transmitem date aflae in buffer */
-/* Trimite delimitator */
-send_byte(DLE);
-send_byte(STX);
-
-/* Trimite bytes din frame */
-for (int i = 0; i < size; i++) {
-  /* Facem escape la escape */
-  if (buffer[i] == DLE)
-    send_byte(DLE);
-    
-  send_byte(buffer[i]);
-}
-
-/* Trimite delimitator final */
-send_byte(DLE);
-send_byte(ETX);
-```
