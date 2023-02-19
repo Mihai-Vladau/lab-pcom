@@ -6,7 +6,7 @@ ideal** (fara pierderi/coruperi).
 [aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab2),
 tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
 
-1\. **(6p)** Vrem sa implementam un protocol de nivel DataLink care folosește
+**1\.** Vrem sa implementam un protocol de nivel DataLink care folosește
 tehnica byte stuffing pentru a trimite siruri de caractere ca payload. La aceast
 exercitiu o sa presupunem o transmisie de tip Point-to-Point asa ca nu trebuie
 sa specificam destinatia in protocol. Pentru simplitate, payload va avea mereu
@@ -37,7 +37,7 @@ astfel putem face operații precum `((struct Frame) buffer)->frame_delim[0]` sau
 
 ---
 
-2\. **(4p)** Acum ca am reușit sa trimitem primele noastre frame-uri care conțin
+**2\.** Acum ca am reușit sa trimitem primele noastre frame-uri care conțin
 șiruri de caractere, vrem sa extindem protocolul pentru a functionea intr-un
 mediu de transmisie Point-to-Multipoint. Avem mai multe dispozitive legate la
 acelasi cablu (e.g. dispozitivele masoarara tensiunea de pe cablu) si fiecare este
@@ -61,7 +61,7 @@ struct Frame {
 };
 ```
 
-3\. **(1p bonus)**
+**3\.**
 Vrem sa masuram delay-ul pentru a transmite un frame de 100 bytes si unul de
 300. In sender vom trimite un frame ce contine un timestamp, in receiver vom
 masura latenta(diferenta de timp intre timestamp si timpul curent). Ce observam?

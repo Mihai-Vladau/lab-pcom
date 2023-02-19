@@ -22,69 +22,65 @@ superioare permite transferul direct de siruri de caractere.
 Următorul exemplu prezintă o posibila implementare de character stuffing
 folosind `DEL`,`STX` si `ETX`. Presupunem că am cumpărat o placa de
 rețea (NIC) care are în firmware doua funcții `send_byte` si
-`recv_byte`.
+`recv_byte`. In general, implementarea unui protocol se face intr-o biblioteca
+pe care atat programul ce ruleaza de la transmitatorul cat si cel de la receptor
+o folosesc.
 
 
 ``` C
-int recv_frame(char *buffer, int max_size)
-{
-      /* Am primit începutul de frame? */
-      char c1, c2;
-      
-      c1 = recv_byte();
-      c2 = recv_byte();
-      
-      /* Cat timp nu am primit DLE STX citim bytes */
-      while((c1 != DLE) && (c2 != STX)) {
-         c1 = c2;
-         c2 = recv_byte();
-      }
-      
-      /* Am primit inceputul unui frame: DLE STX */
-      for (int i = 0; i < max_size; i++) {
-        char byte = recv_byte();
-        
-        if (byte == DLE) {
-          byte = recv_byte();
-          
-          /* Am primit DLE ETX */
-          if (byte == ETX)
-            return i;
+char c1, c2;
 
-          /* Dupa DLE, trebuie sa primim alt DLE,
-             altfel frame-ul nu este bine structurat */ 
-          else if (byte != DLE)
-            return -1;
-        }
+c1 = recv_byte();
+c2 = recv_byte();
 
-        /* Punem in buffer continutul frame-ului */    
-        buffer[i] = byte; 
-      }
-      
-      return max_size;
+/* Cat timp nu am primit DLE STX citim bytes. Atentie la modul in care salvam
+ * byte-ul precedent. */
+while((c1 != DLE) && (c2 != STX)) {
+  c1 = c2;
+  c2 = recv_byte();
+}
+
+/* Am primit inceputul unui frame: DLE STX */
+for (int i = 0; i < max_size; i++) {
+	char byte = recv_byte();
+
+  /* Daca am primit un escape */
+	if (byte == DLE) {
+	  byte = recv_byte();
+	  
+	  /* Am primit DLE ETX */
+	  if (byte == ETX)
+	    return i;
+
+	  /* Dupa DLE, trebuie sa primim alt DLE,
+	     altfel frame-ul nu este bine structurat */ 
+	  else if (byte != DLE)
+	    return -1;
+	}
+
+	/* Punem in buffer continutul frame-ului */    
+	buffer[i] = byte; 
 }
 ```
 
-Transmițătorul, mult mai ușor poate fi implementat astfel.
+Transmiterea folosind byte stuffing este mult mai usoara.
 
 ``` C
-void send_frame(char *frame, int frame_size)
-{
-   /* Trimite delimitator */
-   send_byte(DLE);
-   send_byte(STX);
-   
-   /* Trimite bytes din frame */
-   for (int i = 0; i < frame_size; i++) {
-      /* Facem escape la escape */
-      if (frame[i] == DLE)
-        send_byte(DLE);
-        
-      send_byte(frame[i]);
-   }
-   
-   /* Trimite delimitator final */
-   send_byte(DLE);
-   send_byte(ETX);
+/* Transmitem date aflae in buffer */
+/* Trimite delimitator */
+send_byte(DLE);
+send_byte(STX);
+
+/* Trimite bytes din frame */
+for (int i = 0; i < size; i++) {
+  /* Facem escape la escape */
+  if (buffer[i] == DLE)
+    send_byte(DLE);
+    
+  send_byte(buffer[i]);
 }
+
+/* Trimite delimitator final */
+send_byte(DLE);
+send_byte(ETX);
 ```
