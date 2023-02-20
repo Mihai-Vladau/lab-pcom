@@ -11,6 +11,7 @@ build-dir = "public"
 [output.html]
 additional-css = ["./assets/custom.css", "tabbed-code-blocks.css"]
 additional-js = ["tabbed-code-blocks.js"]
+mathjax-support = true
 git-repository-url = "https://gitlab.cs.pub.ro/pcom/labs"
 edit-url-template = "https://gitlab.cs.pub.ro/pcom/labs/edit/main/{path}"
 

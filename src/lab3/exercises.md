@@ -29,11 +29,11 @@ de corupere a pachetelor.
 
 ---
 
-**2\.** (4p) Vom modifica implementarea precedenta pentru a folosi **CRC 32** in
+**2\.** Vom modifica implementarea precedenta pentru a folosi **CRC 32** in
 loc de checksum. Vom inlocui campul de checksum cu unul de 32 de biti numit
 `Frame check sequence` ce va contine valoarea `CRC32` calculata. 
 
-**3\.** (1p) Vom modifica protocolul pentru a realiza o **retransmisie simpla**.
+**3\.** Vom modifica protocolul pentru a realiza o **retransmisie simpla**.
 Transmitatorul va trimite un cadru si va astepta un raspuns de la receptor.
 Receptorul daca detecteaza un cadru corupt, va trimite un cadru prin care il va
 informa pe transmitator de acest lucru (NACK), altfel, **va trimite o confirmare

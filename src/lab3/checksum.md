@@ -40,7 +40,7 @@ Cadru la receptor :  8 20  5 33  (8 + 20 + 5 = 33 % mod 256 = 33)
 În acest exemplu, chiar dacă conținutul **mesajului s-a schimbat, checksum-ul
 calculat a fost același**, existând o șansă de 1/256 (256 - de la operatorul de
 modulo) ca o eroare să nu fie detectată. Pentru a rezolva această problemă, s-a
-ales folosirea unor algoritmi precum **Cyclic Redundancy Codes (CRC)(()).
+ales folosirea unor algoritmi precum **Cyclic Redundancy Codes (CRC)**.
 
 ---
 **Note**
