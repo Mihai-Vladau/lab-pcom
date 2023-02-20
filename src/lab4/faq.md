@@ -8,25 +8,7 @@
 
 - Valorile primite pe retea nu coincid cu valorile la care ma asteptam. 
 
----
-**Note**
-
-Atentie la [network order vs host order](https://stackoverflow.com/questions/32205546/confused-with-network-byte-order-and-host-byte-order)
-
----
-
-* Cum fac trecerea intre network si host byte order?
- 
-```C
-#include <arpa/inet.h>
-
-uint32_t htonl(uint32_t hostlong); 
-uint16_t htons(uint16_t hostshort); 
-uint32_t ntohl(uint32_t netlong);
-uint16_t ntohs(uint16_t netshort)
-```
-
-  - Cum extrag header-ul IP dintr-un pachet de tip msg? 
+- Cum extrag header-ul IP dintr-un pachet de tip msg? 
 ```C
 struct iphdr *ip_hdr = (struct iphdr *)(packet.payload + sizeof(struct ether_header));
 ```

@@ -92,8 +92,9 @@
   - [send()/recv()](lab7/send.md)
   - [Exemplu client](lab7/client.md)
   - [Exemplu server](lab7/server.md)
-- [Multiplexare I/O](lab7/multiplexing)
+- [Multiplexare I/O](lab7/multiplexing.md)
 - [Exerciții](lab7/exercises.md)
+- [Exerciții 2](lab7/exercises2.md)
 
 # 08. Congestion Control
 ----
