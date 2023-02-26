@@ -49,13 +49,12 @@
 - [Protocoale utilizate](lab4/protocols.md)
   - [Ethernet](lab4/ethernet.md)
   - [IPV4](lab4/ipv4.md)
+    - [Adrese IP](lab4/ip_addresses.md)
 - [Procesul de forward](lab4/forwarding.md)
   - [Longest Prefix Match](lab4/lpm.md)
 - [Infrastrucutra](lab4/setup.md)
 - [Testare](lab4/testing.md)
 - [Exerciții](lab4/exercises.md)
-- [FAQ](lab4/faq.md)
-
 
 # 05. Procolul UDP. Fereastra glisanta. Mininet.
 ----

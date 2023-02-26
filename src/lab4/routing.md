@@ -1,23 +1,25 @@
 # Routing
 
-TODO: Ben eater IP example and why we need it
+O sa consideram acuma urmatorul scenariu din figura urmatoare. In marile capitale ale europei
+avem mai multe dispozitive. De exemplu, in Londra, avem 4 dispozitive conectate prin Ethernet
+(3 calculatoare si un dispozitiv pe care il vom numi **router**). La fel si in Bucuresti.
+Dispozitivele numite router sunt conectate printr-un protocol de level 2 de tip Point-to-Point.
 
-În primele laboratoare am implementat protocoale de nivel DataLink
-pentru a comunica între două dispozitive. Astăzi vom face o implementare
-priliminara a protocolului IP de nivel Network pentru a permite
-comunicarea la distanță folosind dispozitive de rutare. În cadrul
-laboratorului vom implementa dată plane-ul unui router simplu. Dacă dată
-plane-ul se ocupă cu procesarea pachetelor, control plane-ul se referă
-la procesul de populare al tabelelor de rutare. Un router are mai multe
-interfețe și poate recepționa datagrame pe oricare dintre acestea.
-Routerul trebuie să transmită pachetul mai departe în funcție de
-mulțimea de reguli din tabela de rutare. În general, tabela de rutare
-conține următoarele informații:
+![](images/ip_intro.png)
 
-  - Interfata pe care trebuie sa trimita pachetul
-  - Adresa IPv4 sau IPv6 a urmatorului hop
-  - Prioritatea rutei(metric)
+Ce am vrea sa facem este sa trimitem un cadru de la `Host A`, in Londra, la
+`Host B`, in Bucuresti. Daca `Host A`, trimite un cadru de nivel 2, in acest
+caz **Ethernet** cu adresa destinatie `MAC B`, acesta nu ar fi considerat de
+niciunul dintre dispozitive pentru ca nimeni din Londra nu are aceastra adresa
+MAC. Daca in schimb, am modifica aceste dispozitive numite **routere** sa stie unde
+se afla fiecare adresa MAC din toata europa, cel din Londra ar primi un cadru Ethernet
+de la Host A cu destinatia `MAC B` si ar trimite continutul acestuia catre Paris
+folosind protocolul de tip PPP dintre acestea. Totusi, intre Londra si Paris
+este o conexiune de tip PPP, destinatia se pierde intre aceste conexiuni
+deoarce protocoalele de tip PPP nu folosesc o destinatie.
 
-Se cere implementarea procesului de forward pe baza unei tabele statice.
-Nu trebuie sa implmentati algoritmii de populare a tabelei de rutare
-precum RIP, OSPF, BGP.
+Avem nevoie de un protocol peste nivelul DataLink care sa se ocupe cu
+identificarea si transmisia intre ceea ce vom numi de acum **retele** (e.g.
+reteaua din Bucuresti). In acest scop, a fost dezvoltat protocolul **IP Protocol
+(IP)** de nivel network. Astfel, o **datagrama** IP va fi encapsulata atat in
+protocolul Ethernet cat si in PPP, si **routerele** se vor ocupa de transmisie.

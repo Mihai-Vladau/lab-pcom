@@ -1,22 +1,25 @@
 # Setup
 
 Pentru a simula o retea virtuala vom folosi
-[Mininet](http://mininet.org/). Vom avea nevoie de pachetele **mininet**
-si **openvswitch-testcontroller** pentru a simula reteaua si
-**python-click** si **python-scapy** pentru checker.
+[Mininet](http://mininet.org/):
 
-```zsh
+```bash
 sudo apt update
 sudo apt install mininet openvswitch-testcontroller tshark python3-click python3-scapy xterm
 sudo pip3 install mininet
 ```
 
-Pentru a avea un font mai mare in terminalele deschise de mininet:
+Dupa ce am instalat Mininet, vom folosi urmatoarea comanda pentru a creste
+dimensiunea fontului in terminalele pe care le vom deschide.
 
-```
+```bash
 echo "xterm*font: *-fixed-*-*-*-18-*" >> ~/.Xresources 
 xrdb -merge ~/.Xresources
 ```
+
+Cand o sa rulam simularea, e posibil sa intalniti urmatoarea eroare:
+`Exception: Please shut down the controller which is running on port 6653:`. 
+Pentru a rezolva problema, va trebui sa rulati `pkill ovs-test`.
 
 ---
 **NOTE**

@@ -1,13 +1,10 @@
 ### Testare
 
-Pentru testare vom folosi utilitarele puse la dispozitie de linux pe cei
-4 hosti precum si cele doua teste automate. Reteaua simulata are
-urmatoarea structura:
+Pentru testare vom folosi utilitarele puse la dispozitie de linux pe cei 4 hosti
+precum. Vom folosi comanda `ping` pentru a verifica conectivitatea. Reteaua
+simulata are urmatoarea structura:
 
 ![topology.png](images/topology.png)
-
-Testele vor verifica conectivitatea intre toate perechile de hosti atat
-pentru IPv4,cat si pentru IPv6(exclunzand loopback).
 
 Exmplu de output pentru comanda **python topo.py**
 
@@ -28,32 +25,51 @@ host0 host1 host2 host3 router
 c0 
 *** Starting 0 switches
 
-ping PASSED
-ping6 PASSED
 *** Starting CLI:
 mininet>
 ```
 Din terminal vom putea rula terminale pentru fiecare host:
 
 ``` Bash
+# porneste un terminal pe host
 mininet> host1 xterm&
 ```
 
 Din terminalul deschis de pe host1 vom putea rula `wireshark`
 
 ```Bash
+# Ruleaza wireshark
 sudo wireshark&
 ```
 
-De asemenea, putem rula routerul implementat manual:
-
-    mininet> router xterm&
-
-Din terminalul deschis
-
+Implementarea de astazi va rula pe router:
 ```Bash
-killall router
+mininet> router xterm&
+```
+
+Din terminalul routerului, vom rula executabilul pe care il vom dezvolta astazi:
+```Bash
 make
-# Vom putea vedea output-ul de la printf
+# Vom putea vedea output-ul de la printf aici
 ./router
 ```
+
+Pentru verificare, vom folosi comanda `ping`, daca implementarea
+este corecta, vom vedea un output similar cu urmatorul:
+
+```
+❯ ping host_ip
+PING host_ip (host_ip) 56(84) bytes of data.
+64 bytes from host_ip: icmp_seq=1 ttl=58 time=21.2 ms
+64 bytes from host_ip: icmp_seq=2 ttl=58 time=21.5 ms
+64 bytes from host_ip: icmp_seq=3 ttl=58 time=20.6 ms
+```
+
+---
+**Note**
+
+Din terminalul unui dispozitiv putem rula `ip address show`
+pentru a vedea toate interfetele disponibile si adresele IP
+de pe acestea.
+
+---
