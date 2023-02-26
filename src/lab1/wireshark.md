@@ -2,44 +2,45 @@
 
 
 ## Wireshark
-Wireshark este o aplicatie folosita pentru analiza traficului de retea de pe un
-un dispozitiv. Acesta se gaseste in majoritatea repository-urilor si poate fi
-instalat astfe:
+Wireshark este o aplicație folosită pentru analiza traficului de rețea de pe un
+dispozitiv. Acesta se găsește în majoritatea repository-urilor și poate fi
+instalat astfel: 
 
 ```Bash
 sudo apt install wireshark
 ```
 
-Pe Linux intalnim conceptul de **network interface**. De exemplu `eth0` este
-interfata pentru Ethernet (cablu), iar `wlp0s20f3` este de wireless. Pentru a
-putea intercepta traficul pe o astfel de interfata trebuie sa avem root.
+Pe Linux întâlnim conceptul de **network interface**. De exemplu `eth0` este
+interfață pentru Ethernet (cablu), iar `wlp0s20f3` este de wireless. Pentru a
+putea intercepta traficul pe o astfel de interfață trebuie să rulăm ca root.
 
 ```Bash
 sudo wireshark
 ```
 
-Wireshark are o interfata simpla, pe fereastra ce se deschide vor aparea
-interfetele disponibile. Pe calculator pe care a fost facut screenshot-ul,
-apar mai multe interfete precum `wlp0s20f3`, `vmnet`, etc.
+Wireshark are o interfață simplă -- pe fereastra ce se deschide vor apărea
+interfețele disponibile. Pe calculatorul pe care a fost făcut screenshot-ul, apar
+mai multe interfețe precum `wlp0s20f3`, `vmnet`, etc. 
 
 ![](images/wireshark1.png)
 
+Pentru a începe capturarea traficului de pe o interfață, trebuie să selectăm
+interfața, după care să dăm click pe butonul `Capture` din stânga sus.
 
-Pentru a incepe capturarea traficului de pe o interfata, trebuie sa selectam
-interfata, si dupa sa dam click pe butonul `Capture` din stanga sus.
-
-Pachetele care sunt capturate apar in prima fereastra. Aici putem vedea
-diferite informatii, precum adresa sursa, protocolul, timpul. Daca dam click pe
-un pachet, in fereastra de la mijloc vor aparea toate informatiile despre
-acesta. In cazul de fata, vedem un pachet ce este compus din trei protocoale:
-**Ethernet, Internet Protocol 4 (IPv4) si Transmission Control Protocol (TCP)**. In fereastra
-am extins doar continutul TCP al pachetului. Fereastra de jos indica continutul
-pachetului sub forma de bytes.
+Pachetele capturate apar în prima fereastră. Aici putem vedea diverse
+informații, precum adresa sursă, protocolul, timpul la care a fost capurat
+pachetul. Dacă dăm click pe un pachet, în fereastră de la mijloc vor apărea
+toate informațiile despre acesta. În cazul de față, vedem un pachet
+compus de trei protocoale: **Ethernet, Internet Protocol 4 (IPv4) și
+Transmission Control Protocol (TCP)**. În fereastră, am extins doar conținutul
+TCP al pachetului. Fereastră de jos indică conținutul pachetului sub formă de
+octeți.
 
 ![](images/wireshark2.png)
 
-**Bara de filtrare**. Wireshark permite filtrarea pachetelor, in bara unde apare
-`Apply a display filter` putem adauga filtre precum
+**Bară de filtrare**. Wireshark permite filtrarea pachetelor: în bara unde
+apare `Apply a display filter` putem adaugă filtre precum:
+
 
 ```
 // Doar pachete ce au adresa IP sursa sau destinatia 192.0.2.1

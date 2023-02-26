@@ -2,7 +2,7 @@
 
 # Accesarea unei pagini Web
 
-1\. În orice browser accesați website-ul <http://example.com/>
+1\. În orice browser, accesați website-ul <http://example.com/>
 
 2\. Vom realiza același lucru de mână:
 
@@ -11,12 +11,13 @@
   funcționează ca un server și rulează un serviciu HTTP (Hypertext Transfer
   Protocol), folosit de World Wide Web. Dacă totul decurge conform planului,
   veți vedea mesajul `Connected to example.com.`.
-  - Scrieți `GET / HTTP/1.1`. Aceasta reprezintă calea către resursa pe care dorim
-  să o accesăm.
+  - Scrieți `GET / HTTP/1.1`. Aceasta reprezintă acțiunea dorită (`GET`), calea
+  către resursa pe care dorim să o accesăm (`/`) și versiunea de protocol
+  folosită (`HTTP/1.1`)
   - Scrieți `Host: example.com` - Specifică gazda, de la care dorim să accesăm
   resursa.
   - Scrieți `Connection: close` - Specifică serverului că nu vom mai trimite
-  cereri după aceasta. 
+  cereri după aceasta.
   - Apăsați `Enter`. Acesta trimite o linie goală care reprezintă faptul că am
   terminat cu cererea HTTP.
   - Dacă totul decurge conform planului, veți vedea un răspuns similar cu cel pe

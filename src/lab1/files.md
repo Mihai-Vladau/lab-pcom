@@ -11,7 +11,7 @@ Fiecare proces are propria sa tabelă de file descriptors.
 
 Un program are inițial 3 file descriptors: 0 - `stdin`, 1 - `stdout` si 2 -
 `stderr`. În general, pentru primul fisier pe care il deschidem cu open, o sa
-primim ca file descriptor valoare 3.
+primim ca file descriptor valoarea 3.
 
 ---
 
@@ -91,7 +91,7 @@ int main(void)
 ```
 
 ---
-**Note**
+**NOTĂ**
 
 O bună practică pe care o recomandăm este să verificați valoarea de retur pentru
 orice apel de funcție și să afișați mesaje corespunzătoare de eroare.

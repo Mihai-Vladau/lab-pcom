@@ -6,27 +6,27 @@ transmisie** (link).
 
 Exemple de medii de transmisie:
 - wireless
-- cablue electric
+- cablu electric
 - fibră optică
 - semnale de fum
 
 ![](images/smoke-signal.gif)
 
-În cazul comunicației prin cablu, nivelul fizic se ocupă cu codificarea bitilor
+În cazul comunicației prin cablu, nivelul fizic se ocupă cu codificarea biților
 în semnale electrice. Un exemplu de codificare este următoarea:
 
-Transmitator (Sender):
-- **la fiecare milisecundă** cablul electric va fi conectat la 5V pentru a transmite bitul 1 si la 0V pentru a transmite bitul 0. 
+Transmițător (Sender):
+- **la fiecare milisecundă** cablul electric va fi conectat la 5V pentru a transmite bitul 1 și la 0V pentru a transmite bitul 0.
 
 Receptor (Receiver):
-- la fiecare milisecundă va masura tensiunea de pe fir
+- la fiecare milisecundă va măsura tensiunea de pe fir
 
 ![](images/2_28.png)
 
 ---
 
-**Rată de transmisie (bit rate)** reprezintă numărul de biți transmisi pe
-secundă. În exemplul cu cablul electric, rata de transmisie este de 1 bit pe
-milisecundă.
+**Rata de transmisie (bit rate)** reprezintă numărul de biți transmiși pe
+secundă. În exemplul cu cablul electric, rata de transmisie este de 1000 de biți pe
+secundă.
 
 ---

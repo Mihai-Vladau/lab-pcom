@@ -1,6 +1,6 @@
 # Monitorizarea traficului
 
-Pentru o mai buna intelege a protocoalelor pe care le folosim si pe care urmeaza
-sa le dezvoltam, vom folosi doua aplicatii pentru a captura traficul si a il
-analiza: Wireshark si tcpdump. Aceste doua unelte vor fi esentiale pe parcursul
-materiei.
+Pentru o mai bună înțelegere a protocoalelor pe care le folosim și pe care
+urmează să le dezvoltăm, vom folosi două aplicații pentru a captura traficul și
+a îl analiza: Wireshark și tcpdump. Aceste două unelte vor fi esențiale pe
+parcursul materiei.

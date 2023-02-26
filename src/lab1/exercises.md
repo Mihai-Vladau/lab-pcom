@@ -2,14 +2,15 @@
 
 -----
 
-**1\.** Vrem să ne pregătim pentru a trimite date in format binar
+**1\.** Vrem să ne pregătim pentru a trimite date în format binar
     peste un mediu de transmisie. În fișierul de
-    [aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/raw/master/lab1/ex3.txt)
-    avem un array de structuri de tipul `Packet` in format binar.  Realizați un
+    [aici](https://gitlab.cs.pub.ro/protocoale-de-comunicație/pcom-laboratoare-public/-/raw/master/lab1/ex3.txt)
+    avem un array de structuri de tipul `Packet` în format binar.  Realizați un
     program în C/C++ care să citească array-ul cu elemente de tip `Packet` din
     acest fișier și să afișeze conținutul din payload al fiecărei intrări.
-    Procesul prin care acest fisier a fost creat se numeste **serializare** si
-    il vom intalni atunci cand vom serializa datele pentru a fi trimise spre retea.
+    Procesul prin care acest fișier a fost creat se numește **serializare** și
+    îl vom întâlni atunci când vom serializa datele pentru a fi trimise spre rețea.
+    Procesul invers, pe care îl veți implementa, se numește **deserializare**.
 
 ```C
 struct Packet {
@@ -21,17 +22,17 @@ struct Packet {
 
 **2\.** Vom folosi `telnet -4 towel.blinkenlights.nl` pentru a ne conecta
 la un **server TCP**. Acest server trimite un șir de biți către noi, iar telnet
-îl afișează pe ecran (`stdout`). Daca totul a mers bine, ar trebui sa vedeti
-prima scena din Star Wars in format ASCII.
+îl afișează pe ecran (`stdout`). Dacă totul a mers bine, ar trebui să vedeți
+prima scenă din Star Wars în format ASCII.
 
-**3\.** Folosind `Wireshark` vom analiza traficul generat de catre comanda
-`telnet` de la exercitiul precedent. Identificati un pachet ce contine bucati
-din textul ce apare in terminal.
+**3\.** Folosind `Wireshark` vom analiză traficul generat de către comanda
+`telnet` de la exercițiul precedent. Identificați un pachet ce conține bucăți
+din textul ce apare în terminal.
 
 ---
 **Note**
 
-In exemplele de filtre pe care le-am vazut pana acuma erau utilizate doar
+În exemplele de filtre pe care le-am văzut până acuma erau utilizate doar
 adrese IP (e.g. `ip.addr == 127.0.0.1`).  Pentru a afla adresa ip a
 `towel.blinkenlights.nl` vom folosi `host towel.blinkenlights.nl`.
 
@@ -39,4 +40,4 @@ adrese IP (e.g. `ip.addr == 127.0.0.1`).  Pentru a afla adresa ip a
 
 **4\.**  Pentru a ne obișnui cu programarea low level, scrieți un utilitar
 similar cu `cat` în C/C++. Acesta trebuie să afișeze conținutul unui fișier,
-linie cu linie la `stdout`.
+linie cu linie, la `stdout`.

@@ -16,7 +16,7 @@ debugging cum ar fi gdb.
 
 
 ---
-**NOTE**
+**NOTĂ**
 
 Pentru a detecta accesările invalde la memorie, vom compila programul nostru cu
 address sanitization (ASAN) folosind următorul flag: `-fsanitize=address`. Mai

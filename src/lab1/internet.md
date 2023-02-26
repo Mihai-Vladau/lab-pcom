@@ -1,11 +1,11 @@
 # Internetul
 
-Pe baza celor discutate in seciunea precedenta, pe parcursul laboratorului
-vom pune bazele intenretului pe care cu totii il folosim astazi.
+Pe baza celor discutate în secțiunea precedentă, pe parcursul laboratorului vom
+pune bazele internetului pe care cu toții îl folosim astăzi.
 
-La începutul anilor 1970 internetul se rezuma la comunicarea peste un cablu
+La începutul anilor 1970 internetul se rezumă la comunicarea peste un cablu
 între două dispozitive printr-un protocol simplu, dar în doar câțiva ani
-complexitatea a crescut enorm. In figura de mai jos vedem precursorul
+complexitatea a crescut enorm. În figura de mai jos vedem precursorul
 internetului de astăzi,
 [ARPANET](https://www.cybertelecom.org/notes/internet_history70s.htm).
 
@@ -13,7 +13,7 @@ internetului de astăzi,
 
 Pentru a modela cât mai ușor arhitectura Internetului, cercetătorii de la acea
 vreme au propus diferite modele de referință. Dintre acestea, Open Systems
-Interconnection (OSI), modelul propus de Huber Zimmemann, a fost cel mai
+Interconnection (OSI), modelul propus de Huber Zimmerman, a fost cel mai
 influent. Totuși, în practică, modelul dominant de referință folosit este
 TCP/IP. În figura de mai jos, putem vedea cele două modele de referință și o
 serie de protocoale la fiecare nivel. La laborator, vom avea o abordare
