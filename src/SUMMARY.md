@@ -56,7 +56,7 @@
 - [Testare](lab4/testing.md)
 - [Exerciții](lab4/exercises.md)
 
-# 05. Procolul UDP. Fereastra glisanta. Mininet.
+# 05. (Draft) Procolul UDP. Fereastra glisanta. Mininet. 
 ----
 - [Lectură laborator](lab6/lecture.md)
 - [Setup](lab6/setup.md)
@@ -75,11 +75,11 @@
 - [Exerciții](lab6/exercises.md)
 - [Extra](lab6/extra.md)
 
-# 06. Transport reliable peste UDP
+# 06. (Draft) Transport reliable peste UDP
 ----
 - [Transport reliable peste UDP](lab6/reliable_udp.md)
   
-# 07. Protocolul TCP. Multiplexare IO.
+# 07. (Draft) Protocolul TCP. Multiplexare IO.
 ----
 - [Lectură laborator](lab7/lecture.md)
 - [Protocolul TCP](lab7/tcp.md)
@@ -95,10 +95,10 @@
 - [Exerciții](lab7/exercises.md)
 - [Exerciții 2](lab7/exercises2.md)
 
-# 08. Congestion Control
+# 08. (Draft) Congestion Control
 ----
 
-# 09. Protocolul HTTP
+# 09. (Draft) Protocolul HTTP
 ----
 - [Lectură laborator](lab10/lecture.md)
 - [Protocolul HTTP](lab10/http.md)
@@ -109,14 +109,14 @@
 - [Exerciții](lab10/exercises.md)
 
 
-# 10. DNS & E-mail
+# 10. (Draft) DNS & E-mail
 ----
 
-# 11. Masurarea performantei
+# 11. (Draft) Masurarea performantei
 ----
 
-# 12. Securitate
+# 12. (Draft) Securitate
 ----
 
-# 13. QUIC
+# 13. (Draft) QUIC
 ----
