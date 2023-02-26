@@ -3,7 +3,7 @@
 Cum in software ne este mult mai ușor sa lucram la nivel de byte decât bit,
 nivelul fizic ne oferă și un serviciu de trimitere de fluxuri de bytes. În mod
 similar cu bit stuffing, vom folosi mai multe caractere speciale pentru a ne
-delimita frame-ul. Vom folosi `DEL`, `STX` si `ETX` definiti in [tabela
+delimita frame-ul. Vom folosi `DLE`, `STX` si `ETX` definiti in [tabela
 ASCII](https://www.rapidtables.com/code/text/ascii-table.html)
 
 `A B C => DLE STX A B C DLE ETX`
