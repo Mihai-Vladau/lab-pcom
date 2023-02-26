@@ -4,7 +4,7 @@
 
 **1\.** Vrem să ne pregătim pentru a trimite date în format binar
     peste un mediu de transmisie. În fișierul de
-    [aici](https://gitlab.cs.pub.ro/protocoale-de-comunicație/pcom-laboratoare-public/-/raw/master/lab1/ex3.txt)
+    [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/blob/master/lab1/ex3.txt)
     avem un array de structuri de tipul `Packet` în format binar.  Realizați un
     program în C/C++ care să citească array-ul cu elemente de tip `Packet` din
     acest fișier și să afișeze conținutul din payload al fiecărei intrări.
@@ -20,8 +20,9 @@ struct Packet {
 };
 ```
 
-**2\.** Vom folosi `telnet -4 towel.blinkenlights.nl` pentru a ne conecta
-la un **server TCP**. Acest server trimite un șir de biți către noi, iar telnet
+**2\.** Vom folosi `telnet -4 telehack.com` pentru a ne conecta
+la un **server TCP**. In prompt o să scriem `starwars` si enter.
+Acest server trimite un șir de biți către noi, iar telnet 
 îl afișează pe ecran (`stdout`). Dacă totul a mers bine, ar trebui să vedeți
 prima scenă din Star Wars în format ASCII.
 
@@ -34,10 +35,11 @@ din textul ce apare în terminal.
 
 În exemplele de filtre pe care le-am văzut până acuma erau utilizate doar
 adrese IP (e.g. `ip.addr == 127.0.0.1`).  Pentru a afla adresa ip a
-`towel.blinkenlights.nl` vom folosi `host towel.blinkenlights.nl`.
+`telehack.com` vom folosi `host telehack.com`.
 
 ---
 
 **4\.**  Pentru a ne obișnui cu programarea low level, scrieți un utilitar
 similar cu `cat` în C/C++. Acesta trebuie să afișeze conținutul unui fișier,
-linie cu linie, la `stdout`.
+linie cu linie, la `stdout`. Vom folosi API-ul direct peste file
+descriptors (e.g. read, open).
