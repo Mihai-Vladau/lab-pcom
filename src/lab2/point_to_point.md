@@ -13,11 +13,3 @@ dispozitive de la acea vreme (e.g. STANFORD-UTAH).
 
 Exemple de protocoale de nivel 2 dezvoltate pentru comunicare Point-to-Point:
 Point-to-Point Protocol (PPP), High-Level Data Link Control (HDLC)*.
-
----
-**Note**
-
-In figura de mai sus, daca dispozitivele pot sa redirectioneze frame-uri
-(frame-relay) atunci avem o conexiune de tip multipoint.
-
----
