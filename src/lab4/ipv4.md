@@ -23,11 +23,10 @@ schimber informatii prin intermediul unui dispozitiv intermediar numit router. H
 ```
 
 De notat faptul ca astazi nu vom atinge decat campurile `Time to Live`,
-`checksum` si `adresa IP destinatie`.
-
-Campul `Time to Live` este un numar decrementat de fiecare router pentru a evita
-buclele. `checksum` este campul folosit pentru a verifica integritatea
-header-ului IP. `Destionation Address` este adresa IP a destinatiei.
+`checksum` si `adresa IP destinatie`. Campul `Time to Live` este un numar
+decrementat de fiecare router pentru a evita buclele. `checksum` este campul
+folosit pentru a verifica integritatea header-ului IP. `Destionation Address`
+este adresa IP a destinatiei.
 
 Urmatoarea strucura poate fi folosita pentru a reprezenta un pachet IPV4.
 ``` C

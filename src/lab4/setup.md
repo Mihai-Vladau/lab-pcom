@@ -1,7 +1,8 @@
 # Setup
 
-Pentru a simula o retea virtuala vom folosi
-[Mininet](http://mininet.org/):
+Pentru a simula o retea virtuala vom folosi [Mininet](http://mininet.org/).
+Mininet este un simulator de retele ce foloseste in simulare implementari reale
+de kernel, switch si cod de aplicatii.
 
 ```bash
 sudo apt update
@@ -28,6 +29,7 @@ Pentru a rezolva problema, va trebui sa rulati `pkill ovs-test`.
 fie nevoie sa instalati `python-click` si `python-scapy` fiind folosit
 Python 2.
 * Din incercarile noastre, Mininet **nu functioneaza** pe Windows Subsystem
-for Linux. Este recomandat sa folositi Linux nativ sau intr-un mediu virtualizat. 
+for Linux. Este recomandat sa folositi Linux nativ sau intr-un mediu
+virtualizat. 
 
 ---

@@ -52,8 +52,8 @@
     - [Adrese IP](lab4/ip_addresses.md)
 - [Procesul de forward](lab4/forwarding.md)
   - [Longest Prefix Match](lab4/lpm.md)
-- [Infrastrucutra](lab4/setup.md)
-- [Testare](lab4/testing.md)
+- [Mininet](lab4/setup.md)
+  - [Utilizare](lab4/mininet.md)
 - [Exerciții](lab4/exercises.md)
 
 # 05. (Draft) Procolul UDP. Fereastra glisanta. Mininet. 
