@@ -15,24 +15,12 @@ Algoritmul are o specificatie relativ simpla:
   ruta cea mai specifica (adica ruta cu prefixul cel mai mare). Daca
   doua rute au aceeasi specificitate, se va folosi ruta cu cel mai mic metric.
 
-De exemplu:
-```
-IP Destinatie:
-10.4.1.62
-
-Tabela de rutare:
-
-Prefix      Masca
-10.4.1.32     27
-10.4.1.0      24
-10.0.0.0      8
-
-Prefixul ce mai specific este 10.4.1.32/24
-```
-
-Un alte exemplu este cel din urmatoarea imagine, in care routa a doua este cea
+Un exemplu este cel din urmatoarea imagine, in care routa a doua este cea
 mai specifica si urmatorul hop este conectat pe interfata S1.
+
 ![](images/lpm.png)
+
+Ruta 1 nu face match deoarece in acest caz `(destIp & mask) != prefix`. In schimb ruta 2 si 3 fac match. Totusi, dupa cum vedem si in imagine, ruta 2 este mai specifica.
 
 O posibila implementare in `O(n)` a algoritmului este urmatoarea:
 
