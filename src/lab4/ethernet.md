@@ -23,8 +23,8 @@ cadru Ethernet. Pentru campul EtherType ne intereseaza doar valoarea
 
 ``` C
 struct  ether_header {
-    u_char  ether_dhost[6];
-    u_char  ether_shost[6];
-    u_short ether_type;     // ETHERTYPE_IP
+    uint8_t  ether_dhost[6];
+    uint8_t  ether_shost[6];
+    uint16_t ether_type;     // ETHERTYPE_IP
 };
 ```
