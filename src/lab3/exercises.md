@@ -1,9 +1,9 @@
 ## Exerciții
 
-**Pentru laboratorul acesta vom folosi scheletul oferit la adresa:
-[lab3](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab3). Tot
+>Pentru laboratorul acesta vom folosi scheletul oferit la adresa:
+[lab3](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab3). Tot
 acolo se gaseste si un README.md cu functionalitatea disponibila. Pentru a face update la ultima
-varianta a sheletului, folositi `git pull`.**
+varianta a sheletului, folositi `git pull`.
 
 Vom construi un protocol DataLink peste cel de data trecuta, astfel, avem deja
 implementata functionalitatea de transmisie de cadre. Avem la dispozitie doua

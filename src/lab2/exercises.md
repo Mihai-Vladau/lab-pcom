@@ -3,7 +3,7 @@ In cele ce urmeaza vom punele bazele unui mic protocol de nivel DataLink peste u
 ideal** (fara pierderi/coruperi).
 
 > **Scheletul laboratorului se găsește
-[aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab2),
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab2),
 tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
 
 **1\.** Vrem sa implementam un protocol de nivel DataLink care folosește

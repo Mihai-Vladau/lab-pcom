@@ -4,7 +4,7 @@ In laboratorul de astazi vom implementa procesul de forwarding al unui router.
 Topologia este una simpla, avem 4 dispozitive (hosts) conectate la un router
 
 > **Scheletul laboratorului se regaseste la adresa de
-[aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab4). Functionalitatea disponibila este descrisa in README.md**
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab4). Functionalitatea disponibila este descrisa in README.md**
 
 Vom folosi comanda `ping` pentru verifica conectivitatea intre hosts. Pentru
 depanare vom folosi `Wireshark`.
