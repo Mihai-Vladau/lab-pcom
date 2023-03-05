@@ -33,8 +33,8 @@ funcționalitaților disponibile. Acesta porneste un simulator de nivel
 fizic si ruleaza `./recv` si `./send`.
 
 Un sir de caractere precum `char buffer[1024]` reprezintă un sir de bytes,
-astfel putem face operații precum `((struct Frame) buffer)->frame_delim[0]` sau
-`memcpy(buffer, &frame, sizeof(struct Frame))`.
+astfel putem face operații precum `((struct Frame) buffer)->frame_delim_start[0]`,
+`memcpy(buffer, &frame, sizeof(struct Frame))` sau `send_byte(((char *) frame));`
 
 ---
 
