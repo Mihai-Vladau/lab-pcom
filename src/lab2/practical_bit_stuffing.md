@@ -10,14 +10,11 @@ ASCII](https://www.rapidtables.com/code/text/ascii-table.html)
 
 `A B C DLE STX D => DLE STX A B C DLE DLE STX D DLE ETX`
 
-Mai jos avem o diagrama care surprinde transmisia de date folosind
-framing. Vedem cum la nivelul DataLink folosind protocolul nostru simplu
-cu bytes de separare putem oferi un serviciu de trimitere de frames.
+Mai jos avem o diagramă care surprinde transmisia de date folosind framing.
+Vedem cum la nivelul DataLink, folosind protocolul nostru simplu cu bytes de
+separare, putem oferi un serviciu de trimitere de frame-uri.
 
 ![](images/byte_stuffing.png)
-
-Observam ca serviciul pus la dispozitie de nivelul Data Link catre nivele
-superioare permite transferul direct de siruri de caractere.
 
 Următorul exemplu prezintă o posibila implementare de character stuffing
 folosind `DEL`,`STX` si `ETX`. Presupunem că am cumpărat o placa de

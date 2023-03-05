@@ -1,13 +1,13 @@
 # Point-to-Point
 
-Comunicarea Point-to-Point se intampla atunci cand avem doar doua dispozitive.
-In acest caz, dispozitivele nu trebuie sa specifice cui vor sa trimita
+Comunicarea Point-to-Point se întâmplă atunci când avem doar două dispozitive.
+În acest caz, dispozitivele nu trebuie să specifice cui vor să trimită
 frame-urile.
 
 ![](images/point_to_point.png)
 
-In harta de mai jos, putem vedea legaturile Point-To-Point dintre mai multe
-dispozitive de la acea vreme (e.g. STANFORD-UTAH).
+În harta de mai jos, putem vedea legăturile Point-to-Point dintre mai multe
+dispozitive de la acea vreme (de exemplu, STANFORD-UTAH).
 
 ![](images/arpanet_1970_map.png)
 

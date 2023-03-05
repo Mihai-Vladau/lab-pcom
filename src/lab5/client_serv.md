@@ -18,12 +18,14 @@ folosind API-ul de sockets sunt urmatorii:
 4.  *Inchide socket* prin *close()*.
 
 ```
-    Server                 Client
+   +--------+            +--------+
+   | Server |            | Client |
+   +--------+            +--------+                 
        |                      |
        |                      |          Descriere:                                 
     socket()               socket()       socket() - creeaza un endpoint de comunicare
        |                      |           bind() - ataseaza o adresa unui socket
-    bind()                    |           sendto() - trimite o datagrama
+     bind()                   |           sendto() - trimite o datagrama
        |                      |           receive() - primeste o datagrama
     recv_from() <--------  sendto()       close() - elibereaza file descriptorul
        |                      |

@@ -1,4 +1,5 @@
-# Exercitii
+# Exerciții
+
 In cele ce urmeaza vom punele bazele unui mic protocol de nivel DataLink peste un **mediu fizic
 ideal** (fara pierderi/coruperi).
 
@@ -6,11 +7,11 @@ ideal** (fara pierderi/coruperi).
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab2),
 tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
 
-**1\.** Vrem sa implementam un protocol de nivel DataLink care folosește
-tehnica byte stuffing pentru a trimite siruri de caractere ca payload. La aceast
-exercitiu o sa presupunem o transmisie de tip Point-to-Point asa ca nu trebuie
-sa specificam destinatia in protocol. Pentru simplitate, payload va avea mereu
-30 de bytes si nu vom include un camp `size` in header. Frame-ul il putem
+**1\.** Vrem să implementăm un protocol de nivel DataLink care folosește tehnica byte
+stuffing pentru a trimite șiruri de caractere ca payload. La acest exercițiu o
+să presupunem o transmisie de tip Point-to-Point, așa că nu trebuie să
+specificăm destinația în protocol. Pentru simplitate, payload-ul va avea mereu
+30 de bytes și nu vom include un câmp `size` în header. Frame-ul îl putem
 structura astfel:
 
 ```C
@@ -37,16 +38,16 @@ astfel putem face operații precum `((struct Frame) buffer)->frame_delim[0]` sau
 
 ---
 
-**2\.** Acum ca am reușit sa trimitem primele noastre frame-uri care conțin
-șiruri de caractere, vrem sa extindem protocolul pentru a functionea intr-un
+**2\.** Acum că am reușit să trimitem primele noastre frame-uri care conțin
+șiruri de caractere, vrem să extindem protocolul pentru a funcționa într-un
 mediu de transmisie Point-to-Multipoint. Avem mai multe dispozitive legate la
-acelasi cablu (e.g. dispozitivele masoarara tensiunea de pe cablu) si fiecare este
-identificat printr-un intreg. 
+același cablu (de exemplu, dispozitivele care măsoară tensiunea de pe cablu) și
+fiecare este identificat printr-un întreg.
 
-Extindem protocolului nostru prin adaugarea a doua noi campuri, sursa si
-destinatie. Structura de date de mai jos reprezinta continutul frame-ului pe
-care vrem sa il transmitem. Adaptati atat implementarea protocolului din
-sender cat si din receiver pentru a functiona peste noile constrangeri.
+Extindem protocolul nostru prin adăugarea a două noi câmpuri, sursa și
+destinație. Structura de date de mai jos reprezintă conținutul frame-ului pe
+care vrem să-l transmitem. Adaptați atât implementarea protocolului din sender
+cât și din receiver pentru a funcționa peste noile constrângeri.
 
 ```C
 /* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
@@ -61,10 +62,12 @@ struct Frame {
 };
 ```
 
+> In simulatorul nostru avem o conexiune PPP, la acest exercitiu doar vom verifica
+in receiver campul destinatie.
+
 **3\.**
-Vrem sa masuram delay-ul pentru a transmite un frame de 100 bytes si unul de
-300. In sender vom trimite un frame ce contine un timestamp, in receiver vom
-masura latenta(diferenta de timp intre timestamp si timpul curent). Ce observam?
-(Puteti folosi orice metoda de masurare a timpului precum cele prezente
-[articolul
-urmator](https://levelup.gitconnected.com/8-ways-to-measure-execution-time-in-c-c-48634458d0f9).
+Vrem să măsurăm delay-ul pentru a transmite un frame de 100 bytes și unul de
+300. În sender vom trimite un frame ce conține un timestamp, în receiver vom
+măsura latența (diferența de timp între timestamp și timpul curent). Ce
+observăm? (Puteți folosi orice metodă de măsurare a timpului, precum cele
+prezente în [articolul urmator](https://levelup.gitconnected.com/8-ways-to-measure-execution-time-in-c-c-48634458d0f9).

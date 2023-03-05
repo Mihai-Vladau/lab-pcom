@@ -65,6 +65,7 @@
   - [Header UDP](lab5/udp_header.md)
 - [Stop-And-Wait](lab5/stop_and_wait.md)
 - [Fereastra Glisanta](lab5/sliding_window.md)
+  - [Dimensiuena Ferestrei](lab5/window_size.md)
 - [Sockets](lab5/sockets.md)
   - [Comunicare client-server UNIX](lab5/client_serv.md)
   - [socket()](lab5/create_socket.md)

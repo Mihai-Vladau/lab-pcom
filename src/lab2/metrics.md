@@ -1,7 +1,7 @@
 ## Metrici
 
-Pentru a putea studia performanta unui protocol de nivel DataLink ne intereseaza
-urmatoarele metrici:
+Pentru a putea studia performanța unui protocol de nivel DataLink, ne
+interesează următoarele metrici:
 
   - **Bandwidth** - se măsoară în biți / secunda și reprezinta
     cantitatea de informație care poate fi transmisa într-o unitate de
