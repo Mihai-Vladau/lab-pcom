@@ -7,7 +7,7 @@ frame-urile.
 ![](images/point_to_point.png)
 
 În harta de mai jos, putem vedea legăturile Point-to-Point dintre mai multe
-dispozitive de la acea vreme (de exemplu, STANFORD-UTAH).
+dispozitive de la acea vreme (Decembrie 1970): de exemplu, STANFORD-UTAH.
 
 ![](images/arpanet_1970_map.png)
 

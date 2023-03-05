@@ -1,13 +1,13 @@
 # Exerciții
 
-In cele ce urmeaza vom punele bazele unui mic protocol de nivel DataLink peste un **mediu fizic
-ideal** (fara pierderi/coruperi).
+În cele ce urmează vom punele bazele unui mic protocol de nivel DataLink peste un **mediu fizic
+ideal** (fără pierderi/coruperi).
 
 > **Scheletul laboratorului se găsește
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab2),
-tot acolo se găsește și un README.md cu funcționalitatea disponibila**.
+tot acolo se găsește și un README.md cu funcționalitatea disponibilă**.
 
-**1\.** Vrem să implementăm un protocol de nivel DataLink care folosește tehnica byte
+**1\.** Vrem să implementăm un protocol de nivel DataLink care folosește tehnică byte
 stuffing pentru a trimite șiruri de caractere ca payload. La acest exercițiu o
 să presupunem o transmisie de tip Point-to-Point, așa că nu trebuie să
 specificăm destinația în protocol. Pentru simplitate, payload-ul va avea mereu
@@ -15,12 +15,12 @@ specificăm destinația în protocol. Pentru simplitate, payload-ul va avea mere
 structura astfel:
 
 ```C
-/* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */    
+/* Atributul este folosit pentru a anunță compilatorul să nu alinieze structura */    
 __attribute__((packed))    
 /* DELIM | DATE | DELIM */    
 struct Frame {    
     char frame_delim_start[2]; /* DEL STX */    
-    char payload[30];  /* Datele pe care vrem sa le transmitem */    
+    char payload[30];  /* Datele pe care vrem să le transmitem */    
     char frame_delim_end[2]; /* DEL ETX */    
 };
 ```
@@ -28,11 +28,11 @@ struct Frame {
 ---
 **NOTE**
 
-Executați scriptul `./run_experiment.sh` pentru a observa un demo al
-funcționalitaților disponibile. Acesta porneste un simulator de nivel
-fizic si ruleaza `./recv` si `./send`.
+Executați scriptul `./run_experiment.sh` pentru a observă un demo al
+funcționalitaților disponibile. Acesta pornește un simulator de nivel
+fizic și rulează `./recv` și `./send`.
 
-Un sir de caractere precum `char buffer[1024]` reprezintă un sir de bytes,
+Un șir de caractere precum `char buffer[1024]` reprezintă un șir de bytes,
 astfel putem face operații precum `((struct Frame) buffer)->frame_delim_start[0]`,
 `memcpy(buffer, &frame, sizeof(struct Frame))` sau `send_byte(((char *) frame));`
 
@@ -44,21 +44,21 @@ mediu de transmisie Point-to-Multipoint. Avem mai multe dispozitive legate la
 același cablu (de exemplu, dispozitivele care măsoară tensiunea de pe cablu) și
 fiecare este identificat printr-un întreg.
 
-Extindem protocolul nostru prin adăugarea a două noi câmpuri, sursa și
+Extindem protocolul nostru prin adăugarea a două noi câmpuri, sursă și
 destinație. Structura de date de mai jos reprezintă conținutul frame-ului pe
 care vrem să-l transmitem. Adaptați atât implementarea protocolului din sender
 cât și din receiver pentru a funcționa peste noile constrângeri.
 
 ```C
-/* Atributul este folosit pentru a anunta compilatorul sa nu alinieze structura */
+/* Atributul este folosit pentru a anunță compilatorul să nu alinieze structura */
 __attribute__((packed))
 /* DELIM | SOURCE | DEST | PAYLOAD | DELIM */
 struct Frame {
-	char frame_delim_start[2]; /* DEL STX */
-	int source; /* Identificator SURSA */
-	int dest; /* Identificator DESTINATIE */
-	char payload[30]; /* Datele pe care vrem sa le transmitem */
-	char frame_delim_end[2]; /* DEL ETX */
+    char frame_delim_start[2]; /* DEL STX */
+    int source; /* Identificator SURSĂ */
+    int dest; /* Identificator DESTINAȚIE */
+    char payload[30]; /* Datele pe care vrem să le transmitem */
+    char frame_delim_end[2]; /* DEL ETX */
 };
 ```
 
@@ -71,4 +71,5 @@ Vrem să măsurăm delay-ul pentru a transmite un frame de 100 bytes și unul de
 300. În sender vom trimite un frame ce conține un timestamp, în receiver vom
 măsura latența (diferența de timp între timestamp și timpul curent). Ce
 observăm? (Puteți folosi orice metodă de măsurare a timpului, precum cele
-prezente în [articolul urmator](https://levelup.gitconnected.com/8-ways-to-measure-execution-time-in-c-c-48634458d0f9).
+prezente în [articolul următor](https://levelup.gitconnected.com/8-ways-to-measure-execution-time-în-c-c-48634458d0f9).
+
