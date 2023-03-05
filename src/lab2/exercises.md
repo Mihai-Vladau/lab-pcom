@@ -62,8 +62,9 @@ struct Frame {
 };
 ```
 
-> In simulatorul nostru avem o conexiune PPP, la acest exercitiu doar vom verifica
-in receiver campul destinatie.
+> În simulatorul nostru avem o conexiune PPP, la acest exercițiu doar vom verifica
+în receiver câmpul destinație. Protocolul Point-to-Point Protocol face ceva
+similar, are în header un câmp address ce nu este folosit :).
 
 **3\.**
 Vrem să măsurăm delay-ul pentru a transmite un frame de 100 bytes și unul de
