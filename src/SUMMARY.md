@@ -56,29 +56,30 @@
   - [Utilizare](lab4/mininet.md)
 - [Exerciții](lab4/exercises.md)
 
-# 05. (Draft) Procolul UDP. Fereastra glisanta. Mininet. 
+# 05. (Draft) Procolul UDP. Fereastra glisanta.
 ----
-- [Lectură laborator](lab6/lecture.md)
-- [Setup](lab6/setup.md)
-- [Nivelul Transport](lab6/transport.md)
-  - [Porturi](lab6/ports.md)
-- [Protocolul UDP](lab6/udp.md)
-  - [Header UDP](lab6/udp_header.md)
-- [Sockets](lab6/sockets.md)
-  - [Comunicare client-server UNIX](lab6/client_serv.md)
-  - [socket()](lab6/create_socket.md)
-  - [bind()](lab6/bind.md)
-  - [struct sockaddr_in](lab6/sockaddr.md)
-  - [recvfrom()/ sendto()](lab6/recv.md)
-  - [close()/ shutdown()](lab6/close.md)
-- [Sockets in alte limbaje](lab6/beyond.md)
-- [Exerciții](lab6/exercises.md)
-- [Extra](lab6/extra.md)
+- [Lectură laborator](lab5/lecture.md)
+- [Nivelul Transport](lab5/transport.md)
+  - [Porturi](lab5/ports.md)
+- [Protocolul UDP](lab5/udp.md)
+  - [Header UDP](lab5/udp_header.md)
+- [Stop-And-Wait](lab5/stop_and_wait.md)
+- [Fereastra Glisanta](lab5/sliding_window.md)
+- [Sockets](lab5/sockets.md)
+  - [Comunicare client-server UNIX](lab5/client_serv.md)
+  - [socket()](lab5/create_socket.md)
+  - [bind()](lab5/bind.md)
+  - [struct sockaddr_in](lab5/sockaddr.md)
+  - [recvfrom()/ sendto()](lab5/recv.md)
+  - [close()/ shutdown()](lab5/close.md)
+- [Sockets in alte limbaje](lab5/beyond.md)
+- [Exerciții](lab5/exercises.md)
 
 # 06. (Draft) Transport reliable peste UDP
 ----
 - [Transport reliable peste UDP](lab6/reliable_udp.md)
-  
+- [Extra](lab5/extra.md)
+
 # 07. (Draft) Protocolul TCP. Multiplexare IO.
 ----
 - [Lectură laborator](lab7/lecture.md)

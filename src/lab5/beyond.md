@@ -5,8 +5,7 @@ majoritatea interactiunilor cu internetul o sa fie prin intermediul
 API-ul de sockets din sistemul de operare. Spre exemplu, orice implica
 networking in python functioneaza peste o abstractizare de sockets din
 limbaj care cheama apelurile de sistem de linux de sockets. In codul de
-mai jos putem vedea un astfel de exemplu. De notat ca la fel se intampla
-si in Java, Haskell, etc.
+mai jos putem vedea un astfel de exemplu.
 
 <div class="tabbed-blocks">
 

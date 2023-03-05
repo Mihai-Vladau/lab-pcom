@@ -1,4 +1,4 @@
-### Adrese IP
+# Adrese IP
 
 In general, o adresa IP este de forma `10.20.30.40` si este reprezentata pe 32 de biti.
 

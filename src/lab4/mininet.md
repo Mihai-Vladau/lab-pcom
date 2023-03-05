@@ -1,4 +1,4 @@
-## Mininet
+# Mininet
 
 Mininet foloseste python pentru a specifica o topologie. In urmatorul exemplu prezentam o topologie
 formata din 3 dispozitive, dintre care unul actioneaza ca un router.

@@ -4,7 +4,6 @@ Pentru testare vom folosi utilitarele puse la dispozitie de linux pe cei 4 hosti
 precum. Vom folosi comanda `ping` pentru a verifica conectivitatea. Reteaua
 simulata are urmatoarea structura:
 
-![topology.png](images/topology.png)
 
 Exmplu de output pentru comanda **python topo.py**
 

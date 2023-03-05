@@ -17,5 +17,17 @@ folosind API-ul de sockets sunt urmatorii:
 3.  *Trimite/Receptioneaza date* cu apelul *recvfrom()/sendto()*.
 4.  *Inchide socket* prin *close()*.
 
-![](images/apeluri.png)
-![](images/sockets-udp.png)
+```
+    Server                 Client
+       |                      |
+       |                      |          Descriere:                                 
+    socket()               socket()       socket() - creeaza un endpoint de comunicare
+       |                      |           bind() - ataseaza o adresa unui socket
+    bind()                    |           sendto() - trimite o datagrama
+       |                      |           receive() - primeste o datagrama
+    recv_from() <--------  sendto()       close() - elibereaza file descriptorul
+       |                      |
+    send_to()   -------->  recvfrom()
+       |                      |
+    close()                close()
+```

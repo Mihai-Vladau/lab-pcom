@@ -1,4 +1,4 @@
-## Ethernet
+# Ethernet
 
 Ethernet este echivalentul protocolului de DataLink pe care l-am implementat in
 primele laboratoare. Noi vom lucra doar cu **cadre Ethernet** ce sunt transmise

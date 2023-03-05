@@ -1,8 +1,6 @@
 ## Header UDP
 
-Un segment UDP se numeste **datagrama** si este format dintr-un header
-de 8 bytes, urmat de date (In general ne vom referi la datele transmise
-de aplicatie drept **payload**) dupa cum putem observa in figura:
+Header-ul UDP are 8 bytes si are urmatoarea structura:
 
 ```
 0      7 8     15 16    23 24    31
@@ -10,7 +8,6 @@ de aplicatie drept **payload**) dupa cum putem observa in figura:
 |     Source      |   Destination   |
 |      Port       |      Port       |
 +--------+--------+--------+--------+
-|                 |                 |
 |     Length      |    Checksum     |
 +--------+--------+--------+--------+
 ```
@@ -18,7 +15,7 @@ de aplicatie drept **payload**) dupa cum putem observa in figura:
 **Portul sursa** este ales random de catre masina sursa a pachetului
 dintre porturile libere existente pe acea masina. Este un numar pe 16
 biti, intre 0 si 65535. Identifica procesul UDP care a transmis
-segmentul.
+datagrama.
 
 **Portul destinatie** este portul pe care masina destinatie poate
 receptiona pachete. Identifica procesul UDP care va procesa datele
@@ -27,16 +24,16 @@ primite.
 **Length** este lungimea in octeti (bytes) a datagramei (header size +
 data size).
 
-**Checksum** este valoarea sumei de verificare pentru datagrama. In
-sectiunea urmatoare este prezentat modul de calcul a checksum-ului
-pentru un pachet UDP.
+**Checksum** este valoarea sumei de verificare pentru datagrama.
 
----
-**Note**
+Putem folosi urmatoarea structura pentru a reprezenta header-ul UDP:
 
-In cadrul laboratorului nu vom interactiona direct cu header-ul
-UDP ci doar cu datele carate prin acest protocol. Vom utiliza un API
-care ne va returna continutul unui datagrame UDP primita de catre
-sistemul de operare Linux.
-
----
+```c
+struct udphdr
+{
+  uint16_t sport;       /* source port */
+  uint16_t dport;       /* destination port */
+  uint16_t ulen;        /* udp length */
+  uint16_t sum;         /* udp checksum */
+};
+```

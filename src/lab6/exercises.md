@@ -1,31 +1,11 @@
 # Exercitii
 
-**1\.** Plecând de la [schelet de
-cod](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab6).
- oferit, scrieți o pereche de programe (client și server) care să permită transferul unui
-fișier binar de la client la server.
 
-Specificații:
+> **Scheletul laboratorului se regaseste la adresa de
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab4). Functionalitatea disponibila este descrisa in README.md**
 
-1.  Clientul trimite un fisier binar prin UDP, iar serverul il va
-    receptiona datele si le va scrie in fisierul lui. 
-2.  Fișierul trimis de client se va numi **fisier.bin**, iar fișierul
-    salvat de server se va numi **received_file.bin**.
-3.  Clientul va transmite fișierul în calupuri de câte 1024 octeți.
-
----
-**Note**
-
-* Acest exercitiu va fi rulat pe masina locala, nu este necesar sa folositi mininet.
-
-* Pentru a genera fișierul de test folosiți comanda:
-
-    ```bash
-    dd if=/dev/urandom of=file.bin bs=512 count=1000
-    ```
-
-* Pentru a vedea dacă fișierul s-a trimis corect, folosiți **md5sum**. Sumele de control ale celor 2 fișiere trebuie să fie identice. 
----
+**1\.** Vom rula scheletul, si vom deschide pe receiver o instanta de
+`Wireshark` pentru a studia datagrama trimisa de sender.
 
 **1.1** Vom studia folosind **Wireshark** datagramele trimise de catre
 client.

@@ -1,4 +1,4 @@
-## IPv4
+# IPv4
 
 Protocolul IP este utitilzat pentru a permite dispozitivelor conectate in retele diferite sa
 schimber informatii prin intermediul unui dispozitiv intermediar numit router. Header-ul unui
