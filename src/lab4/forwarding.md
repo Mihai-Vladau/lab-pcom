@@ -1,4 +1,4 @@
-# Procesul de forward
+# Procesul de forward (dirijiare)
 
 Un router, pentru a trimite un pachet catre urmatorul dispozitiv (**hop**) va
 trebui sa realizeze mai multe actiuni (proces de forward). Procesul complet de
