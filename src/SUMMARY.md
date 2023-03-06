@@ -50,7 +50,7 @@
   - [Ethernet](lab4/ethernet.md)
   - [IPV4](lab4/ipv4.md)
     - [Adrese IP](lab4/ip_addresses.md)
-- [Procesul de forward](lab4/forwarding.md)
+- [Procesul de forward (dirijiare)](lab4/forwarding.md)
   - [Longest Prefix Match](lab4/lpm.md)
 - [Mininet](lab4/setup.md)
   - [Utilizare](lab4/mininet.md)
