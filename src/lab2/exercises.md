@@ -16,9 +16,8 @@ structura astfel:
 
 ```C
 /* Atributul este folosit pentru a anunță compilatorul să nu alinieze structura */    
-__attribute__((packed))    
 /* DELIM | DATE | DELIM */    
-struct Frame {    
+struct __attribute__((packed)) Frame {    
     char frame_delim_start[2]; /* DEL STX */    
     char payload[30];  /* Datele pe care vrem să le transmitem */    
     char frame_delim_end[2]; /* DEL ETX */    
