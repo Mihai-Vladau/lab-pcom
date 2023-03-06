@@ -50,9 +50,8 @@ cât și din receiver pentru a funcționa peste noile constrângeri.
 
 ```C
 /* Atributul este folosit pentru a anunță compilatorul să nu alinieze structura */
-__attribute__((packed))
 /* DELIM | SOURCE | DEST | PAYLOAD | DELIM */
-struct Frame {
+struct __attribute__((packed)) Frame {
     char frame_delim_start[2]; /* DEL STX */
     int source; /* Identificator SURSĂ */
     int dest; /* Identificator DESTINAȚIE */
