@@ -56,7 +56,7 @@ c2 = recv_byte();
 
 /* Cât timp nu am primit DLE STX citim bytes. Atenție la modul în care salvăm
  * byte-ul precedent. */
-while((c1 != DLE) && (c2 != STX)) {
+while((c1 != DLE) && (c2 != STX) || (c1 == DLE && c2 != STX) || (c1 != DLE && c2 == STX)) {
   c1 = c2;
   c2 = recv_byte();
 }
