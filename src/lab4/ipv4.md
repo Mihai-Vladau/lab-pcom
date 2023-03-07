@@ -31,6 +31,7 @@ este adresa IP a destinatiei.
 Urmatoarea strucura poate fi folosita pentru a reprezenta un pachet IPV4.
 ``` C
 struct iphdr {
+    // The following syntax means that version has 4 bits and ihl 4 bits.
     uint8_t    version:4,// don't care
         ihl:4;        // don't care
     uint8_t    tos;      // don't care
