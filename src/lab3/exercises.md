@@ -24,6 +24,10 @@ de checksum asa cum a fost descris in laborator. Vom folosi structura
 protocolului definita in `common.h`. Receptorul va afisa `Frame corrupted`
 atunci cand detecteaza un cadru corupt.
 
+>  Vom folosi functia `htonl` pentru a trece valoarea pe care vrem o sa o scriem
+in campul `sum` in `Network Order`. Invers, la receiver, vom folosi `ntohl` pentru
+a trece in `Host Order`
+
 ---
 **Note**
 
