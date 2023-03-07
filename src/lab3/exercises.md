@@ -22,9 +22,7 @@ DELIM|PAYLOAD|DELIM -> Laboratorul trecut
 **1\.** In funcția `simple\_csum` din schelet, implementați algoritmul
 de checksum asa cum a fost descris in laborator. Vom folosi structura
 protocolului definita in `common.h`. Receptorul va afisa `Frame corrupted`
-atunci cand detecteaza un cadru corupt.
-
->  Vom folosi functia `htonl` pentru a trece valoarea pe care vrem o sa o scriem
+atunci cand detecteaza un cadru corupt. Vom folosi functia `htonl` pentru a trece valoarea pe care vrem o sa o scriem
 in campul `sum` in `Network Order`. Invers, la receiver, vom folosi `ntohl` pentru
 a trece in `Host Order`
 
@@ -46,12 +44,3 @@ informa pe transmitator de acest lucru (NACK), altfel, **va trimite o confirmare
 (ACK)**. Este la latitudinea voastra de cum veti codifica cele doua tipuri de
 raspunsuri. Vom testa implementarea prin trimiterea unui fisier in chunk-uri ce
 nu depasesc dimensiunea maxima impusa de MTU.
-
----
-**NOTE**
-Pentru a depana problemele va recomandam crash
-course-ul de
-[Debugging](https://ocw.cs.pub.ro/courses/programare/tutoriale/debugging). Nu
-uitati de optiunile de compilare precum address sanitization sau valgrind.
-
----
