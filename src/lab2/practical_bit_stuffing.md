@@ -3,7 +3,7 @@
 Cum în software ne este mult mai ușor să lucrăm la nivel de byte decât bit,
 nivelul fizic ne oferă și un serviciu de trimitere de fluxuri de bytes. În mod
 similar cu bit stuffing, vom folosi mai multe caractere speciale pentru a ne
-delimita frame-ul. Vom folosi `DEL`, `STX` și `ETX` definiți în [tabela
+delimita frame-ul. Vom folosi `DLE`, `STX` și `ETX` definiți în [tabela
 ASCII](https://www.rapidtables.com/code/text/ascii-table.html)
 
 `A B C => DLE STX A B C DLE ETX`
@@ -17,7 +17,7 @@ cu bytes de separare putem oferi un serviciu de trimitere de frames.
 ![](images/byte_stuffing.png)
 
 Următorul exemplu prezintă o posibilă implementare de character stuffing
-folosind `DEL`,`STX` și `ETX`. Presupunem că am cumpărat o placă de
+folosind `DLE`,`STX` și `ETX`. Presupunem că am cumpărat o placă de
 rețea (NIC) care are în firmware două funcții `send_byte` și
 `recv_byte`. În general, implementarea unui protocol se face într-o bibliotecă
 pe care atât programul ce rulează la transmițător cât și cel de la receptor
