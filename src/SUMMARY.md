@@ -18,6 +18,9 @@
   - [File descriptors](lab1/files.md)
 - [Exerciții](lab1/exercises.md)
 
+# Nivelul Datalink
+---
+
 # 02. Datalink. Framing
 ----
 
@@ -41,6 +44,9 @@
 - [Cyclic Redundancy Codes (CRCs)](lab3/crc.md)
 - [Exerciții](lab3/exercises.md)
 
+# Nivelul Retea
+---
+
 # 04. Protocolul IP. Forwarding
 ----
 
@@ -55,6 +61,9 @@
 - [Mininet](lab4/setup.md)
   - [Utilizare](lab4/mininet.md)
 - [Exerciții](lab4/exercises.md)
+
+# Nivelul Transport
+---
 
 # 05. Procolul UDP. Fereastra glisanta.
 ----
@@ -100,6 +109,9 @@
 # 08. (Draft) Congestion Control
 ----
 
+# Nivelul Aplicatie
+---
+
 # 09. (Draft) Protocolul HTTP
 ----
 - [Lectură laborator](lab10/lecture.md)
@@ -113,6 +125,8 @@
 
 # 10. (Draft) DNS & E-mail
 ----
+
+# Networking avansat
 
 # 11. (Draft) Masurarea performantei
 ----
