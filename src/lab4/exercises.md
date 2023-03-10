@@ -47,7 +47,7 @@ este pozitiv, recalculati checksum-ul.
 
 **2.4.** Actualizati header-ul Ethernet al pachetului. In functie de adresa IP a
 destinatiei, vom cauta in tabela MAC adresa MAC a urmatorului hop. Tabela
-este statica si putem interactiona cu ea folosind functiile din `skel.h`.
+este statica si putem interactiona cu ea folosind functiile din `lib.h`.
 
 > Pentru a putea trimite pachetul IP mai departe, trebuie sa completam adresa MAC
 a hostului urmator. In mode normal, tabela MAC este populata folosind protocolul ARP,
