@@ -14,7 +14,9 @@ Pe router va fi rulat manual programul rezultat in urma rularii comenzii
 
 **1\.** Vom deschide o instanta
 de Wireshark pe router. Din oricare dintre hosti, trimiteti un `ping` catre un
-alt host. Din Wireshark studiati pachetul primit. Este util de stiut faptul ca
+alt host. Din Wireshark studiati pachetul primit. Ce protocoale sunt utilizate
+si care este relatia dintre ele?
+Este util de stiut faptul ca
 Wireshark poate asculta in acelasi timp pe mai multe interfete (avem 4 pe
 router).
 
