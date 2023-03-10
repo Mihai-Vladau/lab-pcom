@@ -56,7 +56,7 @@
   - [Utilizare](lab4/mininet.md)
 - [Exerciții](lab4/exercises.md)
 
-# 05. (Draft) Procolul UDP. Fereastra glisanta.
+# 05. Procolul UDP. Fereastra glisanta.
 ----
 - [Lectură laborator](lab5/lecture.md)
 - [Nivelul Transport](lab5/transport.md)
