@@ -9,3 +9,5 @@ accesibila din retea.
 Nivelul retea nu garanteaza transmiterea datelor, nu poate
 detecta erori de transmisie si nu pastreaza ordinea de transmisie. Toate aceste
 lipsuri sunt rezolvate de catre protocoalele de nivel transport.
+
+In general, implementarea protocoalelor de nivel transport se face in sistemul de operare.
