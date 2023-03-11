@@ -5,12 +5,20 @@ UDP peste mai multe link-uri:
 
 ```
       (1 Gb, 1 us)
-Host A <------> Switch <--------> Router <--------> Switch <-------> Host B
+Host A <------>  Router <--------> Switch <-------> Host B
+
+L1, L2, L3 - 10 MBps, 5ms latenta, 0% pierderi de pachete
 ```
 
-**Cum calculam dimensiunea ferestrei?** Link-ul cu cel mai mic BDP va fi bottleneck-ul si va da dimensiunea ferestrei:
-\\( BDP = 1 Gb/s * 1 us = 10^9 b/s * 10^{-6} s = 1000 biti = 1 Kb \\)
+**Cum calculam dimensiunea ferestrei?** Cum toate link-urile au aceasi parametrii, vom calcula prima
+data valoarea BDP-ului (Bandwidth Delay Product):
 
-Vom presupune ca datagramele noastre au un continut de 1500
+\\( BDP = 10 {MB/s} * 5 {ms} = 10 * 10^6 {B/s} * 5 * 10^{-3} {s} = 50000 bytes = 50 KB \\)
 
-\\( Frame_size = [Datagram Size / BDP] \\)
+In cazul in care datagramele pe care le trimitem au cel mult `1500 bytes`, atunci
+pentru a folosi link-ul intr-un mod optim, dimensiunea ferestrei este urmatoarea:
+
+\\( {windows_size} = [{BDP} / {Datagram Size}] = [50000 / 1500] = 30 \\)
+
+> Am presupus ca dimensiunea maxima de `1500 bytes` include si antelele protocoalelor
+de nivel inferior precum IP si Ethernet.
