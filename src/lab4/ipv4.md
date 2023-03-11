@@ -70,4 +70,4 @@ HC' = ~(C + (-m) + m') = HC + (m - m') = HC + m + ~m'
 
 Avem astfel o formula simpla de calculat noul checksum:
 
-\\( NEW\\_CHECKSUM = OLD\\_CHECKSUM + OLD\\_TTL + \sim NEW\\_TTL) \\)
+\\( {new\_checksum = {old\_checksum} + {old\_ttl} + \sim {new\_ttl}) \\)
