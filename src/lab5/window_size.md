@@ -4,8 +4,8 @@ Vom presupune un caz simplu in care 2 hosti pot interschimba datagrame
 UDP peste mai multe link-uri:
 
 ```
-      (1 Gb, 1 us)
-Host A <------>  Router <--------> Switch <-------> Host B
+          L1                L2               L3
+Host A <------> Router <--------> Switch <-------> Host B
 
 L1, L2, L3 - 10 MBps, 5ms latenta, 0% pierderi de pachete
 ```
