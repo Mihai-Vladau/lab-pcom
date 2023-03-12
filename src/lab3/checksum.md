@@ -2,12 +2,12 @@
 
 Adesea, atunci când transmitem date peste un link, este necesar ca receptorul să
 determine dacă cadrul primit a fost corupt. Pentru a face acest lucru,
-**transmițătorul va include un nou câmp (numit checksum)** in protocol,care este
-rezultatul aplicarii unei funcții pe conținutului cadrului. Receptorul poate
+**transmițătorul va include un nou câmp (numit checksum)** in protocol, care este
+rezultatul aplicarii unei funcții pe conținutul cadrului. Receptorul poate
 recalcula această valoare cu datele din cadrul pe care acesta le-a primit și
 detecta cadrele corupte in cazul in care aceste doua valori difera.
 
-Un exemplu simplu functie de checksum este suma tuturor octetilor din cadru `mod
+Un exemplu simplu de functie de checksum este suma tuturor octetilor din cadru `mod
 256`. Mai jos gasiti o astfel de implementare.
 
 ```C
@@ -17,7 +17,7 @@ uint8_t checksum
 
 /* Adaugam in sum fiecare byte din buffer */
 while (count > 0) {
-    sum += *((uint8_t *) buff)
+    sum += *((uint8_t *) buf);
     buf += 1;
     count -= 1;
 }
