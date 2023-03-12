@@ -24,11 +24,14 @@ la receiver. Fisierul va fi trimis in bucati de maxim 150 bytes. Topologia din
 Mininet pe care o vom folosi este urmatoarea:
 
 ``` 
-        L1          L2
-client <--> router <--> server
+             L1               L2
+client (h1) <--> router (r1) <--> server (h2)
 
 Link 1 - 10 Mbps, 5ms delay, 0% packet loss
 Link 2 - 10 Mbps, 5ms delay, 0% packet loss
+
+h1 IP: 192.168.1.100
+h2 IP: 172.16.0.100
 ```
 
 **3** Pentru a folosi link-ul intr-un mod optim, vom modifica implementarea
