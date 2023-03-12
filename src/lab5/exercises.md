@@ -12,10 +12,11 @@ In continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3
 ---
 
 **1\.** Scheletul de cod are o implementare simpla de client-server peste UDP
-folosind API-ul de sockets. Vom deschide pe receiver o instanta de
+folosind API-ul de sockets. Vom deschide pe router o instanta de
 `Wireshark` pentru a studia datagrama trimisa de sender. Cum arata
 datagramele trimise de catre sender? Care este portul sursa?
 
+> Pe `h1` vom rula clientul, iar pe `h2` serverul. Routerul ruleaza pe `r0`.
 
 **2** Plecând de la scheletul de cod implementati
 protocolul **stop-and-wait** pentru a trimite continutul unui fisier de la sender
