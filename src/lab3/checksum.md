@@ -1,25 +1,32 @@
+
 ### Sume de control (checksum)
 
 Adesea, atunci când transmitem date peste un link, este necesar ca receptorul să
 determine dacă cadrul primit a fost corupt. Pentru a face acest lucru,
-**transmițătorul va include un nou câmp (numit checksum)** in protocol, care este
-rezultatul aplicarii unei funcții pe conținutul cadrului. Receptorul poate
+**transmițătorul va include un nou câmp (numit checksum)** în protocol, care este
+rezultatul aplicării unei funcții pe conținutului cadrului. Receptorul poate
 recalcula această valoare cu datele din cadrul pe care acesta le-a primit și
 detecta cadrele corupte în cazul în care aceste două valori diferă.
 
-Un exemplu simplu de functie de checksum este suma tuturor octetilor din cadru `mod
-256`. Mai jos gasiti o astfel de implementare.
+Un exemplu simplu funcție de checksum este suma tuturor octetilor din cadru `mod
+256`. Mai jos găsiți o astfel de implementare.
 
 ```C
-/* Ca input primim un buffer char *buf de dimensiune int count */
-uint32_t sum = 0;
-uint8_t checksum
+uint8_t compute_checksum(const char *buff, size_t count)
+{
+    /* Ca input primim un buffer char *buf de dimensiune int count */
+    uint32_t sum = 0;
+    uint8_t checksum
 
-/* Adaugam in sum fiecare byte din buffer */
-while (count > 0) {
-    sum += *((uint8_t *) buf);
-    buf += 1;
-    count -= 1;
+    /* Adăugăm în sum fiecare byte din buffer */
+    while (count > 0) {
+        sum += *((uint8_t *) buff)
+        buf += 1;
+        count -= 1;
+    }
+
+    checksum = sum % 256;
+    return checksum;
 }
 ```
 
