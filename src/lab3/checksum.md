@@ -1,3 +1,4 @@
+
 ### Sume de control (checksum)
 
 Adesea, atunci când transmitem date peste un link, este necesar ca receptorul să
@@ -5,7 +6,7 @@ determine dacă cadrul primit a fost corupt. Pentru a face acest lucru,
 **transmițătorul va include un nou câmp (numit checksum)** in protocol, care este
 rezultatul aplicarii unei funcții pe conținutul cadrului. Receptorul poate
 recalcula această valoare cu datele din cadrul pe care acesta le-a primit și
-detecta cadrele corupte in cazul in care aceste doua valori difera.
+detecta cadrele corupte în cazul în care aceste două valori diferă.
 
 Un exemplu simplu de functie de checksum este suma tuturor octetilor din cadru `mod
 256`. Mai jos gasiti o astfel de implementare.
@@ -21,14 +22,13 @@ while (count > 0) {
     buf += 1;
     count -= 1;
 }
-checksum = sum % 256;
 ```
 
-**Ce facem daca am detectat o erorare?** De cele mai multe ori, la
-detectia unei erori se va face o retransmisie de catre protocolul de nivel
+**Ce facem dacă am detectat o erorare?** De cele mai multe ori, la
+detecția unei erori se va face o retransmisie de către protocolul de nivel
 superior (e.g. TCP la nivel transport).
 
-O problema a algoritmilor de checksum este simplitatea acestora ce poate cauza
+O problemă a algoritmilor de checksum este simplitatea acestora ce poate cauza
 coliziuni.
 
 ```text
@@ -45,7 +45,7 @@ ales folosirea unor algoritmi precum **Cyclic Redundancy Codes (CRC)**.
 ---
 **Note**
 
-Termenul de checksum a fost folosit initial pentru a descrie algoritmi de tipul
-sume, dar in ziua de azi curpinde si algoritmi mai sofisticati precum CRC.
+Termenul de checksum a fost folosit inițial pentru a descrie algoritmi de tipul
+sume, dar în ziua de azi curpinde și algoritmi mai sofisticați precum CRC.
 
 ---
