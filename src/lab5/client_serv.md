@@ -39,14 +39,15 @@ O implementare simpla de client care trimite o datagrama
 int sockfd
 /* Creeaza un canal de comunicare */
 sockfd = socket(AF_INET, SOCK_DGRAM, 0);
-/* Specifica catre cine vrem sa trimitem, identificat prin perechea
- * <Adresa IP, Port> */
+
+/* Specifica catre cine vrem sa trimitem, identificat prin perechea <Adresa IP, Port> */
 struct sockaddr_in servaddr;
 /* Familia de protocoale, IPV4 pentru noi */
 servaddr.sin_family = AF_INET;
 servaddr.sin_port = htons(1234);
 /* inet_aton face translatia de la sir de caractere la reprezentarea in POSIX a adresei IP */
 inet_aton("12.16.25.13", &servaddr.sin_addr);
+
 // Trimitem din buff, len bytes catre perechea <Adresa IP, Host>
 sendto(sockfd, buff, len, 0,
       (struct sockaddr *)&servaddr, sizeof(servaddr));
@@ -59,6 +60,7 @@ Implementarea server-ului care primeste aceasta datagrama este urmatoarea:
 ```c
 int sockfd
 sockfd = socket(AF_INET, SOCK_DGRAM, 0);
+
 memset(&servaddr, 0, sizeof(servaddr));
 servaddr.sin_family = AF_INET; // IPv4
 /* INADDR_ANY = 0.0.0.0, primim de la orice IP sursa */
@@ -68,10 +70,13 @@ servaddr.sin_port = htons(1234);
 /* Instructam kernel-ul de perechea <Adresa IP, Port> de care procesul
    nostru este interesat */
 bind(sockfd, (const struct sockaddr *)&servaddr, sizeof(servaddr));
+
 struct sockaddr_in client_addr;
 socklen_t clen;
 /* Scrie datele in buf, si perechea de la cine a primit aceste date
    in clinet_addr */
 rc = recvfrom(sockfd, buf, max_buf_data, 0,
                (struct sockaddr *)&client_addr, &clen);
+
+close(sockfd);
 ```
