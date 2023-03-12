@@ -3,11 +3,10 @@
 Porturile sunt conceptul ce ne ajuta sa facem **multiplexare** la nivel
 de aplicatie.
 
-In contextul retelelor de comunicatie, un port este un numar asociat unei
-aplicatii (nu unui host). Daca o aplicatie doreste sa comunice cu alte aplicatii
-(aflate pe masini diferite sau aplicatii ce ruleaza local), aceasta expune un
-port, o locatie logica prin care accepta conexiuni si prin care se realizeaza
-schimbul de date.
+In contextul retelelor de comunicatie, un port este un numar asociat unui
+proces (nu unui host). Daca un proces doreste sa comunice cu alte procese,
+aceasta expune un port, o locatie logica prin care accepta conexiuni si
+prin care se realizeaza schimbul de date.
 
 Aceste numere permit aplicatiilor sa partajeze concurent resursele de
 retea. Serverul de mail nu asteapta terminarea altor procese ce implica
