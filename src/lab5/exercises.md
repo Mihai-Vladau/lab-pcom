@@ -14,7 +14,7 @@ datagramele trimise de catre sender? Care este portul sursa?
 
 **2** Plecând de la scheletul de cod implementati
 protocolul **stop-and-wait** pentru a trimite continutul unui fisier de la sender
-la receiver. Fisierul va fi trimis in bucati de maxim 150 bytes. La final, vom masura
+la receiver. Fisierul va fi trimis in bucati de maxim 1024 bytes. La final, vom masura
 timpul de rulare al serverului. Topologia din Mininet pe care o vom folosi este urmatoarea:
 
 ``` 
