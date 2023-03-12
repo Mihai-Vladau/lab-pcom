@@ -24,7 +24,7 @@ Mininet pe care o vom folosi este urmatoarea:
 
 ``` 
         L1          L2
-sender <--> router <--> receiver
+client <--> router <--> server
 
 Link 1 - 10 Mbps, 5ms delay, 0% packet loss
 Link 2 - 10 Mbps, 5ms delay, 0% packet loss
