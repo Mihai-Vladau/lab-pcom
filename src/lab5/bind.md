@@ -1,8 +1,9 @@
 ## bind()
 
 Utilizata in server pentru lega un socket de un port si eventual de un
-subnet. Pentru a afla mai multe informatii, putem accesa [5.3
-bind()—What port am I on?](https://beej.us/guide/bgnet/html/#bind).
+subnet. Practic, bind este folosit pentru a instructa implementarea de
+networking din kernel sa trimita acestui proces doar continutul datagramelor
+ce au ce au un anume port destinatie.
 
 ``` C
 #include <sys/types.h>
@@ -30,4 +31,5 @@ Explicatii:
 * myaddr - Structura sockaddr ce contine informatii despre adresa IP si port  
 * addrlen - lungimea lui my_addr
 
-Observam ca apelul bind utilizeaza o variabila de tip **`struct sockaddr_in`**.
+Pentru a afla mai multe informatii, putem accesa [5.3
+bind()—What port am I on?](https://beej.us/guide/bgnet/html/#bind).
