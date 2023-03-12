@@ -7,7 +7,7 @@
 ---
 **Note**
 
-In continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topology.py`.
+In continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topo.py`.
 
 ---
 
