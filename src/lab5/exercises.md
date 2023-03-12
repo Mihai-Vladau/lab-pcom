@@ -2,7 +2,7 @@
 
 
 > **Scheletul laboratorului se regaseste la adresa de
-[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab5). Functionalitatea disponibila este descrisa in README.md. In continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topo.py`. **
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab5). Functionalitatea disponibila este descrisa in README.md. In continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topo.py`.**
 
 
 **1\.** Scheletul de cod are o implementare simpla de client-server peste UDP
@@ -34,12 +34,13 @@ h2 IP: 172.16.0.100
 Dupa ce am testat manual ca implementarea este corecta, vom folosi `sudo python3 topo.py benchmark`
 pentru a masura performanta implementarii noastre. De exemplu, dat fiind ca avem un delay de
 `5 ms`, observam un runtime total al serverului de `30 ms`, din care `10 ms` cat a stat blocat
-in recv ca sa ajunga datagrama la el si alte `20 ms` din alte surse (e.g. overhead de la OS).
-
+in recv ca sa ajunga datagrama la el si alte `20 ms` din alte surse (e.g. overhead de la OS). Exemplu de output:
+```
 ##### Benchmark results #####
 [Server] Received: Hello world!
 Total time = 0.030401 seconds
 #############################
+```
 
 ---
 
