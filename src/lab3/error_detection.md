@@ -1,7 +1,7 @@
 # Detectarea erorilor de transmisie
 
-În timpul transmiterii de date, pot apărea **erori*. Acestea se pot manifesta ca
-biți ale căror valori sunt schimbate într-un cadru. Întâlnim două tipuri de
+În timpul transmiterii de date, pot apărea *erori*. Acestea se pot manifesta ca
+biți al căror valorile sunt schimbate într-un cadru. Întâlnim două tipuri de
 erori la nivelul legăturii de date:
 
 * cadrele pot fi corupte

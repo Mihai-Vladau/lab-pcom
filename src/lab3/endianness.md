@@ -1,12 +1,12 @@
 # Endianness
 
-In functie de ordinea in care un sir de octeti este **stocat in memorie** avem doua interpretari: **Little Endian** si **Big Endian**. Reprezentarea cu care suntem cel mai bine obisnuiti este Big Endian, asa cum reprezentam datele pe foaie, cel mai semnificativ byte este primul. In imaginea de mai jos avem un exemplu de cum un int pe 32 de biti, `0x01020304` poate avea valori diferite in functie de cum este interpretat. De notat faptul ca endianness-ul este acelasi pentru un char (1 byte)
+În funcție de ordinea în care un șir de octeti este **stocat în memorie** avem două interpretări: **Little Endian** și **Big Endian**. Reprezentarea cu care suntem cel mai bine obișnuiți este Big Endian, așa cum reprezentăm datele pe foaie, cel mai semnificativ byte este primul. În imaginea de mai jos avem un exemplu de cum un `int` pe 32 de biți, `0x01020304` poate avea valori diferite în funcție de cum este interpretat. De notat faptul că endianness-ul este același pentru un char (1 byte)
 
 ![](images/endianness_figure1.webp)
 
-In general, procesoarele moderne folosesc Little Endian. Totusi, placile de retea, folosesc Big Endian. O sa intalnim denumirea **Network Order (Big Endian)** si **Host Order (Little Endian)**.
+În general, procesoarele moderne folosesc Little Endian. Totuși, plăcile de rețea, folosesc Big Endian. O să întâlnim denumirea **Network Order (Big Endian)** și **Host Order (Little Endian)**.
 
-In API-ul POSIX avem mai multe functii care se pot folosi pentru a face trecerea Host Order <-> Network Order:
+În API-ul POSIX avem mai multe funcții care se pot folosi pentru a face trecerea Host Order <-> Network Order:
 ```C
 #include <arpa/inet.h>
 
