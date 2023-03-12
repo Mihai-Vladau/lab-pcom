@@ -1,7 +1,7 @@
 # Detectarea erorilor de transmisie
 
 În timpul transmiterii de date, pot apărea **erori*. Acestea se pot manifesta ca
-biți al căror valorile sunt schimbate într-un cadru. Întâlnim două tipuri de
+biți ale căror valori sunt schimbate într-un cadru. Întâlnim două tipuri de
 erori la nivelul legăturii de date:
 
 * cadrele pot fi corupte
@@ -27,5 +27,5 @@ dintre următoarele abordări:
 exemplu, dacă stim ca transmisia se intampla peste un mediu cu latență mare și
 rată mare de corupere a datelor, cum ar fi comunicarea între Pământ și Marte
 (~20 de minute), ar avea sens să folosim o metodă de corectare a erorilor. În
-schim, dacă latența este mică, ar fi mult mai optim să realizăm o retransmisie.
+schimb, dacă latența este mică, ar fi mult mai optim să realizăm o retransmisie.
 Ethernet folosește un câmp de CRC pentru detectarea erorilor.
