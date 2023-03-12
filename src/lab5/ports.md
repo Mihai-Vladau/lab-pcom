@@ -12,13 +12,13 @@ Aceste numere permit aplicatiilor sa partajeze concurent resursele de
 retea. Serverul de mail nu asteapta terminarea altor procese ce implica
 reteaua (web surfing) pentru a putea trimite un mail la destinatie.
 
-Numerele sunt reprezentate pe 2 octeti, de la 0 la 65535, insa cele pana
-la 1024 sunt rezervate pentru aplicatii standard, precum:
+In antetul protocoalelor de nivel transport, portul este 
+reprezentat pe 2 bytes: `uint16_t port;`. 
 
-  - FTP (File Transfer Protocol, transfer date): 20,21 
-  - SSH (Secure Shell): 22 
-  - Telnet (Login remote, mesaje text necriptate): 23 
-  - SMTP (Simple Mail Transfer Protocol): 25 
-  - HTTP (Hypertext Transfer Protocol, folosit in WWW): 80 
-  - POP3 (Post Office Protocol): 110 
-  - IMAP (Internet Message Access Protocol): 143 
+![](images/port.md)
+
+> Mai multe porturi au fost rezervat in procesul de standardiare. Astfel, in
+[RFC 1340](https://www.rfc-editor.org/rfc/rfc1340#page-9) gasiti o lista de
+porturi care sunt considerate ca fiind rezervate pentru anumite protocoale. De
+exemplu, portul 21 este rezervat pentur `File Transfer
+Protocol`.
