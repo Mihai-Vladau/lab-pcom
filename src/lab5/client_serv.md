@@ -61,7 +61,7 @@ Implementarea server-ului care primeste aceasta datagrama este urmatoarea:
 int sockfd
 sockfd = socket(AF_INET, SOCK_DGRAM, 0);
 
-memset(&servaddr, 0, sizeof(servaddr));
+struct sockaddr_in servaddr;
 servaddr.sin_family = AF_INET; // IPv4
 /* INADDR_ANY = 0.0.0.0, primim de la orice IP sursa */
 servaddr.sin_addr.s_addr = INADDR_ANY;
