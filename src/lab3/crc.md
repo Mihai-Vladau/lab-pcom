@@ -85,7 +85,7 @@ Un exemplu de imartire de polinoame modulo 2 este acesta:
 O posibilă implementare a algoritmului CRC32 este următoarea:
 
 ```C
-uint32_t compute_crc(const char *buffer, size_t len)
+uint32_t compute_crc32(const char *buffer, size_t len)
 {
     /* unsigned char *buffer contine payload-ul, len este lungimea acestuia */
     /* Prin conventie crc-ul initial are toti bitii setati pe 1 */
