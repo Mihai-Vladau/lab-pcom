@@ -37,48 +37,91 @@ folosind API-ul de sockets sunt următorii:
 O implementare simplă de client care trimite o datagramă:
 
 ```c
-int sockfd
-/* Creează un canal de comunicare */
-sockfd = socket(AF_INET, SOCK_DGRAM, 0);
+int main() { 
 
-/* Construiește structura care specifică către cine vrem să trimitem, identificat prin perechea <Adresa IP, Port> */
-struct sockaddr_in servaddr;
-/* Familia de protocoale, IPv4 pentru noi */
-servaddr.sin_family = AF_INET;
-/* Portul 1234 completat pe 2 octeți, în network-order */ 
-servaddr.sin_port = htons(1234);
-/* inet_aton face translația de la șir de caractere la reprezentarea în POSIX a adresei IP */
-inet_aton("12.16.25.13", &servaddr.sin_addr);
+	int sockfd; 
+	char buffer[MAXLINE]; 
+	char *hello = "Hello from client"; 
+	struct sockaddr_in	 servaddr; 
 
-// Trimitem din buff, len bytes către perechea <Adresa IP, Host>
-sendto(sockfd, buff, len, 0,
-      (struct sockaddr *)&servaddr, sizeof(servaddr));
+	// Creating socket file descriptor 
+	if ( (sockfd = socket(AF_INET, SOCK_DGRAM, 0)) < 0 ) { 
+		perror("socket creation failed"); 
+		exit(EXIT_FAILURE); 
+	} 
 
-close(sockfd);
+	memset(&servaddr, 0, sizeof(servaddr)); 
+	
+	// Filling server information 
+	servaddr.sin_family = AF_INET; 
+	servaddr.sin_port = htons(PORT); 
+	servaddr.sin_addr.s_addr = INADDR_ANY; 
+	
+	int n, len; 
+	
+	sendto(sockfd, (const char *)hello, strlen(hello), 
+		0, (const struct sockaddr *) &servaddr, 
+			sizeof(servaddr)); 
+	printf("Hello message sent.\n"); 
+		
+	n = recvfrom(sockfd, (char *)buffer, MAXLINE, 
+				MSG_WAITALL, (struct sockaddr *) &servaddr, 
+				(socklen_t *)&len); 
+	buffer[n] = '\0'; 
+	printf("Server : %s\n", buffer); 
+
+	close(sockfd); 
+	return 0; 
+} 
 ```
 
 Implementarea server-ului care primește această datagramă este următoarea:
 
 ```c
-int sockfd
-sockfd = socket(AF_INET, SOCK_DGRAM, 0);
+int main() { 
 
-struct sockaddr_in servaddr;
-servaddr.sin_family = AF_INET; // IPv4
-/* INADDR_ANY = 0.0.0.0, primim de la orice IP sursa */
-servaddr.sin_addr.s_addr = INADDR_ANY;
-/* Doar pachetele cu portul destinatie 1234 ne intereseaza */
-servaddr.sin_port = htons(1234);
-/* Instructam kernel-ul de perechea <Adresa IP, Port> de care procesul
-   nostru este interesat */
-bind(sockfd, (const struct sockaddr *)&servaddr, sizeof(servaddr));
+	int sockfd; 
+	char buffer[MAXLINE]; 
+	char *hello = "Hello from server"; 
+	struct sockaddr_in servaddr, cliaddr; 
+	
+	// Creating socket file descriptor 
+	if ( (sockfd = socket(AF_INET, SOCK_DGRAM, 0)) < 0 ) { 
+		perror("socket creation failed"); 
+		exit(EXIT_FAILURE); 
+	} 
+	
+	memset(&servaddr, 0, sizeof(servaddr)); 
+	memset(&cliaddr, 0, sizeof(cliaddr)); 
+	
+	// Filling server information 
+	servaddr.sin_family = AF_INET; // IPv4 
+  // servaddr.sin_addr.s_addr = INADDR_ANY; 
+	servaddr.sin_addr.s_addr = inet_addr("127.0.0.1"); 
+	servaddr.sin_port = htons(PORT); 
+	
+	// Bind the socket with the server address 
+	if ( bind(sockfd, (const struct sockaddr *)&servaddr, 
+			sizeof(servaddr)) < 0 ) { 
+		perror("bind failed"); 
+		exit(EXIT_FAILURE); 
+	} 
+	
+	int n; 
+	// len is an unsinged int value/result, but it is recomanded
+	// to use the socklen_t type
+	socklen_t len = sizeof(cliaddr); 
 
-struct sockaddr_in client_addr;
-socklen_t clen;
-/* Scrie datele in buf, si perechea de la cine a primit aceste date
-   in clinet_addr */
-rc = recvfrom(sockfd, buf, max_buf_data, 0,
-               (struct sockaddr *)&client_addr, &clen);
-
-close(sockfd);
+	n = recvfrom(sockfd, (char *)buffer, MAXLINE, 
+				MSG_WAITALL, (struct sockaddr *) &cliaddr, 
+				&len); 
+	buffer[n] = '\0';
+	printf("Client : %s\n", buffer); 
+	sendto(sockfd, (const char *)hello, strlen(hello), 
+		0, (const struct sockaddr *) &cliaddr, 
+			len); 
+	printf("Hello message sent.\n"); 
+	
+	return 0; 
+} 
 ```
