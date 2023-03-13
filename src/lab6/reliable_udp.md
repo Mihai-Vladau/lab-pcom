@@ -1,1 +1,1 @@
-# Transport reliable peste UDP
+# Retransmisie peste UDP
