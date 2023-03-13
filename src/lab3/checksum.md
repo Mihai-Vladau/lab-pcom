@@ -1,4 +1,3 @@
-
 ### Sume de control (checksum)
 
 Adesea, atunci când transmitem date peste un link, este necesar ca receptorul să
