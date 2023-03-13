@@ -19,7 +19,7 @@ Vom considera un Maximum Transmission Unit (MTU) de 1500 bytes.
 DELIM|PAYLOAD|DELIM -> Laboratorul trecut
 ```
 
-**1\.** In funcția `simple\_csum` din schelet, implementați algoritmul
+**1\.** In funcția `simple_csum` din schelet, implementați algoritmul
 de checksum asa cum a fost descris in laborator. Vom folosi structura
 protocolului definita in `common.h`. Receptorul va afisa `Frame corrupted`
 atunci cand detecteaza un cadru corupt. Vom folosi functia `htonl` pentru a trece valoarea pe care vrem o sa o scriem
