@@ -1,10 +1,10 @@
 # Beyond C/C++
 
-API-ul de sockets este o o abstractizare foarte raspandita. Practic
-majoritatea interactiunilor cu internetul o sa fie prin intermediul
-API-ul de sockets din sistemul de operare. Spre exemplu, orice implica
-networking in python functioneaza peste o abstractizare de sockets din
-limbaj care cheama apelurile de sistem de linux de sockets. In codul de
+API-ul de sockets este o o abstractizare foarte răspândită. Practic
+majoritatea interacțiunilor cu Internetul o să fie prin intermediul
+API-ul de sockets din sistemul de operare. Spre exemplu, orice implică
+networking în Python funcționează peste o abstractizare de sockets din
+limbaj care cheamă apelurile de sistem de sockets. În codul de
 mai jos putem vedea un astfel de exemplu.
 
 <div class="tabbed-blocks">

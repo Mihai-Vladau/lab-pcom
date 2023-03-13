@@ -1,6 +1,6 @@
 ## close()/ shutdown()
 
-Pentru a inchide un socket se foloseste functia de inchidere a unui
+Pentru a închide un socket se foloseste funcția de închidere a unui
 descriptor de fisier din Unix:
 
 ``` C
@@ -9,9 +9,9 @@ descriptor de fisier din Unix:
 int close(ind fd);
 ```
 
-Acest lucru va impiedica alte citiri si scrieri din socket. Pentru mai
-mult control asupra socketului, se foloseste functia *shutdown()*, care
-permite intreruperea comunicatiei selectiv, *schimband modul de
+Acest lucru va împiedica atât realizarea de alte citiri, cât și de scrieri din socket. Pentru mai
+mult control asupra socketului, se folosește funcția *shutdown()*, care
+permite întreruperea comunicatiei selectiv, *schimband modul de
 utilizare* a legaturii full-duplex.
 
 Pentru a afla mai multe informatii, putem accesa [5.9 close() and
@@ -26,12 +26,12 @@ int shutdown(int sockfd, int how);
 
 Explicatii:
 
-* sockfd - Descriptorul de fisier returnat de socket()  
-* how - Specifica modul de inchidere: 0 - Nu se mai citesc date. 1 - Nu se mai pot face transmiteri de date. 2 - Se intrerupe comunicatia in ambele directii.
+* `sockfd` - Descriptorul de fișier returnat de socket()  
+* `how` - Specifica modul de inchidere: `SHUT_RD` - Nu se mai citesc date. `SHUT_WD` - Nu se mai pot face transmiteri de date. `SHUT_RDWR` - Se intrerupe comunicația în ambele direcții.
 
 ---
 **Note**
 
-Shutdown() nu inchide un descriptor de fisier, ci doar ii schimba modul de utilizare. Resursele trebuie eliberate folosind close()
+`Shutdown()` nu închide un descriptor de fisier, ci doar îi schimbă modul de utilizare. Resursele trebuie eliberate folosind `close()`.
 
 ---

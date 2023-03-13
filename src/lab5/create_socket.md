@@ -18,9 +18,9 @@ if (sockid == -1) {
 
 Explicatii:
 
-* sockid - file descriptor pentru socket. In caz de eroare se intoarce -1 si se seteaza variabila `errno`.
-* domain - reprezinta familia protocoalelor pe care urmeaza sa le utilizam in transferul informatiei. Vom folosi valorile *PF_INET* pentru IPv4 sau *PF_INET6* pentru IPv6.  
-* type - reprezinta tipul socketului. Valori uzuale:
+* `sockid` - file descriptor pentru socket. În caz de eroare se întoarce -1 si se seteaza variabila `errno`.
+* `domain` - reprezintă familia de protocoale pe care urmează să le utilizam în transferul informației. Vom folosi valorile *PF_INET* pentru IPv4 sau *PF_INET6* pentru IPv6.  
+* `type` - reprezinta tipul socketului. Valori uzuale:
   * **SOCK_STREAM** - Indicata stabilirea unei comunicatii bazata pe construirea unei conexiuni intre sursa si destinatie.   Comunicatia este FIFO, fiabila si sigura, o vom folosi la laboratorul urmator cu TCP.  
   * **SOCK_DGRAM** - Ofera un flux de date bidirectional, care nu promite sa fie sigur, in secventa sau neduplicat. Un proces care receptioneaza mesaje pe un socket datagrama, poate gasi mesaje duplicate si posibil intr-o ordine diferita fata de cea in care au fost trimise.   
 * protocol - specifica protocolul de transport utilizat. **Vom seta pe valoarea 0**, pentru a se alege protocolul corect in functie de *type*.  

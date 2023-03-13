@@ -1,14 +1,16 @@
 # Sockets
 
-In cadrul laboratorului nu vom implementa protocolul UDP ci vom folosi
-implementarea existenta din kernel-ul de Linux. Acest lucru se realizeaza prin
-intermediul API-ului de sockets. Network stack-ul din Linux se ocupa de parsarea
-si interactiunea cu datagramele UDP, noua returnandune doar continutul
+În cadrul laboratorului nu vom implementa protocolul UDP, ci vom folosi
+implementarea existentă din Kernel-ul de Linux. Acest lucru se realizează prin
+intermediul API-ului de sockets. Network stack-ul din Linux se ocupă de parsarea
+și interactiunea cu datagramele UDP, nouă returnând-se doar conținutul
 datagramei.
 
-Un socket este un canal generalizat de comunicare intre procese, reprezentat in
-Unix print-un descriptor de fisiere.  El ofera posibilitatea de comunicare intre
-procese aflate pe masini diferite intr-o retea.
+Un socket este un canal generalizat de comunicare între procese, reprezentat în
+Linux/UNIX print-un descriptor de fișiere.  El ofera posibilitatea de comunicare între
+procese aflate pe masini diferite într-o retea.
 
+API-ul de sockets poate fi folosit și pentru IPC (Inter-Process Communication) între procese ce rulează pe aceeași mașină,
+prin specificarea adresei de loopback sau a unei interfețe existente pe mașină.
 
 ![](images/processes.png)

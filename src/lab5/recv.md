@@ -1,7 +1,7 @@
 ## recvfrom()/ sendto()
 
-Functile sunt folosite pentru a primi/trimite o datagrama peste un
-socket. Mai multe detalii gasiti
+Funcțile sunt folosite pentru a primi/trimite o datagrama peste un
+socket. Mai multe detalii găsiți
 [aici](https://beej.us/guide/bgnet/html/#sendtorecv).
 
 ``` C
@@ -31,10 +31,8 @@ if (bytesread == -1) {
 
 Explicatii:
 
-  - sockfd - Descriptorul de fisier returnat de socket() 
-  - buff - Bufferul unde se gasesc datele ce urmeaza a fi trimise/
-    bufferul unde se vor receptiona datele 
-  - flags - Specifica conditii de efectuare a transmisiei 
-  - to/from - Structura ce indica adresa unde se trimite/ de unde se
-    primesc date. *In cazul lui recvfrom() se populeaza de functie*. 
-  - addrlen - Lungimea structurii to/from in octeti 
+  - `sockfd` - Descriptorul de fisier returnat de socket() 
+  - `buff` - Bufferul unde se găsesc datele ce urmează a fi trimise/bufferul unde se vor recepționa datele;
+  - `flags` - Precizează condiții de efectuare a transmisiei;
+  - `to/from` - Structura ce indica adresa unde se trimite/de unde se primesc date. *In cazul lui recvfrom() se populeaza de către funcție*. 
+  - `addrlen` - Lungimea structurii to/from în octeți. În cazul recvfrom(), este un pointer care trebuie să indice, la început, către o valoare egală cu dimensiunea zonei de memorie alocate pentru structura de tip adresă și este completă (restrânsă) - dacă este necesar - de către funcție. 

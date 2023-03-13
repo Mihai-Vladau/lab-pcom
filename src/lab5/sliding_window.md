@@ -1,12 +1,12 @@
 # Fereastra Glisanta (Sliding Window)
 
-Pentru a folosi un link intr-un mod optim, vom folosi tehnica de **fereastra
-glisanta (sliding window)**. Vom trimite `window_size` datagrame fara sa
-asteptam dupa un `ACK`,  apoi pentru fiecare `ACK` primit, vom face slide cu
-fereastra la dreapta.
+Pentru a folosi un link într-un mod optim, vom folosi tehnica de **fereastră
+glisantă (sliding window)**. Vom trimite `window_size` datagrame fără să
+așteptăm după un `ACK`,  apoi pentru fiecare `ACK` primit, vom face slide
+fereastrei la dreapta.
 
-Urmatoarea simulare prezinta un schimb de datagrame pentru o fereastra de 5.
-Pentru a porni simularea apasati `Start Simulation`. 
+Următoarea simulare prezintă un schimb de datagrame pentru o fereastra de 5.
+Pentru a porni simularea apăsați `Start Simulation`. 
 
 <iframe class="is-fullwidth" height="660" marginheight="0" marginwidth="0" src="sim/index.html">
 </iframe>

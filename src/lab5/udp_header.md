@@ -12,21 +12,21 @@ Header-ul UDP are 8 bytes si are urmatoarea structura:
 +--------+--------+--------+--------+
 ```
 
-**Portul sursa** este ales random de catre masina sursa a pachetului
-dintre porturile libere existente pe acea masina. Este un numar pe 16
-biti, intre 0 si 65535. Identifica procesul UDP care a transmis
+**Portul sursa** este ales random de către mașina sursa a pachetului
+dintre porturile libere existente pe acea mașina. Este un număr pe 16
+biti, între 0 si 65535. Identifică procesul UDP care a transmis
 datagrama.
 
-**Portul destinatie** este portul pe care masina destinatie poate
-receptiona pachete. Identifica procesul UDP care va procesa datele
+**Portul destinatie** este portul pe care mașina destinatie poate
+recepționa pachete. Identifică socket-ul UDP care va procesa datele
 primite.
 
-**Length** este lungimea in octeti (bytes) a datagramei (header size +
+**Length** este lungimea în octeti (bytes) a datagramei (header size +
 data size).
 
 **Checksum** este valoarea sumei de verificare pentru datagrama.
 
-Putem folosi urmatoarea structura pentru a reprezenta header-ul UDP:
+Putem folosi următoarea structură pentru a reprezenta header-ul UDP:
 
 ```c
 struct udphdr

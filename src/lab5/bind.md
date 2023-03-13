@@ -1,9 +1,9 @@
 ## bind()
 
-Utilizata in server pentru lega un socket de un port si eventual de un
-subnet. Practic, bind este folosit pentru a instructa implementarea de
-networking din kernel sa trimita acestui proces doar continutul datagramelor
-ce au ce au un anume port destinatie.
+Utilizată în server pentru lega un socket de un port și eventual o anumită adresă. 
+Practic, bind este folosit pentru a indica implementării de
+networking din Kernel să lege acel socket la un anumit port și (opțional) la o anumită adresă IP. 
+Astfel, stiva va trimite către acel socket **doar** datagramele ce au ca port destinație portul ales.
 
 ``` C
 #include <sys/types.h>
@@ -25,11 +25,11 @@ if (rs == -1) {
 }
 ```
 
-Explicatii:
+Explicații:
 
-* sockfd - Descriptorul de fisier returnat de socket()  
-* myaddr - Structura sockaddr ce contine informatii despre adresa IP si port  
-* addrlen - lungimea lui my_addr
+* `sockfd` - Descriptorul de fișier returnat de `socket()`; 
+* `my_addr` - Structura sockaddr ce conține informații despre adresa IP și port;
+* `addrlen` - lungimea structurii ce stochează adresa. (a lui `my_addr`).
 
 Pentru a afla mai multe informatii, putem accesa [5.3
 bind()—What port am I on?](https://beej.us/guide/bgnet/html/#bind).

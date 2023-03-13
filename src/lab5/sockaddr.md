@@ -15,6 +15,6 @@ struct sockaddr_in {
 
 Explicatii:
  
-* sin_family - indica formatul particular de adresa: AF_INET (protocolul IPv4), AF_INET6 (protocol IPv6)  
-* sin_port - portul utilizat in NETWORK BYTE ORDER  
-* sin_addr - adresa IP in NETWORK BYTE ORDER, in format in_addr mentionat mai jos  
+* `sin_family` - indică formatul particular de adresa: AF_INET (protocolul IPv4), AF_INET6 (protocol IPv6)  
+* `sin_port` - portul utilizat în NETWORK BYTE ORDER  
+* `sin_addr` - adresa IP în NETWORK BYTE ORDER

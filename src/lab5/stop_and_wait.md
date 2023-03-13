@@ -1,14 +1,14 @@
 # Stop-And-Wait
 
-Un protocol foarte simplist pe care il putem dezvolta peste protocolul UDP se numeste **Stop-and-Wait**. In imaginea de mai jos avem o reprezentare grafica a acestui protocol. Presupunem ca nu exista pierderi pe link-urile dintre host si receiver.
+Un protocol foarte simplu pe care îl putem dezvolta peste protocolul UDP se numește **Stop-and-Wait**. În imaginea de mai jos avem o reprezentare grafică a acestui protocol. Presupunem că nu exista pierderi pe link-urile dintre host și receiver.
 
 ![](images/stop_and_wait.png)
 
-Transmitatorul, trimite o datagrama UDP, asteapta confirmarea de la transmitator, iar apoi trimite urmatoarea datagrama UDP. ACK-ul este tot o datagrama, doar ca aceasta nu cara date ci doar confirma primirea datagramei anterioara.
+Transmitatorul, trimite o datagrama UDP, așteaptă confirmarea de la transmițător, iar apoi trimite următoarea datagrama UDP. ACK-ul este tot o datagrama, doar ca aceasta nu cară date, ci doar confirmă primirea datagramei anterioare.
 
-Protocolul nostru simplu, are totusi o problema, **nu foloseste link-urile
-optim**.  Daca noi am avem un link de 500 GB/s intre Sender si Receiver, atunci
-protocolul in forma actuala ar folosi sub 0.1% din banda deoarece o datagrama
-UDP poate avea cel mult 65467 bytes (64 KBytes, maximul impus de protocolul IP).
-Pentru a rezolva aceasta problema, a fost dezvoltata tehnica de **fereastra
-glisanta**.
+Protocolul nostru simplu, are totuși o problemă: **nu foloseste link-urile
+optim**.  Dacă noi am avem un link de 100Mbps cu un delay de 100ms între Sender și Receiver, atunci
+protocolul în forma actuală ar avea un throughput de sub 3% din bandă deoarece o datagrama
+UDP poate avea cel mult 65507 bytes (atunci când folosim IPv4).
+Pentru a rezolva aceasta problemă, a fost dezvoltată tehnica de **fereastră
+glisantă**.
