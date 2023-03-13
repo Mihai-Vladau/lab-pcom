@@ -1,6 +1,6 @@
 ### Cyclic Redundancy Codes (CRCs)
 
-Dacă reprezentăm datele transmise ca pe un număr, atunci restul împărțirii este valoarea pe care o putem introduce în header, iar receptorul poate verifică dacă datele primite au același rest.
+Dacă reprezentăm datele transmise ca pe un număr, atunci restul împărțirii este valoarea pe care o putem introduce în header, iar receptorul poate verifica dacă datele primite au același rest.
 
 ```
 De exemplu, atât transmițătorul cât și receptorul sunt de acord să folosească
@@ -23,7 +23,7 @@ Cu reprezentarea matematică
 
 \\( x^{22} + x^{19} + x^{14} + x^{13} + x^{11} +x^{8} +x^{5} + x^{0} \\)
 
-De ce modulo 2 (inelul claselor de resturi modulo 2)? Deoarce vrem că
+De ce modulo 2 (inelul claselor de resturi modulo 2)? Deoarce vrem ca
 indicii în urma calculelor să fie 1 sau 0, altfel, atunci când facem împărțirea,
 am ajunge la valori reale, iar noi, putem folosi doar valori binare.
 
@@ -44,7 +44,7 @@ cu reprezentarea in binar si hexa:
 ```
 Cum avem doar 32 de biți, nu ne interesează indicele lui x^32. Polinomul a fost ales astfel încât să funcționeze bine în cazul erorilor în rafală.
 
-Pentru strîng-ul `"123456789"`, valoarea CRC32 este `0xFC891918`.
+Pentru string-ul `"123456789"`, valoarea CRC32 este `0xFC891918`.
 
 Un exemplu de imartire de polinoame modulo 2 este acesta:
 
@@ -89,7 +89,7 @@ uint32_t compute_crc(const char *buffer, size_t len)
 {
     /* unsigned char *buffer contine payload-ul, len este lungimea acestuia */
     /* Prin conventie crc-ul initial are toti bitii setati pe 1 */
-    uint32_t crc = -1; // 0xffffffff
+    uint32_t crc = ~0; // 0xffffffff
     const uint32_t POLY = 0xEDB88320;
 
     /* Parcurgem fiecare byte din buffer */
