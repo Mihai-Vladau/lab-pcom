@@ -89,7 +89,7 @@
 - [Transport reliable peste UDP](lab6/reliable_udp.md)
 - [Extra](lab5/extra.md)
 
-# 07. (Draft) Protocolul TCP. Multiplexare IO.
+# 07. Protocolul TCP. Multiplexare IO.
 ----
 - [Lectură laborator](lab7/lecture.md)
 - [Protocolul TCP](lab7/tcp.md)
@@ -103,7 +103,6 @@
   - [Exemplu server](lab7/server.md)
 - [Multiplexare I/O](lab7/multiplexing.md)
 - [Exerciții](lab7/exercises.md)
-- [Exerciții 2](lab7/exercises2.md)
 
 # 08. (Draft) Congestion Control
 ----
