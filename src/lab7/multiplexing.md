@@ -64,15 +64,15 @@ Astfel, trebuie să ținem copii ale mulțimilor originale.
 ---
 
 Fiecare mulțime de descriptori este, de fapt, o structură care conține un tablou de măști de biți. 
-Dimensiunea tabloului este dată de constanta `FD\_SETSIZE` (o valoare uzuală a acestei constante este 1024 pentru lucrul cu descriptori mai mari de aceasta valoare, recomandam
+Dimensiunea tabloului este dată de constanta `FD_SETSIZE` (o valoare uzuală a acestei constante este 1024 pentru lucrul cu descriptori mai mari de aceasta valoare, recomandam
 [poll()](http://man7.org/linux/man-pages/man2/poll.2.html)). 
 Pentru lucrul cu mulțimile de descriptori preluate ca argumente de apelul
 `select()`, se pot folosi o serie de macro-uri:
 
-  - `void FD\_ZERO(fd\_set \*set)*` - șterge în întregime mulțimea de descriptori de fișiere `set`
-  - `void FD\_SET(int fd, fd\_set \*set)` - adaugă descriptorul `fd` în mulțimea `set 
-  - `void FD\_CLR(int fd, fd\_set \*set)` - șterge descriptorul `fd` din mulțimea `set`
-  - `int FD\_ISSET(int fd, fd\_set \*set)` - testează dacă descriptorul
+  - `void FD_ZERO(fd_set *set)*` - șterge în întregime mulțimea de descriptori de fișiere `set`
+  - `void FD_SET(int fd, fd_set *set)` - adaugă descriptorul `fd` în mulțimea `set 
+  - `void FD_CLR(int fd, fd_set *set)` - șterge descriptorul `fd` din mulțimea `set`
+  - `int FD_ISSET(int fd, fd_set *set)` - testează dacă descriptorul
     `fd` aparține sau nu mulțimii `set`; întoarce o valoare diferită de 0 in caz afirmativ
 
 Timeout-ul este de tipul `struct timeval`, care are definiția următoare:
