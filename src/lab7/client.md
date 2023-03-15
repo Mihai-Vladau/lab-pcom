@@ -1,3 +1,6 @@
+# Exemplu client
+
+
 Pentru a înțelege mai bine, vom studia următoarea implementare de
 server și client ce folosește API-ul de sockeți:
 
