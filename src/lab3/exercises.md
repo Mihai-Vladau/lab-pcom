@@ -44,3 +44,6 @@ informa pe transmitator de acest lucru (NACK), altfel, **va trimite o confirmare
 (ACK)**. Este la latitudinea voastra de cum veti codifica cele doua tipuri de
 raspunsuri. Vom testa implementarea prin trimiterea unui fisier in chunk-uri ce
 nu depasesc dimensiunea maxima impusa de MTU.
+
+> Pe link-ul nostru se strica doar 1 bit / cadru, putem astfel face codificaerea ACK/
+NACK in asa fel incat daca este modificata, sa putem diferentia intre cele 2 tipuri de mesaje.
