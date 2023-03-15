@@ -1,3 +1,5 @@
+# send/recv
+
 Aceste două funcţii se folosesc pentru a transmite date prin sockeţi de tip stream sau sockeţi de tip datagramă conectaţi. 
 Sintaxa pentru trimitere şi primire este asemănătoare. 
 Pentru trimitere, se folosește funcția [send()](https://beej.us/guide/bgnet/html/#sendrecv):
