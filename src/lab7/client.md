@@ -1,10 +1,10 @@
-Pentru a intelege mai bine, vom studia urmatoare implementare simpla de
-server si client folosinds API-ul de sockets: \<spoiler\>
+Pentru a înțelege mai bine, vom studia următoarea implementare de
+server și client ce folosește API-ul de sockeți:
 
   - **Client code, sends hello world message**
 
 
-``` C
+```c
 #include <stdio.h>
 #include <string.h>
 #include <sys/socket.h>
@@ -16,51 +16,51 @@ int main(void)
     struct sockaddr_in server_addr;
     char server_message[2000], client_message[2000];
     
-    // Clean buffers:
+    /* Clean buffers and structures*/
     memset(server_message,'\0',sizeof(server_message));
     memset(client_message,'\0',sizeof(client_message));
+    memset(&server_addr, 0, sizeof(server_addr));
     
-    // Create socket, we use SOCK_STREAM for TCP
+    /* Create socket, we use SOCK_STREAM for TCP */
     socket_desc = socket(AF_INET, SOCK_STREAM, 0);
-    
     if(socket_desc < 0){
-        printf("Unable to create socket\n");
+        printf("[CLIENT] Unable to create socket\n");
         return -1;
     }
     
-    printf("Socket created successfully\n");
+    printf("[CLIENT] Socket created successfully\n");
     
-    // Set port and IP the same as server-side:
+    /* Set port and IP the same as server-side */
     server_addr.sin_family = AF_INET;
     server_addr.sin_port = htons(2000);
     server_addr.sin_addr.s_addr = inet_addr("127.0.0.1");
     
-    // Send connection request to server:
+    /* Send connection request to server */
     if(connect(socket_desc, (struct sockaddr*)&server_addr, sizeof(server_addr)) < 0){
-        printf("Unable to connect\n");
+        printf("[CLIENT] Unable to connect\n");
         return -1;
     }
-    printf("Connected with server successfully\n");
+    printf("[CLIENT] Connected with server successfully\n");
     
-    // Get input from the user:
-    printf("Enter message: ");
+    /* Get input from the user */
+    printf("[CLIENT] Enter message: ");
     gets(client_message);
     
-    // Send the message to server:
+    /* Send the message to server */
     if(send(socket_desc, client_message, strlen(client_message), 0) < 0){
-        printf("Unable to send message\n");
+        printf("[CLIENT] Unable to send message\n");
         return -1;
     }
     
-    // Receive the server's response:
+    /* Receive the response from server */
     if(recv(socket_desc, server_message, sizeof(server_message), 0) < 0){
-        printf("Error while receiving server's msg\n");
+        printf("[CLIENT] Error while receiving server's msg\n");
         return -1;
     }
     
-    printf("Server's response: %s\n",server_message);
+    printf("[CLIENT] Server's response: %s\n",server_message);
     
-    // Close the socket:
+    /* Close the socket */:
     close(socket_desc);
     
     return 0;
