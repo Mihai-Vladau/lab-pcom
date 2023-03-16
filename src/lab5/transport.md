@@ -10,3 +10,5 @@ detecta erori de transmisie a datelor și nu păstrează ordinea de transmisie. 
 lipsuri sunt rezolvate de către protocoalele de nivel transport.
 
 În general, **implementarea protocoalelor de nivel transport se face în sistemul de operare**.
+
+![](images/port.png)
