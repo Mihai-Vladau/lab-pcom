@@ -44,7 +44,7 @@ cu reprezentarea in binar si hexa:
 ```
 Cum avem doar 32 de biți, nu ne interesează indicele lui x^32. Polinomul a fost ales astfel încât să funcționeze bine în cazul erorilor în rafală.
 
-Pentru string-ul `"123456789"`, valoarea CRC32 este `0xFC891918`.
+Pentru string-ul `"123456789"`, valoarea CRC32 este `0xCBF43926`.
 
 Un exemplu de imartire de polinoame modulo 2 este acesta:
 
