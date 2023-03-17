@@ -110,14 +110,14 @@
 # Nivelul Aplicatie
 ---
 
-# 09. (Draft) Protocolul HTTP
+# 09. Protocolul HTTP
 ----
 - [Lectură laborator](lab10/lecture.md)
 - [Protocolul HTTP](lab10/http.md)
-  - [Cereri HTTP](lab10/http_req.md)
-  - [Cookies](lab10/cookies.md)
-  - [Raspunsuri HTTP](lab10/responses.md)
-  - [Sesiune si autentificare](lab10/session.md)
+- [Cereri HTTP](lab10/http_req.md)
+- [Cookies](lab10/cookies.md)
+- [Raspunsuri HTTP](lab10/responses.md)
+- [Sesiune si autentificare](lab10/session.md)
 - [Exerciții](lab10/exercises.md)
 
 
