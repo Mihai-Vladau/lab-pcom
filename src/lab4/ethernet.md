@@ -1,10 +1,10 @@
 # Ethernet
 
-Ethernet este echivalentul protocolului de DataLink pe care l-am implementat in
+Ethernet este echivalentul protocolului de DataLink pe care l-am implementat în
 primele laboratoare. Noi vom lucra doar cu **cadre Ethernet** ce sunt transmise
 ca payload peste implementarea protocolului de nivel fizic Ethernet. Cum CRC-ul
-este calculat in hardware, nu o sa il regasim in header. In acest caz, header-ul
-pe care il vom folosi este urmatorul:
+este calculat în hardware, nu o să îl regăsim în header. În acest caz, header-ul
+pe care îl vom folosi este următorul:
 
 ```
 Ethernet Frame
@@ -14,11 +14,11 @@ Ethernet Frame
     | Destination MAC | Source MAC |  EtherType  |
     +-----------------+------------+-------------+
 ```
-Adresa MAC Destinatie reprezinta identificatorul dispozitivului de nivel 2 catre
+Adresa MAC Destinație reprezintă identificatorul dispozitivului de nivel 2 către
 care a fost trimis acest cadru.
 
-In cadrul laboratorului puteti folosi urmatoarea structura pentru un
-cadru Ethernet. Pentru campul EtherType ne intereseaza doar valoarea
+În cadrul laboratorului puteți folosi următoarea structura pentru un
+cadru Ethernet. Pentru câmpul EtherType ne interesează doar valoarea
 `ETHERTYPE_IP` (0x0800).
 
 ``` C
@@ -28,3 +28,4 @@ struct  ether_header {
     uint16_t ether_type;     // ETHERTYPE_IP
 };
 ```
+

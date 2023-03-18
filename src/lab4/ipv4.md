@@ -1,11 +1,11 @@
 # IPv4
 
-Protocolul IP este utitilzat pentru a permite dispozitivelor conectate in retele diferite sa
-schimber informatii prin intermediul unui dispozitiv intermediar numit router. Header-ul unui
-**pachet (packet)** IP este urmatorul:
+Protocolul IP este utilizat pentru a permite dispozitivelor conectate în rețele diferite să
+schimbe informații prin intermediul unui dispozitiv intermediar numit router. Header-ul unui
+**pachet (packet)** IP este următorul:
 
 ```
-+----+---------------+---------------+---------------+---------------+ 
++----+---------------+---------------+---------------+---------------+
 |Word|       1       |       2       |       3       |       4       |
 +----+---------------+---------------+---------------+---------------+
 |Byte|0|1|2|3|4|5|6|7|8|9|0|1|2|3|4|5|6|7|8|9|0|1|2|3|4|5|6|7|8|9|0|1|
@@ -22,13 +22,13 @@ schimber informatii prin intermediul unui dispozitiv intermediar numit router. H
 +----+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
 
-De notat faptul ca astazi nu vom atinge decat campurile `Time to Live`,
-`checksum` si `adresa IP destinatie`. Campul `Time to Live` este un numar
-decrementat de fiecare router pentru a evita buclele. `checksum` este campul
-folosit pentru a verifica integritatea header-ului IP. `Destionation Address`
-este adresa IP a destinatiei.
+De notat faptul că astăzi nu vom atinge decât câmpurile `Time to Live`,
+`checksum` și `adresa IP destinație`. Câmpul `Time to Live` este un număr
+decrementat de fiecare router pentru a evita buclele. `checksum` este câmpul
+folosit pentru a verifică integritatea header-ului IP. `Destionation Address`
+este adresa IP a destinației.
 
-Urmatoarea strucura poate fi folosita pentru a reprezenta un pachet IPV4.
+Următoarea strucura poate fi folosită pentru a reprezenta un pachet IPV4.
 ``` C
 struct iphdr {
     // The following syntax means that version has 4 bits and ihl 4 bits.
@@ -46,28 +46,29 @@ struct iphdr {
     uint32_t   daddr;    // the destination of the packet
 };
 ```
-Observam ca o adresa IP precum `10.30.4.2` poate fi reprezentata in memorie ca
-un integer pe 32 de biti, `uint32_t`.
+Observăm că o adresa IP precum `10.30.4.2` poate fi reprezentată în memorie ca
+un integer pe 32 de biți, `uint32_t`.
 
-Campul `checksum` este complementul fata de 1 al sumei tuturor cuvintelor de 16
-biti din header. Totusi, cum noi modificam doar campul `TTL` si pentru ca checksum
-este o suma, exista o metoda mai rapida de a calcula noul checksum folosind
-formula:
+Câmpul `checksum` este complementul față de 1 al sumei tuturor cuvintelor de 16
+biți din header. Totuși, cum noi modificăm doar câmpul `TTL` și pentru că checksum
+este o sumă, există o metodă mai rapidă de a calcula noul checksum folosind
+formulă:
 
 ```
 Fie:
 HC  - vechiul checksum din header
-C   - complementul fata de 1 al sumei campurilor din header
+C   - complementul față de 1 al sumei campurilor din header
 HC' - noul checksum
-m   - vechea valoare a campului de 16 biti (TTL in cazul nostru)
-m'  - moua valoare a campului de 16 biti (TTl --)
+m   - vechea valoare a câmpului de 16 biți (TTL în cazul nostru)
+m'  - moua valoare a câmpului de 16 biți (TTl --)
 
 HC' = ~(C + (-m) + m') = HC + (m - m') = HC + m + ~m'
-      complement fata
+      complement față
       de 1 al noului
         mesaj
 ```
 
-Avem astfel o formula simpla de calculat noul checksum:
+Avem astfel o formulă simplă de calculat noul checksum:
 
 \\( {new\_checksum} = {old\_checksum} + {old\_ttl} + \sim {new\_ttl}) \\)
+

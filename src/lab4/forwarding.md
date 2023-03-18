@@ -1,29 +1,29 @@
 # Procesul de forward (dirijiare)
 
-Un router, pentru a trimite un pachet catre urmatorul dispozitiv (**hop**) va
-trebui sa realizeze mai multe actiuni (proces de forward). Procesul complet de
-forwarding este urmatorul:
+Un router, pentru a trimite un pachet către următorul dispozitiv (**hop**) va
+trebui să realizeze mai multe acțiuni (proces de forward). Procesul complet de
+forwarding este următorul:
 
-1.  Pe una dintre interfete este receptionat un pachet IP.
-2.  Verifica checksumul. Daca acesta este gresit, arunca pachetul
-3.  Ruleaza algoritmul de **Longest Prefix Match (LPM)** in **tabela de rutare**
-pentru a gasi urmatorul hop.
-4.  In cazul in care nici o intrare din tabela nu face match, ruterul arunca
+1.  Pe una dintre interfețe este recepționat un pachet IP.
+2.  Verifică checksumul. Dacă acesta este greșit, aruncă pachetul
+3.  Rulează algoritmul de **Longest Prefix Match (LPM)** în **tabela de rutare**
+pentru a găsi următorul hop.
+4.  În cazul în care nicio intrare din tabela nu face match, routerul aruncă
 pachetul.
-5.  Routerul decrementeaza campul TTL din header-ul IP. In cazul in care TTL
+5.  Routerul decrementează câmpul TTL din header-ul IP. În cazul în care TTL
 este 0, pachetul este aruncat.
-6.  Recalcuelaza checksum-ul folosind formula incrementala descrisa anterior.
-7.  Routerul face update la adresa MAC sursa a pachetului in adresa proprie
-inainte de a il trimite la urmatorul HOP si adresa MAC destinatie a urmatorului
+6.  Recalcuelaza checksum-ul folosind formula incrementală descrisă anterior.
+7.  Routerul face update la adresa MAC sursă a pachetului în adresa proprie
+înainte de a îl trimite la următorul HOP și adresa MAC destinație a următorului
 HOP.
-8. Pachetul este trimis catre urmatorul hop identificat prin LPM
+8. Pachetul este trimis către următorul hop identificat prin LPM
 
-Urmatorul slideshow prezinta acest proces:
+Următorul slideshow prezintă acest proces:
 <iframe class="is-fullwidth" height="600" marginheight="0" marginwidth="0" src="slides/forwarding.html">
 </iframe>
 
-Tabela de rutare este populata de algoritmii de routare (nu o sa lucram cu ei la
-PCom) si este structurata astfe:
+Tabela de rutare este populată de algoritmii de routare (nu o să lucrăm cu ei la
+PCom) și este structurată astfel:
 
 ```
 Prefix      Mask             Next hop    Metric Interface
@@ -33,6 +33,7 @@ Prefix      Mask             Next hop    Metric Interface
 192.168.3.0 255.255.255.0   192.168.3.2     100    3
 ```
 
-Un dispozitiv are mai multe interfete pe care poate trimite pachete (e.g. din
-Londra, are una pentru Paris si una pentru Berlin). Metrica este folosita pentru
-a indica link-uri mai bune. 
+Un dispozitiv are mai multe interfețe pe care poate trimite pachete (e.g. din
+Londra, are una pentru Paris și una pentru Berlin). Metrica este folosită pentru
+a indica link-uri mai bune.
+
