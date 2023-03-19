@@ -24,8 +24,9 @@ Ruta 1 nu face match deoarece în acest caz `(destIp & mask) != prefix`. În sch
 O posibilă implementare în `O(n)` a algoritmului este următoarea:
 
 ```C
-// Avem o tabela de rutare table {prefix, mask, next_hop, interface}
-sort_table(table); // sorteaza descrescator prefix si masca
+// Avem o tabela de rutare table {prefix, next_hop, mask, interface}
+// sorteaza descrescator prefix si masca
+qsort((void *)table, table_len, sizeof(struct route_table_entry), comparator); 
 
 for (int i = 0; i < table_len; i++) {
 
