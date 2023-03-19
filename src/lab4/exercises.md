@@ -42,6 +42,9 @@ header. Dacă acesta nu este bun, vom da drop la pachet.
 **2.2.** Folosind algoritmul de LPM, determinați următorul hop și interfața pe care
 va trebui să trimitem pachetul.
 
+> Continutul tabelei de rutare este in network order. In cazul unei comparatii,
+vom trece valorile in host order (e.g. ntohl(mas1) > ntohl(mask2)).
+
 **2.3.** Pentru fiecare pachet scădeți TTL-ul sau Hop Limit-ul; dacă TTL-ul
 este pozitiv, recalculați checksum-ul.
 
