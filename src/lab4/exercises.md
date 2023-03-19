@@ -33,8 +33,8 @@ host3 192.168.3.2  de:ad:be:ef:00:03
 reprezentată printr-un array și poate fi accesată la un index prin
 variabila `rtable[i]`. `rtable_size` este dimensiunea tabelei. Nu trebuie
 implementată parsarea fișierului **rtable.txt**. Structura de date
-utilizate pentru o intrare din tabelă este `rtable_entry` din
-`skel.h`.
+utilizate pentru o intrare din tabelă este `route_table_entry` din
+`lib.h`.
 
 **2.1.** Verificați integritatea header-ului IP folosind câmpul de checksum din
 header. Dacă acesta nu este bun, vom da drop la pachet.
@@ -57,7 +57,7 @@ a hostului următor. În mode normal, tabela MAC este populată folosind protoco
 **Note**
 
 Puteți folosi `inet_pton` pentru a parsa adresele IPv4. Pentru a parsa MAC-ul în binar
-puteți folosi funcția `hwaddr_aton` pusă la dispoziție în **skel.h**.
+puteți folosi funcția `hwaddr_aton` pusă la dispoziție în **lib.h**.
 
 Funcția int `get_interface_mac(int interface, uint8_t *mac)` întoarce adresa MAC
 a interfeței router-ului.
