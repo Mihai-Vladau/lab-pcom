@@ -25,7 +25,8 @@ O posibilă implementare în `O(n)` a algoritmului este următoarea:
 
 ```C
 // Avem o tabela de rutare table {prefix, mask, next_hop, interface}
-// sortează table[i] descrescător după prefix, și masca
+sort_table(table); // sorteaza descrescator prefix si masca
+
 for (int i = 0; i < table_len; i++) {
 
     /* Cum tabela este sortată, primul match este prefixul ce mai specific */
