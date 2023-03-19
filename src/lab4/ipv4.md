@@ -68,7 +68,18 @@ HC' = ~(C + (-m) + m') = HC + (m - m') = HC + m + ~m'
         mesaj
 ```
 
-Avem astfel o formulă simplă de calculat noul checksum:
+Cum header-ul IP o sa aiba mereu un camp diferit de zero, iar checksumul este complementul sumei,
+valoarea checksumului nu o sa ajunga niciodata -0 (0xFFFF). Astfel, formula precedenta
+poate ajunge sa returneze -0 cand ar trebui sa fie +0 (0x0000). Pentru a rezolva aceasta problema
+vom face urmatoarea modificare:
+```
+HC' = ~(C + (-m) + m')
+     = ~(~HC + ~m + m')
+```
 
-\\( {new\_checksum} = {old\_checksum} + {old\_ttl} + \sim {new\_ttl}) \\)
+Avem astfel formula finala:
+```c
+new_checksum = ~(~old_check +  ~((uint16_t)old_ttl) + (uint16_t)ip_hdr->ttl) - 1;
+```
 
+Acel `-1` de la final apare pentru a evita translatia din network order in host order pentru valorile de ttl pe 16 biti.
