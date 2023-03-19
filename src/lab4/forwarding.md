@@ -26,14 +26,13 @@ Tabela de rutare este populată de algoritmii de routare (nu o să lucrăm cu ei
 PCom) și este structurată astfel:
 
 ```
-Prefix      Mask             Next hop    Metric Interface
-192.168.0.0 255.255.255.0   192.168.0.2     100    0
-192.168.1.0 255.255.255.0   192.168.1.2     100    1
-192.168.2.0 255.255.255.0   192.168.2.2     100    2
-192.168.3.0 255.255.255.0   192.168.3.2     100    3
+Prefix          Next hop       Mask         Interface
+192.168.0.0     192.168.0.2  255.255.255.0       0
+192.168.1.0     192.168.1.2  255.255.255.0       1
+192.168.2.0     192.168.2.2  255.255.255.0       2
+192.168.3.0     192.168.3.2  255.255.255.0       3
 ```
 
 Un dispozitiv are mai multe interfețe pe care poate trimite pachete (e.g. din
-Londra, are una pentru Paris și una pentru Berlin). Metrica este folosită pentru
-a indica link-uri mai bune.
+Londra, are una pentru Paris și una pentru Berlin).
 
