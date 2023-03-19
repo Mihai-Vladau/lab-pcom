@@ -47,6 +47,8 @@ Din terminalul principal vom putea deschide terminale pe oricare dintre dispozit
 mininet> host1 xterm&
 ```
 
+> Puteti folosi orice terminal, nu doar xterm (E.g. gnome-terminal).
+
 Comanda precedentă va deschide un terminal, din acel terminal vom putea executa orice
 binar de linux care se află și pe mașină noastră, precum `Wireshark`.
 
