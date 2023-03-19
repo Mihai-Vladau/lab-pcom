@@ -4,7 +4,7 @@
 Topologia este una simplă, avem 4 dispozitive (hosts) conectate la un router
 
 > **Scheletul laboratorului se regăsește la adresa de
-[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab4). Funcționalitatea disponibilă este descrisă în README.md**
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/archive/master/pcom-laboratoare-public-master.zip?path=lab4). Funcționalitatea disponibilă este descrisă în README.md**
 
 Vom folosi comanda `ping` pentru a verifica conectivitatea între hosts. Pentru
 depanare vom folosi `Wireshark`.
