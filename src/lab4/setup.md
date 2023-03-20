@@ -6,7 +6,7 @@ de kernel, switch și cod de aplicații.
 
 ```bash
 sudo apt update
-sudo apt install mininet openvswitch-testcontroller tshark python3-click python3-scapy xterm
+sudo apt install mininet openvswitch-testcontroller tshark python3-click python3-scapy xterm python3-pip
 sudo pip3 install mininet
 ```
 
@@ -28,9 +28,5 @@ Pentru a rezolva problema, va trebui să rulați `pkill ovs-test`.
 * Pe unele versiuni mai vechi de Ubuntu este posibil să
 fie nevoie să instalați `python-click` și `python-scapy` fiind folosit
 Python 2.
-* Din încercările noastre, Mininet **nu funcționează** pe Windows Subsystem
-for Linux. Este recomandat să folosiți Linux nativ sau într-un mediu
-virtualizat.
-
 ---
 
