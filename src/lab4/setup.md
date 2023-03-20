@@ -28,5 +28,6 @@ Pentru a rezolva problema, va trebui să rulați `pkill ovs-test`.
 * Pe unele versiuni mai vechi de Ubuntu este posibil să
 fie nevoie să instalați `python-click` și `python-scapy` fiind folosit
 Python 2.
+* Ar trebui sa mearga ok si pe WSL 2
 ---
 
