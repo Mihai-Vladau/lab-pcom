@@ -37,6 +37,18 @@ folosind API-ul de sockets sunt următorii:
 O implementare simplă de client care trimite o datagramă:
 
 ```c
+#include <stdio.h>     
+#include <stdlib.h>     
+#include <unistd.h>     
+#include <string.h>     
+#include <sys/types.h>     
+#include <sys/socket.h>     
+#include <arpa/inet.h>     
+#include <netinet/in.h>     
+    
+#define PORT     50000     
+#define MAXLINE 1024 
+
 int main() { 
 
 	int sockfd; 
@@ -78,6 +90,20 @@ int main() {
 Implementarea server-ului care primește această datagramă este următoarea:
 
 ```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <string.h>
+#include <sys/types.h>
+#include <sys/socket.h>
+#include <arpa/inet.h>
+#include <netinet/in.h>
+#include <sys/uio.h>
+#include <unistd.h>
+
+#define PORT     50000 
+#define MAXLINE 1024
+
 int main() { 
 
 	int sockfd; 
