@@ -1,7 +1,7 @@
 # Exercitii
 
 
-> **Scheletul laboratorului se regăsețte la adresa de
+> **Scheletul laboratorului se regăsește la adresa de
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab5). Funcționalitatea disponibilă este descrisă în README.md. În continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topo.py`.**
 
 
@@ -51,7 +51,7 @@ Dimensiunea (în datagrame a) ferestrei optime este `[BDP / datagram_size]`. Cu 
 
 **4** Ne vom conecta toți în aceași rețea (e.g. pe acelasi WiFi) pentru
 a trimite fișiere către alți colegi din sala. Nu vom mai rula peste Mininet.
-Ne vom **grupa câte doi** pentru a trimite un fișier de la unu la celalalt. 
+Ne vom **grupa câte doi** pentru a trimite un fișier de la unul la celalalt. 
 Mai exact, unul dintre voi va porni un server cu bind pe `INADDR_ANY`
 (0.0.0.0), iar clientul va putea trimite catre ip-ul celuilalt fisierul. 
 
@@ -60,7 +60,7 @@ Mai exact, unul dintre voi va porni un server cu bind pe `INADDR_ANY`
 
 Dacă folosiți mașini virtuale și nu aveți rețeaua pe modul Bridge, va
 trebui să faceți port forwarding din setarile hypervisorului. Pentru
-a verifica dacă sunteți în aceasi retea, folositi `ip address
+a verifica dacă sunteți în aceeasi retea, folositi `ip address
 show` și confirmați că adresa este din același subnet cu cel al gazdei.
 
 ---

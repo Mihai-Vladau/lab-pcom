@@ -1,6 +1,6 @@
 ## bind()
 
-Utilizată în server pentru lega un socket de un port și eventual o anumită adresă. 
+Utilizată în server pentru a lega un socket de un port și eventual o anumită adresă. 
 Practic, bind este folosit pentru a indica implementării de
 networking din Kernel să lege acel socket la un anumit port și (opțional) la o anumită adresă IP. 
 Astfel, stiva va trimite către acel socket **doar** datagramele ce au ca port destinație portul ales.

@@ -1,6 +1,6 @@
 # Porturi
 
-Porturile sunt conceptul ce ne ajută să facem **multiplexare** la între aplicații.
+Porturile sunt conceptul ce ne ajută să facem **multiplexare** între aplicații.
 
 În contextul rețelelor de comunicație, un port este un număr asociat unui socket dintr-un
 proces (nu unui host). Dacă un proces dorește să comunice cu alte procese,
@@ -16,7 +16,7 @@ reprezentat pe 2 bytes: `uint16_t port;`.
 
 ![](images/port.md)
 
-> Mai multe porturi au fost rezervate în procesul de standardiare. Astfel, în
+> Mai multe porturi au fost rezervate în procesul de standardizare. Astfel, în
 [RFC 1340](https://www.rfc-editor.org/rfc/rfc1340#page-9) gasiți o listă de
 porturi care sunt considerate ca fiind rezervate (sau **well-known**) pentru anumite protocoale. De
 exemplu, portul 21 este rezervat pentru `File Transfer Protocol` (FTP).
