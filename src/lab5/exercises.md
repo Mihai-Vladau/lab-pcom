@@ -2,9 +2,7 @@
 
 
 > **Scheletul laboratorului se regăsește la adresa de
-[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab5). Funcționalitatea disponibilă este descrisă în README.md. În continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topo.py`.**
-
-> **Verificati sa aveti ultima versiune (`git add . && git commit -m "Commit" && git pull`), sau descarcati direct arhhiva cu laboratorul de pe gitlab
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab5).  Verificati sa aveti ultima versiune de schelet. Funcționalitatea disponibilă este descrisă în README.md. În continuare vom folosi Mininet pentru a simula topologia simpla: `sudo python3 topo.py`.**
 
 **1\.** Scheletul de cod are o implementare simplă de client-server peste UDP
 folosind API-ul de sockets. Vom deschide pe router o instanță de
