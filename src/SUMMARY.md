@@ -88,11 +88,11 @@
 ----
 - [Lectură laborator](lab6/lecture.md)
 - [Retransmisie](lab6/reliable_udp.md)
-- [Go-Back-N ARQ](lab6/seq_num.md)
+- [Go-Back-N ARQ](lab6/go_back_n.md)
 - [ACK cumulativ](lab6/cumulative_ack.md)
 - [Implementare fereastra glisanta](lab6/sliding_window.md)
 - [Numar de secventa](lab6/seq_num.md)
-- [Timere](lab6/seq_num.md)
+- [Timere](lab6/timefd.md)
 - [Exerciții](lab6/exercises.md)
 
 # 07. Protocolul TCP. Multiplexare IO.
