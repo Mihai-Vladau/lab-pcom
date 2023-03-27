@@ -84,10 +84,16 @@
   - [Dimensiuena Ferestrei](lab5/window_size.md)
 - [Exerciții](lab5/exercises.md)
 
-# 06. (Draft) Transport reliable peste UDP
+# 06. (Draft) Retransmisie peste UDP.
 ----
-- [Transport reliable peste UDP](lab6/reliable_udp.md)
-- [Extra](lab5/extra.md)
+- [Lectură laborator](lab6/lecture.md)
+- [Retransmisie](lab6/reliable_udp.md)
+- [Go-Back-N ARQ](lab6/seq_num.md)
+- [ACK cumulativ](lab6/cumulative_ack.md)
+- [Implementare fereastra glisanta](lab6/sliding_window.md)
+- [Numar de secventa](lab6/seq_num.md)
+- [Timere](lab6/seq_num.md)
+- [Exerciții](lab6/exercises.md)
 
 # 07. Protocolul TCP. Multiplexare IO.
 ----
