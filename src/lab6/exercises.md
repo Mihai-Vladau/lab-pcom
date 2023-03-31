@@ -5,13 +5,25 @@
 Functionalitatea disponibila este descrisa in README.md. In continuare vom
 folosi Mininet pentru a simula o topologie simpla: `sudo python3 topo.py`.**
 
-**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite o datagrama,
-daca primim un ACK trimitem datagrama cu secventa precedenta + 1. De asemenea,
-folosind `timerfd`, daca nu am primit ACK, vom retransmite ultima datagrama.
-Vom rula Wireshark pe router pentru a face depanarea.
+Header-ul protocolului pe care il dezvoltam astazi este urmatorul. Protocolul
+il implementam peste UDP.
+
+```
+|Seq Number|Length|
+```
+
+**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite o un segment,
+daca primim un ACK trimitem segmentul cu secventa precedenta + 1. Vom folosi
+`timerfd` pentru a retransmite toate segmentele din fereastra in cazul in care
+nu am primit ACK dupa o secunda.
+
+> Vom rula Wireshark pe router pentru a face depanarea.
 
 **2.** Vom extinde implementarea precedenta de protocol pentru a folosi
-tehnica de fereastra glisanta. Vom implementa Go-Back-N.
+tehnica de fereastra glisanta. Vom implementa Go-Back-N. Vom calcula dimensiunea
+ferestrei de transmisie in functie de lungimea de banda si latenta.
+
+<img src="images/Go-Back-N.png"   height="500">
 
 **3** Ne vom conecta toți în aceași rețea (e.g. pe acelasi WiFi) pentru
 a trimite fișiere către alți colegi din sala. Nu vom mai rula peste Mininet.

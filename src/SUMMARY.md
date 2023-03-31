@@ -84,12 +84,11 @@
   - [Dimensiuena Ferestrei](lab5/window_size.md)
 - [Exerciții](lab5/exercises.md)
 
-# 06. (Draft) Retransmisie peste UDP.
+# 06. Retransmisie peste UDP. Go-Back-N ARQ.
 ----
 - [Lectură laborator](lab6/lecture.md)
 - [Retransmisie](lab6/reliable_udp.md)
 - [Go-Back-N ARQ](lab6/go_back_n.md)
-- [ACK cumulativ](lab6/cumulative_ack.md)
 - [Implementare fereastra glisanta](lab6/sliding_window.md)
 - [Numar de secventa](lab6/seq_num.md)
 - [Timere](lab6/timefd.md)

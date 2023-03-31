@@ -1,39 +1,52 @@
-# Go Back N
+# Go Back N ARQ
 
+O tehnică dezvoltată pentru a realiza retransmisia este Go-Back-N ARQ. Este un
+caz special de fereastră glisantă, în care transmitătorul are o fereastră N și
+receptorul 1. La receptor, orice segment care nu este așteptat este aruncat.
+Transmitătorul retransmite toate segmentele din fereastră la declanșarea unui
+timer.
 
-
+Simularea urmatoare prezinta surprinde acest comportament. Pentru a pierde click
+pe un segment, apasati click pe acesta.
 
 <iframe class="is-fullwidth" height="660" marginheight="0" marginwidth="0" src="sim/index.html">
 </iframe>
 
-Pseudocodul aferent implementarii este urmatorul. Consideram doar pierderea de
-datagrame, nu si conruperea.
+Pseudocodul aferent implementarii este urmatorul. Consideram ca segmentele se pierd,
+coruperea fiind detectata de nivelele inferioare si pachete fiind aruncate.
 
-```js
-N  := window size
-Rn := request number
-Sn := sequence number
-Sb := sequence base
-Sm := sequence max
+```c
+N  = window size
+Rn = request number
+Sn = sequence number
+Sb = sequence base
+Sm = sequence max
 
-function receiver is
-    Rn := 0
-    Do the following forever:
-        if the packet received = Rn then
-            Accept the packet and send it to a higher layer
+void receiver() {
+    Rn = 0;
+    while (1) {
+        if the segment received = Rn then
+            Accept the segment and send the payload to upper lever
             Rn := Rn + 1
         else
-            Refuse packet
-        Send a Request for Rn
+            Drop packet
+        Send ACK with Sequence Number Rn
+    }
+}
 
-function sender is
+void sender() {
     Sb := 0
     Sm := N + 1
-    Repeat the following steps forever:
-        if you receive a request number where Rn > Sb then
+
+    Transmit Sm segments
+    while (1) {
+        if you receive an ACK with Sequence number Rn > Sb then
             Sm := (Sm − Sb) + Rn
+            Transmit segments from Sm to Sm + Rn - Sb
             Sb := Rn
-        if no packet is in transmission then
-            Transmit a packet where Sb ≤ Sn ≤ Sm.  
-            Packets are transmitted in order.
+
+        if Timeout Expired
+            Transmis Sm backets from Sb
+    }
+}
 ```

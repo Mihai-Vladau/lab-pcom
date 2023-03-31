@@ -940,7 +940,41 @@ function Display(windowN, hasWindowReceiver){
 </head>
 
 <body onload="init();" class="mobile">
-	<h1>Selective Repeat / Go Back N</h1>
+	<h1>Go Back N</h1>
+	
+	<div class="legend">
+		<h2>legend</h2>
+		<table>
+			<tr>
+				<td><div class="dscPkg" style="background-color: white;">&nbsp;</div></td>
+				<td>no data received yet</td>
+			</tr>
+			<tr>
+				<td><div class="dscPkg" style="background-color: #00adef;">&nbsp;</div></td>
+				<td>data buffered (ready to send, delivered or sent but no ack received yet)</td>
+			</tr>
+			<tr>
+				<td><div class="dscPkg" style="background-color: green;">&nbsp;</div></td>
+				<td>ack</td>
+			</tr>
+			<tr>
+				<td><div class="dscPkg" style="background-color: yellow;">&nbsp;</div></td>
+				<td>transmission confirmed</td>
+			</tr>
+			<tr>
+				<td><div class="dscPkg" style="background-color: #000055;">&nbsp;</div></td>
+				<td>data has been delivered to upper network layer</td>
+			</tr>
+		</table>
+
+		<button type="button" id="start" onclick="contr.startStop();" value="Start Simulation" >Start simulation</button>
+	</div>
+	
+	<div id="svg" class="simulation">
+		<div id="root">
+		</div>
+	</div>
+	
 	<form class="config">
 		<div class="form-item disable" style="display: none;">
 			<h3>protocol</h3>
@@ -995,44 +1029,7 @@ function Display(windowN, hasWindowReceiver){
 			<input type="button" id="pause" onclick="contr.pause();" value="pause" />
 			<div class="description"></div>
 		</div-->
-		<div class="form-item">
-			<h3><label for="">automatic emission of packets</label></h3>
-			<input type="button" id="start" onclick="contr.startStop();" value="start" />
-			<div class="description">starts or stops the automatic emission of packets by the upper layer</div>
-		</div>
 	</form>
-	
-	<div class="legend">
-		<h2>legend</h2>
-		<table>
-			<tr>
-				<td><div class="dscPkg" style="background-color: white;">&nbsp;</div></td>
-				<td>no data received yet</td>
-			</tr>
-			<tr>
-				<td><div class="dscPkg" style="background-color: #00adef;">&nbsp;</div></td>
-				<td>data buffered (ready to send, delivered or sent but no ack received yet)</td>
-			</tr>
-			<tr>
-				<td><div class="dscPkg" style="background-color: green;">&nbsp;</div></td>
-				<td>ack</td>
-			</tr>
-			<tr>
-				<td><div class="dscPkg" style="background-color: yellow;">&nbsp;</div></td>
-				<td>transmission confirmed</td>
-			</tr>
-			<tr>
-				<td><div class="dscPkg" style="background-color: #000055;">&nbsp;</div></td>
-				<td>data has been delivered to upper network layer</td>
-			</tr>
-		</table>
-	</div>
-	
-	<div id="svg" class="simulation">
-		<div id="root">
-		</div>
-	</div>
-	
 	<p>coded by Johannes Kessler 2012</p>
 </body>
 </html>
