@@ -12,10 +12,22 @@ il implementam peste UDP.
 |Seq Number|Length|
 ```
 
-**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite o un segment,
-daca primim un ACK trimitem segmentul cu secventa precedenta + 1. Vom folosi
-`timerfd` pentru a retransmite toate segmentele din fereastra in cazul in care
-nu am primit ACK dupa o secunda.
+**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite o un
+segment, daca primim un ACK trimitem segmentul cu secventa precedenta + 1. Vom
+folosi o optiune speciala pe socket pentru a seta un timer de o secunda pe el.
+Astfel, daca recv nu primeste date intr-un anume timp, o sa expire timer-ul si
+o sa retransmitem toate segmentele din fereastra in cazul in care nu am primit
+ACK dupa o secunda.
+
+```c
+struct timeval timeout;      
+timeout.tv_sec = 1;
+timeout.tv_usec = 0;
+
+if (setsockopt (sockfd, SOL_SOCKET, SO_RCVTIMEO, &timeout,
+	sizeof timeout) < 0
+error("setsockopt failed\n");
+```
 
 > Vom rula Wireshark pe router pentru a face depanarea.
 

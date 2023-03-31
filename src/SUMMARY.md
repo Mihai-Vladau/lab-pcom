@@ -91,7 +91,6 @@
 - [Go-Back-N ARQ](lab6/go_back_n.md)
 - [Implementare fereastra glisanta](lab6/sliding_window.md)
 - [Numar de secventa](lab6/seq_num.md)
-- [Timere](lab6/timefd.md)
 - [Exerciții](lab6/exercises.md)
 
 # 07. Protocolul TCP. Multiplexare IO.
