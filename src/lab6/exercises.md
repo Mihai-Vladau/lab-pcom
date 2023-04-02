@@ -4,8 +4,7 @@
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab6).
 Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie simplă: `sudo python3 topo.py`.**
 
-Header-ul protocolului pe care il dezvoltam astazi este urmatorul. Protocolul
-il implementam peste UDP.
+Antetul protocolului pe care îl dezvoltăm astăzi este descris mai jos. Protocolul îl vom implementa peste UDP.
 
 ```
 |Seq Number|Length|
