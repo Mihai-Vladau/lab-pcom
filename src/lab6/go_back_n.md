@@ -41,8 +41,8 @@ void sender() {
     Transmit Sm segments
     while (1) {
         if you receive an ACK with Sequence number Rn > Sb then
-            Sm := (Sm − Sb) + Rn
             Transmit segments from Sm to Sm + Rn - Sb
+            Sm := (Sm − Sb) + Rn
             Sb := Rn
 
         if Timeout Expired
