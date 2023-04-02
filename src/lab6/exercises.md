@@ -2,8 +2,7 @@
 
 > **Scheletul laboratorului se regaseste la adresa de
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab6).
-Functionalitatea disponibila este descrisa in README.md. In continuare vom
-folosi Mininet pentru a simula o topologie simpla: `sudo python3 topo.py`.**
+Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie simplă: `sudo python3 topo.py`.**
 
 Header-ul protocolului pe care il dezvoltam astazi este urmatorul. Protocolul
 il implementam peste UDP.
@@ -12,12 +11,7 @@ il implementam peste UDP.
 |Seq Number|Length|
 ```
 
-**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite o un
-segment, daca primim un ACK trimitem segmentul cu secventa precedenta + 1. Vom
-folosi o optiune speciala pe socket pentru a seta un timer de o secunda pe el.
-Astfel, daca recv nu primeste date intr-un anume timp, o sa expire timer-ul si
-o sa retransmitem toate segmentele din fereastra in cazul in care nu am primit
-ACK dupa o secunda.
+**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite un segment, dacă primim un ACK, trimitem segmentul cu secvența precedentă + 1. Vom folosi o opțiune specială pe socket pentru a seta un timer de o secundă pe el. Astfel, dacă `recv` nu primește date într-un anumit timp, o să expire timer-ul și o să retransmitem toate segmentele din fereastra.
 
 ```c
 struct timeval timeout;      
@@ -31,9 +25,7 @@ error("setsockopt failed\n");
 
 > Vom rula Wireshark pe router pentru a face depanarea.
 
-**2.** Vom extinde implementarea precedenta de protocol pentru a folosi
-tehnica de fereastra glisanta. Vom implementa Go-Back-N. Vom calcula dimensiunea
-ferestrei de transmisie in functie de lungimea de banda si latenta.
+**2.** Vom extinde implementarea precedentă de protocol pentru a folosi tehnica de fereastra glisantă. Vom implementa Go-Back-N. Vom calcula dimensiunea ferestrei de transmisie în funcție de lungimea de bandă și latență.
 
 <img src="images/Go-Back-N.png"   height="500">
 
