@@ -1,8 +1,8 @@
-# Implementarea ferestrei glisanta
+# Implementarea ferestrei glisante
 
-Fereastra glisanta poate fi implementata sub forma unei liste. Lista va contine
-toate segmentele. Vom folosi `min_seq` si `max_seq` pentru a termina pozitia
-ferestrei.  Ne vom baza pe o implementare simpla de lista simplu inlantuita.
+Fereastra glisantă poate fi implementată sub forma unei liste. Lista va conține
+toate segmentele. Vom folosi `min_seq` si `max_seq` pentru a determina pozitia
+ferestrei.  Ne vom baza pe o implementare de listă simplu inlanțuită.
 
 ```c
 /* List entry */
@@ -36,10 +36,10 @@ Vizual, implementarea arata astfel:
 
 ![](images/window_representation.png)
 
-> Slot-urile gri pot contine sau nu segmente
+> Slot-urile gri pot conține sau nu segmente.
 
-Vom presupune ca am determinat `window_size = max_seq - min_seq` in functie de BDP.
-Atat la inceput, cat si la retransmisie, in implementarea de Go-Back-N vom
+Vom presupune ca am determinat `window_size = max_seq - min_seq` în funcție de BDP.
+Atât la început, cât și la retransmisie, în implementarea de Go-Back-N vom
 transmite toata fereastra.
 
 ```c
@@ -51,8 +51,8 @@ int send_window(list *window) {
 }
 ```
 
-Ce facem atunci cand primim un ACK cu numarul de secventa seq? Etichetam
-segmentul ca fiind primit prin faptul ca il scoatem din lista.
+Ce facem atunci când primim un ACK cu numărul de secvență seq? Etichetăm
+segmentul ca fiind primit prin faptul ca îl scoatem din listă.
 
 ```c
 /* Scoate din lista segmentele care au fost primite */
@@ -73,8 +73,8 @@ int update_left_window(list *window, int seq) {
 }
 ```
 
-Acuma ca fereastra s-a eliberat cu count. Noul `max_seq = max_seq + count`, asa
-ca trebuie sa mutam fereastra la dreapta si sa trimitem urmatoarele segmente.
+Acum ca fereastra s-a eliberat de count segmente. Noul `max_seq = max_seq + count`, așa
+că trebuie să mutăm fereastra la dreapta și să trimitem urmatoarele segmente.
 
 ```c
 int send_new_segments(list *window, int new_max_seq) {
