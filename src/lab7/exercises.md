@@ -1,5 +1,7 @@
 # Exerciții
 
+In cadrul laboratorului de astazi vom implementa o aplicatie de chat precum Whatsapp.
+
 ## Descrierea scheletului
 
 Pentru implementarea cerințelor, vom porni de la [acest schelet de
