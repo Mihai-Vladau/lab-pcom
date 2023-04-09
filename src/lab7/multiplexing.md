@@ -1,21 +1,5 @@
 # Multiplexare I/O
 
-Serverul din cadrul laboratorului trecut putea să lucreze cu un număr fixat de clienți, respectând o ordine strictă a operațiilor. 
-
-La început, acesta apela `accept()` pentru toți clienții (1 sau 2), apoi primea și trimitea date pe sockeții activi (într-o anumită ordine). 
-Altfel, ar apărea o problemă atunci când serverul se află blocat într-un apel `accept()` și
-totuși dorește să și primească date cu `recv()` în același timp. 
-Situația devine și mai complicată dacă dorim ca serverul să funcționeze cu un număr variabil de clienți, care să se poată conecta/deconecta la/de la server oricând, chiar și după ce alți clienți au început să trimită/primească date.
-
-În cazul clienților, am văzut la laboratorul precedent că aveau, de asemenea, o ordine precisă a operațiilor: 
-
-1. citire de la tastatură
-1. trimitere pe socket
-1. citire de pe socket
-1. afișare. 
-
-Din acest motiv, când primul client trimitea un mesaj, cel de-al doilea nu îl primea până nu trimitea și el un mesaj la rândul lui.
-
 Am întâlnit trei tipuri de apeluri blocante, care sunt de fapt citiri
 din descriptori (de sockeți sau fișiere):
 
@@ -23,16 +7,17 @@ din descriptori (de sockeți sau fișiere):
 1. `recv()` / `recvfrom()` - citire de pe sockeți activi
 1. `scanf()` / `gets()` / `read(0, ...)` - citire de la tastatură.
 
-După cum am putut vedea, toate situațiile prezentate sunt generate, de fapt, de o problemă comună: un program se află blocat într-o citire pe un descriptor, dar primește date pe un alt descriptor. 
-Avem nevoie, deci, de un mecanism care să ne permită să citim exact de pe descriptorul pe care au venit date.
+Intalnim o problemă comună: un program se află blocat într-o citire pe un descriptor, dar primește date pe un alt descriptor. 
 
-Soluția este reprezentată de funcția `poll()`, care ajută la controlarea mai multor descriptori (de fișiere sau sockeți) în același timp. 
-Pentru mai multe informații, putem accesa [man 2 poll](https://man7.org/linux/man-pages/man2/poll.2.html).
+Ce facem daca vrem sa monitorizam trei socketi in acelasi timp pentru date?
+Avem nevoie de un mecanism care să ne permită să citim exact de pe descriptorul pe care au venit date.
+
+Soluția este reprezentată de funcția `poll()`, care ajută la controlarea mai multor descriptori (de fișiere sau sockeți) în același timp.
 
 ```c
 #include <poll.h>
 
-int poll(struct pollfd *fds, nfds_t nfds, int timeout);
+int poll(struct pollfd fds[], nfds_t nfds, int timeout);
 ```
 
 Argumentele funcției *select()*:
