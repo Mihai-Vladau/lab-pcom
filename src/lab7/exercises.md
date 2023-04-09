@@ -52,3 +52,7 @@ Folosind API-ul de multiplexare (de exemplu, `select()`, `poll()` sau `epoll()`)
 - clienții vor putea comunica în orice ordine;
 - un mesaj primit de la un client va fi trimis către toți ceilalți, iar aceștia îl vor afișa imediat.
 ---
+
+### Task 3
+
+La fiecare 4 secunde, server-ul va trimite un anunt despre abonamentele premium: "Dragi clienti, pentru doar 12 lei o sa puteti trimite de 10 ori mai multe mesaje". Vom folosi un timerfd pentru a implementa aceasta functionalitate.
