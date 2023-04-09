@@ -131,10 +131,10 @@
 
 # Networking avansat
 
-# 11. (Draft) Masurarea performantei
+# 11. (Draft) Securitate
 ----
 
-# 12. (Draft) Securitate
+# 12. (Draft) Masurarea performantei
 ----
 
 # 13. (Draft) QUIC
