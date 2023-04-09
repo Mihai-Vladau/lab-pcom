@@ -67,16 +67,6 @@ struct pollfd {
 
 Se returnează 0 dacă a expirat timpul (timeout milisecunde) și nu a fost selectat nici un descriptor. 
 
-În caz de eroare se returnează `-1` și se setează `errno`. De asemenea, funcția `poll` poate fi întreruptă de semnale, caz în care va întoarce `-1` și `errno` va fi setat la `EINTR`. 
-
-* Avantaje poll:
-
-  * setul de descriptori nu trebuie reconstruit la fiecare apel poll.
-
-* Dezavantaje poll:
-
-  * ineficiență - la apariția unui eveniment, trebuie parcurs tot setul de descriptori pentru a găsi descriptorul pe care a apărut evenimentul;
-  * la fiecare apel, același set de descriptori (care poate fi mare) este copiat în kernel și înapoi.
 
 ### Exemplu de folosire poll
 
