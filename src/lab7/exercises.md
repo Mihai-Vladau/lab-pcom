@@ -14,22 +14,27 @@ Aplicația din schelet are câteva neajunsuri pe care le vom corecta.
 
 ## Cerinte
 
-1. Task-ul 1.
+### Task 1
+
+---
+**Note**
 
 TCP tratează informația transmisă ca pe un flux de date (octeții in ordine) și are un proces complex (cu ACK-uri, timere, etc.) care trebuie ascuns de utilizator (pentru a fi ușor de folosit). Astfel, apelul `send()` nu determină trimiterea imediată a unui mesaj/segment, ci face append datelor oferite la un buffer local de transmitere, trimiterea și recepționarea segmentelor de date fiind administrată de către stiva TCP/IP (implementată în kernel) în mod asincron.
     
 La rândul său, `recv()` se deblochează atunci când **orice** cantitate de informație devine disponibilă în buffer-ul de recepție, neexistând o încadrare implicită (în mesaje) a octeților din flux.
     
 În consecință, dacă protocolul de nivel aplicație vede transmisia ca fiind alcătuită din mesaje, atunci trebuie să ne așteptăm că este posibil să apară oricând:
-- trunchieri - din niște octeți trimiși de către o aplicație, în procesul de la distanță devine disponibilă doar o parte din ei, și totuși apelul \verb|recv()| se întoarce, punând la dispoziția apelantului doar o parte din mesaj
+- trunchieri - din niște octeți trimiși de către o aplicație, în procesul de la distanță devine disponibilă doar o parte din ei, și totuși apelul `recv()` se întoarce, punând la dispoziția apelantului doar o parte din mesaj
 - concatenări - mai mult de un mesaj se citește cu un singur apel de `recv()`.
 
-Pentru a rezolva problema de mai sus, implementarea din schelet trimite informația în calupuri de lungime fixată (`sizeof(struct chat_meesage)`), însă acest lucru nu este suficient deoare funcțiile `recv()` și `send()` pot recepționa / copia pentru trimitere mai puțini octeți decât am dat ca parametru.
+---
+
+Pentru a fi simplă identificarea mesajelor, implementarea din schelet trimite informația în calupuri de lungime fixată (`sizeof(struct chat_meesage)`), însă acest lucru nu este suficient deoare funcțiile `recv()` și `send()` pot recepționa / copia pentru trimitere mai puțini octeți decât am dat ca parametru.
 
 Reimplementați funcțiile din common.h `send_all()` și `recv_all()` astfel încât să acoperiți acest neajuns.
 
 
-2. Task-ul 2
+### Task 2
 
 Alte neajunsuri ale aplicației sunt că:
 - Aceasta funcționează doar cu exact 2 clienți;
@@ -38,7 +43,10 @@ Alte neajunsuri ale aplicației sunt că:
 
 Folosind API-ul de multiplexare (de exemplu, `select()`, `poll()` sau `epoll()`), urmăriți TODO-urile pentru a realiza o comunicare de tip chat între mai mulți clienți.
 
-Funcționalități pentru a valida soluția:
+---
+
+**Funcționalități pentru a valida soluția:**
 - serverul va accepta noi clienți în orice moment;
 - clienții vor putea comunica în orice ordine;
 - un mesaj primit de la un client va fi trimis către toți ceilalți, iar aceștia îl vor afișa imediat.
+---
