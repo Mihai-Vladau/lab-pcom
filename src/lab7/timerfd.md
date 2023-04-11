@@ -1,6 +1,6 @@
 # Timere
 
-Implementarea de Go-Back-N ARQ face retransmisia cand un timer expira. Pentru a realzia acest lucru
+În laborator ni se solicită trimiterea unui mesaj periodic. Pentru a realzia acest lucru
 vom folosi API-ul de `timerfd` din Linux.
 
 Timerfd este un file descriptor și este creat folosind `timerfd_create`. Functia `timerfd_settime` îi setează
