@@ -41,7 +41,7 @@ Reimplementați funcțiile din common.h `send_all()` și `recv_all()` astfel în
 Alte neajunsuri ale aplicației sunt că:
 - Aceasta funcționează doar cu exact 2 clienți;
 - Clienții au o ordine fixată a comunicației (clientul `x` nu poate da mesaje când este rândul clientului `y`);
-- Citirea de la tastatură este o operație blocantă, deci clientul 2 trebuie mai întâi să scrie un mesaj ca să vadă ce a primit de la clientul 1.
+- Ambii clienți întâi citesc un mesaj de la tastatură, apoi așteaptă să vadă ce primesc de la server. Asta face ca interactivitatea să fie afectată. **Este un comportament așteptat înainte să rezolvăm task-ul 2.**
 
 Folosind API-ul de multiplexare (de exemplu, `select()`, `poll()` sau `epoll()`), urmăriți TODO-urile pentru a realiza o comunicare de tip chat între mai mulți clienți.
 
