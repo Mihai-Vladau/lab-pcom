@@ -113,7 +113,7 @@
 ----
 
 - [Lectură laborator](lab8/lecture.md)
-- [Colapsul congestiei din 1986](lab8/lecture.md)
+- [Colapsul congestiei din 1986](lab8/collapse.md)
 - [Controlul Congestiei](lab8/cc.md)
 - [AIMD](lab8/aimd.md)
 - [Slow Start](lab8/slow_start.md)
