@@ -118,7 +118,7 @@
 - [AIMD](lab8/aimd.md)
 - [Slow Start](lab8/slow_start.md)
 - [iperf](lab8/iperf.md)
-- [Socket Stats](lab8/iperf.md)
+- [Socket Stats](lab8/ss.md)
 - [Exerciții](lab8/exercises.md)
 
 # Nivelul Aplicatie
