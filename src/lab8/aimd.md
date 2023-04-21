@@ -1,7 +1,8 @@
 # Additive Increase, Multiplicative Decrease (AIMD)
 
-Unul din primii algoritmi dezvoltati pentru a realiza controlul congestiei este AIMD.
-
+Un posibil algorithm de evitare a congestiei este AIMD. La primirea unui ACK,
+fereastra de congestie creste cu `1 / CWND`, astfel pe `RTT`, CWND creste cu
+1 MSS. 
 
 ```
 onAck()
@@ -18,3 +19,4 @@ on3DuplicateACK()
 onTimeout():
     CWND = 1 MSS
 ```
+

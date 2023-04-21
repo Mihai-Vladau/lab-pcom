@@ -1,0 +1,40 @@
+# Iperf
+
+Iperf este unul dintre cele mai populare programe folosite pentru masurarea performantei in networking.
+
+
+Pentru a porni iperf in module server TCP vom folosi:
+
+```bash
+iperf -s
+```
+
+Pentru a porni clienti TCP folosind iperf, vom folosi:
+
+```bash
+iperf -c $IP_SERVER
+```
+
+Serverul va afisa thrghouput-ul masurat pentru fiecare conexiune de la client. Mai jos gasiti un exemplu de output.
+
+```
+> iperf -s
+------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  1] local 127.0.0.1 port 5001 connected with 127.0.0.1 port 57374 (icwnd/mss/irtt=215/22016/23)
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.00-2.00 sec  14.3 GBytes  61.3 Gbits/sec
+```
+
+```
+❯ iperf -c 127.0.0.1 -t 2
+------------------------------------------------------------
+Client connecting to 127.0.0.1, TCP port 5001
+TCP window size: 2.50 MByte (default)
+------------------------------------------------------------
+[  1] local 127.0.0.1 port 57374 connected with 127.0.0.1 port 5001 (icwnd/mss/irtt=213/21845/52)
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.00-2.01 sec  14.3 GBytes  61.1 Gbits/sec
+```
