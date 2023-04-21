@@ -24,4 +24,5 @@ congestie.
 sender_window_size = min(CWND,  MSS/BDP)
 ```
 Vom folosi Maximum Segment Size (MSS) ca unitate de masura pentru CWND. CWND ne
-da astfel \# de octeti unankowledge ce pot fi in zbor.
+da astfel \# de octeti unankowledge ce pot fi in zbor. In cele ce urmeaza vom
+discuta diferiti algoritmi de actualizare a CWND.
