@@ -8,7 +8,7 @@ Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom
 sudo apt install python3-pip
 sudo pip3 install matplotlib
 ```
-Va punem la dispozitie un script de python, `run_client.py` care ruleaza un client de iperf si deseneaza un grafic interactiv cu throughput-ul si congestion window-ul (cwnd) clientului.
+Va punem la dispozitie un script de python, `run_client.py` care ruleaza un client de iperf si deseneaza un grafic interactiv cu throughput-ul si congestion window-ul (cwnd) clientului. Adresa IP a lui h2 este `ip address show -> 192.168.0.100`.
 
 **1.** Pe `h2` rulati un server de iperf. Pe `h1` rulati scriptul `run_client.py` si urmariti graficul. Dupa
 30 de secunde deschideti pe `h3` un al doilea client de iperf. Urmariti cele doua grafice, ce se intampla cu
