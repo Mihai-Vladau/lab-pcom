@@ -38,3 +38,6 @@ TCP window size: 2.50 MByte (default)
 [ ID] Interval       Transfer     Bandwidth
 [  1] 0.00-2.01 sec  14.3 GBytes  61.1 Gbits/sec
 ```
+
+> Iperf poate functiona si cu UDP, trebuie doar folosit flag-ul `-u`. Pentru a seta rata
+de transmisie (throughput) in UDP vom folosi `-b` (biti/s).
