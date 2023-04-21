@@ -20,3 +20,7 @@ onTimeout():
     CWND = 1 MSS
 ```
 
+Comportamentul dat de acest algoritm de evitare a congestiei este surprins in figura de mai jos
+si se mai numeste "dinti de fierastra"
+
+![](images/sawtooth.png)
