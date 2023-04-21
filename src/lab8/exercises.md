@@ -21,7 +21,7 @@ vom porni `n` instante de clienti. Ce putem spune ca se intampla in acest caz?
 rula `run_client.py`, iar pe `h3` vom rula un client de UDP cu un bandwidth (-b) cu valori cuprinse
 intre 1 Mb - 10 Mb. Ce observam?
 
-**4.** Vom modifica `topo.py` ca pe conexiunea lui `h3` la router sa avem un delay de n ms si packet loss p = 5%. De pe `h1` vom rula `run_client.py`. Ce valoare va avea CWND in functie de delay-ul p? Dar throughput-ul
-in functie de Round Trip Time (RTT) si MSS?
+**4.** Vom modifica `topo.py` ca pe conexiunea lui `h3` la router sa avem un delay de n ms. De pe `h1` vom rula `run_client.py`. Ce valoare va avea CWND in functie de delay-ul p? Dar throughput-ul
+in functie de p, Round Trip Time (RTT) si MSS?
 
 **5.** Vom face un client de iperf. Acesta este un simplu program ce se conecteaza la un server, trimite un numar de bytes pentru `t` secunde si la final afiseaza thrghouput-ul.
