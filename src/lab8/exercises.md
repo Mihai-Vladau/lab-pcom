@@ -11,6 +11,8 @@ sudo apt install python3-pip
 sudo pip3 install matplotlib
 ```
 
+Astazi vom studia comportamentul TCP in mai multe situatii, vom urmarii live cum TCP actualizeaza CWND si cum  acest lucru afecteaza throughput-ul.
+
 Vă punem la dispoziție un script de Python, `run_client.py`, care rulează un client de iperf și desenează un grafic interactiv cu throughput-ul și congestion window-ul (cwnd) clientului. Adresa IP a lui H2 este `ip address show -> 192.168.0.100`. Din `topo.py` puteți modifica parametrii link-urilor.
 
 **1.** Pe `h2` rulați un server de iperf. Pe `h1` rulați scriptul `run_client.py` și urmăriți graficul. După
