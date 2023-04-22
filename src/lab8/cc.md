@@ -1,28 +1,28 @@
 # Controlul Congestiei
 
-Am vazut in laboratoarele precedente ca dimensiunea ferestrei transmitatorului
-era egala calculata in functie de BDP, in cazul in care consideram ca
-dimensiunea maxima a unui segment, **Maximum Segment Size (MSS)**, atunci am
-putea calcula dimensiunea optima a ferestri ca fiind `MSS / BDP`. Totusi, **ce
-facem atunci cand avem mai multi transmitatori ce impart acelasi link?**
+Am văzut în laboratoarele precedente că dimensiunea ferestrei transmițătorului
+era egală, calculată în funcție de BDP, în cazul în care considerăm că
+dimensiunea maximă a unui segment, **Maximum Segment Size (MSS)**, atunci am
+putea calcula dimensiunea optimă a ferestrei ca fiind `MSS / BDP`. Totuși, **ce
+facem atunci când avem mai mulți transmițători ce împart același link?**
 
-
-Fie urmatoarea topologie in care avem 2 transmitatori care impart un link catre H3.
+Fie următoarea topologie în care avem 2 transmițători care împart un link către H3.
 
 ![](images/cc_example.png)
 
-Daca atat H1 cat si H2 ar avea un throughput de transmisie de 50 Mb/s, atunci am
-ajunge la 100 Mb/s pe link-ul catre H3 ce are o capacitate de doar 50 Mb/s.
-Acest lucru va rezulta in pierderea segmentelor si retransmisia.
+Dacă atât H1 cât și H2 ar avea un throughput de transmisie de 50 Mb/s, atunci am
+ajunge la 100 Mb/s pe link-ul către H3, ce are o capacitate de doar 50 Mb/s.
+Acest lucru va rezulta în pierderea segmentelor și retransmisia.
 
-Pentru a evita acest colaps al retelei cauzat de congestie, transmitatorul
-va trebui sa isi limiteze dimensiunea ferestre de transmisie. In acest
-scop, introducem **Congestion Window (CWND)** ce reprezinta fereastra de
+Pentru a evita acest colaps al rețelei cauzat de congestie, transmițătorul
+va trebui să își limiteze dimensiunea ferestrei de transmisie. În acest
+scop, introducem **Congestion Window (CWND)**, ce reprezintă fereastra de
 congestie.
 
 ```
 sender_window_size = min(CWND,  MSS/BDP)
 ```
-Vom folosi Maximum Segment Size (MSS) ca unitate de masura pentru CWND. CWND ne
-da astfel \# de octeti unankowledge ce pot fi in zbor. In cele ce urmeaza vom
-discuta diferiti algoritmi de actualizare a CWND.
+
+Vom folosi Maximum Segment Size (MSS) ca unitate de măsură pentru CWND. CWND ne
+dă astfel # de octeți unacknowledged ce pot fi în zbor. În cele ce urmează vom
+discuta diferiți algoritmi de actualizare a CWND.
