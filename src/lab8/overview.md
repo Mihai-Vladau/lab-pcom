@@ -1,7 +1,7 @@
 # Etapele TCP
 
-In figura de mai jos este surprins comportamentul TCP ce foloseste Slow Start
-si algoritmul AIMD de evitare a congestiei.
+În figura de mai jos este surprins comportamentul TCP ce folosește Slow Start
+și algoritmul AIMD de evitare a congestiei.
 
 ![](images/tcp_phases.svg)
 
