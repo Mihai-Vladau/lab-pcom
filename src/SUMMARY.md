@@ -109,7 +109,7 @@
 - [Timere](lab7/timerfd.md)
 - [Exerciții](lab7/exercises.md)
 
-# 08. (Draft) Congestion Control
+# 08. Congestion Control
 ----
 
 - [Lectură laborator](lab8/lecture.md)
