@@ -1,9 +1,8 @@
 # Iperf
 
-Iperf este unul dintre cele mai populare programe folosite pentru masurarea performantei in networking.
+Iperf este unul dintre cele mai populare programe folosite pentru măsurarea performanței în networking.
 
-
-Pentru a porni iperf in module server TCP vom folosi:
+Pentru a porni iperf în modul server TCP vom folosi:
 
 ```bash
 iperf -s
@@ -15,7 +14,7 @@ Pentru a porni clienti TCP folosind iperf, vom folosi:
 iperf -c $IP_SERVER
 ```
 
-Serverul va afisa thrghouput-ul masurat pentru fiecare conexiune de la client. Mai jos gasiti un exemplu de output.
+Serverul va afișa throughput-ul măsurat pentru fiecare conexiune de la client. Mai jos găsiți un exemplu de output.
 
 ```
 > iperf -s
@@ -39,5 +38,5 @@ TCP window size: 2.50 MByte (default)
 [  1] 0.00-2.01 sec  14.3 GBytes  61.1 Gbits/sec
 ```
 
-> Iperf poate functiona si cu UDP, trebuie doar folosit flag-ul `-u`. Pentru a seta rata
-de transmisie (throughput) in UDP vom folosi `-b` (biti/s).
+> Iperf poate funcționa și cu UDP, trebuie doar folosit flag-ul. `-u`. Pentru a seta rata
+de transmisie (throughput) în UDP vom folosi: `-b` (biti/s).
