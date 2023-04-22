@@ -1,8 +1,8 @@
 # Additive Increase, Multiplicative Decrease (AIMD)
 
-Un posibil algorithm de evitare a congestiei este AIMD. La primirea unui ACK,
-fereastra de congestie creste cu `1 / CWND`, astfel pe `RTT`, CWND creste cu
-1 MSS. 
+Un posibil algoritm de evitare a congestiei este AIMD. La primirea unui ACK,
+fereastra de congestie crește cu `1 / CWND`, astfel pe ` Rount Time Trip (RTT)`, CWND crește cu
+1 MSS.
 
 ```
 onAck()
@@ -20,7 +20,7 @@ onTimeout():
     CWND = 1 MSS
 ```
 
-Comportamentul dat de acest algoritm de evitare a congestiei este surprins in figura de mai jos
-si se mai numeste "dinti de fierastra"
+Comportamentul dat de acest algoritm de evitare a congestiei este surprins în figura de mai jos
+și se mai numește "dinți de fierastrau".
 
 ![](images/sawtooth.png)
