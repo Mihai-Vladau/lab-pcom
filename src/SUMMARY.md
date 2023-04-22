@@ -109,7 +109,7 @@
 - [Timere](lab7/timerfd.md)
 - [Exerciții](lab7/exercises.md)
 
-# 08. Congestion Control
+# 08. TCP Congestion Control
 ----
 
 - [Lectură laborator](lab8/lecture.md)
