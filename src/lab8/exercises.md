@@ -4,24 +4,27 @@
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab8).
 Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie de tip dumbell: `sudo python3 topo.py`.**
 
+Astăzi vom folosi `matplotlib` pentru a desena grafice.
+
 ```bash
 sudo apt install python3-pip
 sudo pip3 install matplotlib
 ```
-Va punem la dispozitie un script de python, `run_client.py` care ruleaza un client de iperf si deseneaza un grafic interactiv cu throughput-ul si congestion window-ul (cwnd) clientului. Adresa IP a lui h2 este `ip address show -> 192.168.0.100`. Din `topo.py` puteti modifica parametrii link-urilor.
 
-**1.** Pe `h2` rulati un server de iperf. Pe `h1` rulati scriptul `run_client.py` si urmariti graficul. Dupa
-30 de secunde deschideti pe `h3` un al doilea client de iperf. Urmariti cele doua grafice, ce se intampla cu
-thrghouput-ul si cwnd?
+Vă punem la dispoziție un script de Python, `run_client.py`, care rulează un client de iperf și desenează un grafic interactiv cu throughput-ul și congestion window-ul (cwnd) clientului. Adresa IP a lui H2 este `ip address show -> 192.168.0.100`. Din `topo.py` puteți modifica parametrii link-urilor.
 
-**2.** Vom reproduce scenariul anterior, doar ca pe h1 vom rula scriptul `run_client.py`, iar pe h3
-vom porni `n` instante de clienti. Ce putem spune ca se intampla in acest caz?
+**1.** Pe `h2` rulați un server de iperf. Pe `h1` rulați scriptul `run_client.py` și urmăriți graficul. După
+30 de secunde deschideți pe `h3` un al doilea client de iperf. Urmăriți cele două grafice, ce se întâmplă cu
+throughput-ul și cwnd?
 
-**3.** De data aceasta vom rula doua servere iperf pe `h2`, unul de UDP si unul de TCP. Pe `h1` vom
+**2.** Vom reproduce scenariul anterior, doar că pe H1 vom rula scriptul `run_client.py`, iar pe `h3`
+vom porni `n` instanțe de clienți. Ce putem spune că se întâmplă în acest caz?
+
+**3.** De data aceasta vom rula două servere iperf pe `h2`, unul de UDP și unul de TCP. Pe `h1` vom
 rula `run_client.py`, iar pe `h3` vom rula un client de UDP cu un bandwidth (-b) cu valori cuprinse
-intre 1 Mb - 10 Mb. Ce observam?
+între 1 Mb - 10 Mb. Ce observăm?
 
-**4.** Vom modifica `topo.py` ca pe conexiunea lui `h3` la router sa avem un delay de n ms. De pe `h1` vom rula `run_client.py`. Ce valoare va avea CWND in functie de delay-ul p? Dar throughput-ul
-in functie de p, Round Trip Time (RTT) si MSS?
+**4.** Vom modifica `topo.py` ca pe conexiunea lui `h3` la router să avem un delay de n ms. De pe `h1` vom rula `run_client.py`. Ce valoare va avea CWND în funcție de delay-ul p? Dar throughput-ul
+în funcție de p, Round Trip Time (RTT) și MSS?
 
-**5.** Vom face un client de iperf. Acesta este un simplu program ce se conecteaza la un server, trimite un numar de bytes pentru `t` secunde si la final afiseaza thrghouput-ul.
+**5.** Vom face un client de iperf. Acesta este un simplu program ce se conectează la un server, trimite un număr de bytes pentru `t` secunde și la final afișează throughput-ul.
