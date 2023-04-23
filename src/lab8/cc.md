@@ -20,7 +20,7 @@ scop, introducem **Congestion Window (CWND)**, ce reprezintă fereastra de
 congestie.
 
 ```
-sender_window_size = min(CWND,  MSS/BDP)
+sender_window_size = min(CWND,  MSS)
 ```
 
 Vom folosi Maximum Segment Size (MSS) ca unitate de măsură pentru CWND. CWND ne
