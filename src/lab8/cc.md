@@ -17,12 +17,9 @@ Acest lucru va rezulta în pierderea segmentelor și retransmisia.
 Pentru a evita acest colaps al rețelei cauzat de congestie, transmițătorul
 va trebui să își limiteze dimensiunea ferestrei de transmisie. În acest
 scop, introducem **Congestion Window (CWND)**, ce reprezintă fereastra de
-congestie.
+congestie, care este numarul de octeti pe care transmitatorul ii poate trimite fara a astepta o confirmare.
 
-```
-sender_window_size = min(CWND,  MSS)
-```
+Fereastra de congestie este exprimata de obicei in octeti pentru a permite folosirea segmentelor de dimensiuni variabile de catre transmitator. Alternativ,
+ea poate fi exprimata in unitati, unde fiecare unitate reprezinta un segment de dimensiune maxima (MSS, sau Maximum Segment Size. In Internet MSS este in jurul 1500B). 
 
-Vom folosi Maximum Segment Size (MSS) ca unitate de măsură pentru CWND. CWND ne
-dă astfel # de octeți unacknowledged ce pot fi în zbor. În cele ce urmează vom
-discuta diferiți algoritmi de actualizare a CWND.
+Fereastra de congestie este actualizata dinamic de catre transmitator. Fereastra va creste atunci cand nu exista congestie, si va fi redusa atunci cand reteaua este congestionata. Valoarea minima a ferestrei este de 1MSS.
