@@ -8,13 +8,13 @@ Pentru a porni iperf în modul server TCP vom folosi:
 iperf -s
 ```
 
-Pentru a porni clienti TCP folosind iperf, vom folosi:
+Pentru a porni clienți TCP folosind iperf, vom folosi:
 
 ```bash
 iperf -c $IP_SERVER
 ```
 
-Serverul va afișa throughput-ul măsurat pentru fiecare conexiune de la client. Mai jos găsiți un exemplu de output.
+Serverul va afișa throughput-ul măsurat pentru fiecare conexiune de la client. Mai jos gășiți un exemplu de output.
 
 ```
 > iperf -s
@@ -39,4 +39,6 @@ TCP window size: 2.50 MByte (default)
 ```
 
 > Iperf poate funcționa și cu UDP, trebuie doar folosit flag-ul. `-u`. Pentru a seta rata
-de transmisie (throughput) în UDP vom folosi: `-b` (biti/s).
+de transmisie (throughput) în UDP vom folosi: `-b` (biți/s).
+
+

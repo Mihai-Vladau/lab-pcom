@@ -1,9 +1,10 @@
 # Controlul Congestiei
 
 Am văzut în laboratoarele precedente că dimensiunea ferestrei transmițătorului
-era egală, calculată în funcție de BDP, în cazul în care considerăm că
-dimensiunea maximă a unui segment, **Maximum Segment Size (MSS)**, atunci am
-putea calcula dimensiunea optimă a ferestrei ca fiind `MSS / BDP`. Totuși, **ce
+era calculată în funcție de BDP.
+În cazul în care considerăm că
+dimensiunea maximă a unui segment este **Maximum Segment Size (MSS)**, atunci am
+putea calcula dimensiunea optimă a ferestrei ca fiind `BDP / MSS`. Totuși, **ce
 facem atunci când avem mai mulți transmițători ce împart același link?**
 
 Fie următoarea topologie în care avem 2 transmițători care împart un link către H3.
