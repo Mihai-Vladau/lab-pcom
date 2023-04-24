@@ -17,7 +17,7 @@ Vă punem la dispoziție un script de Python, `run_client.py`, care rulează un 
 
 **1.** Pe `h2` rulați un server de iperf. Pe `h1` rulați scriptul `run_client.py` și urmăriți graficul. După
 30 de secunde deschideți pe `h3` un al doilea client de iperf. Urmăriți cele două grafice, ce se întâmplă cu
-throughput-ul și cwnd?
+throughput-ul și cwnd? Cum sunt impartite intre `h1` si `h3`?
 
 **2.** Vom reproduce scenariul anterior, doar că pe H1 vom rula scriptul `run_client.py`, iar pe `h3`
 vom porni `n` instanțe de clienți. Ce putem spune că se întâmplă în acest caz?
@@ -26,6 +26,9 @@ vom porni `n` instanțe de clienți. Ce putem spune că se întâmplă în acest
 rula `run_client.py`, iar pe `h3` vom rula un client de UDP cu un bandwidth (-b) cu valori cuprinse
 între 1 Mb - 10 Mb. Ce observăm?
 
-**4.** Parcurgeti subsectiunea [Modeling TCP congestion control](https://beta.computer-networking.info/syllabus/default/protocols/congestion.html#modeling-tcp-congestion-control). Vom modifica loss-ul si delay-ul din `topo.py` pentru a confirma modelul CWND = k/sqrt(p) si throughput = sqrt(3/2) * MSS/(RTT * sqrt(p))
+**4.** Parcurgeti subsectiunea [Modeling TCP congestion control](https://beta.computer-networking.info/syllabus/default/protocols/congestion.html#modeling-tcp-congestion-control). Vom modifica delay-ul din `topo.py` pe link-ul dintre router si `h3` sa fie 5ms.
+Cum va fi impartit throughput-ul intre `h1` si `h3`?
+
+Hint: CWND = k/sqrt(p) si throughput = sqrt(3/2) * MSS/(RTT * sqrt(p))
 
 **5.** Vom face un client de iperf. Acesta este un simplu program ce se conectează la un server, trimite un număr de bytes pentru `t` secunde și la final afișează throughput-ul.
