@@ -26,7 +26,6 @@ vom porni `n` instanțe de clienți. Ce putem spune că se întâmplă în acest
 rula `run_client.py`, iar pe `h3` vom rula un client de UDP cu un bandwidth (-b) cu valori cuprinse
 între 1 Mb - 10 Mb. Ce observăm?
 
-**4.** Vom modifica `topo.py` ca pe conexiunea lui `h3` la router să avem un delay de n ms. De pe `h1` vom rula `run_client.py`. Ce valoare va avea CWND în funcție de delay-ul p? Dar throughput-ul
-în funcție de p, Round Trip Time (RTT) și MSS?
+**4.** Parcurgeti subsectiunea [Modeling TCP congestion control](https://beta.computer-networking.info/syllabus/default/protocols/congestion.html#modeling-tcp-congestion-control). Vom modifica loss-ul si delay-ul din `topo.py` pentru a confirma modelul CWND = k/sqrt(p) si throughput = sqrt(3/2) * MSS/(RTT * sqrt(p))
 
 **5.** Vom face un client de iperf. Acesta este un simplu program ce se conectează la un server, trimite un număr de bytes pentru `t` secunde și la final afișează throughput-ul.
