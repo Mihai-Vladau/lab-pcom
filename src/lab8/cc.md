@@ -15,6 +15,10 @@ Dacă atât H1 cât și H2 ar avea un throughput de transmisie de 50 Mb/s, atunc
 ajunge la 100 Mb/s pe link-ul către H3, ce are o capacitate de doar 50 Mb/s.
 Acest lucru va rezulta în pierderea segmentelor și retransmisia.
 
+> Pierderile apar de la faptul ca buffer-ul din router se umple.
+El poate trimite catre `h2` cu 50 Mb/s in timp ce primeste
+pachete la 100 Mb/s.
+
 Pentru a evita acest colaps al rețelei cauzat de congestie, transmițătorul
 va trebui să își limiteze dimensiunea ferestrei de transmisie. În acest
 scop, introducem **Congestion Window (CWND)**, ce reprezintă fereastra de
