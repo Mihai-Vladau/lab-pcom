@@ -1,6 +1,6 @@
 # Socket Stats
 
-Socket stats este un utilitar ce afișează pentru fiecare conexiune TCP parametrii din transmission
+Socket stats (ss) este un utilitar ce afișează pentru fiecare conexiune TCP parametrii din transmission
 control block (TCB) precum CWND, thrghouput etc.
 
 ```
