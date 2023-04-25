@@ -4,7 +4,9 @@
 legătură de 32 kbps între campusul Universității din California, Berkeley și
 Laboratorul Național Lawrence Berkeley, aflat la 400 de metri distanță, în
 timpul căreia debitul a scăzut cu un factor de aproape 1.000, ajungând la 40
-bps. Doi ani mai târziu, Van Jacobson a implementat și publicat algoritmul de
+bps. 
+
+Doi ani mai târziu, Van Jacobson a implementat și publicat algoritmul de
 control al congestiei în versiunea Tahoe a TCP, bazată pe o idee a lui Raj Jain,
 K.K. Ramakrishnan și Dah-Ming Chiu. Înainte de Tahoe, existau mecanisme în TCP
 care împiedicau expeditorii să copleșească receptorii, dar nu exista niciun
