@@ -9,7 +9,7 @@ fereastra de congestie crește astfel.
 
 ```
 onAck(bytes_acked - numărul de octeți confirmați de receptor)
-    if (CWND < ssthresh) //additive increase
+    if (CWND > ssthresh) //additive increase
         CWND = CWND + bytes_acked * MSS / CWND
     else //slow start
         CWND = CWND + MSS
