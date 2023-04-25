@@ -13,14 +13,14 @@ sudo pip3 install matplotlib
 
 Astazi vom studia comportamentul TCP in mai multe situatii, vom urmarii live cum TCP actualizeaza CWND si cum  acest lucru afecteaza throughput-ul.
 
-Vă punem la dispoziție un script de Python, `run_client.py`, care rulează un client de iperf și desenează un grafic interactiv cu throughput-ul și congestion window-ul (cwnd) clientului. Adresa IP a lui H2 este `ip address show -> 172.168.0.100`. Din `topo.py` puteți modifica parametrii link-urilor.
+Vă punem la dispoziție un script de Python, `run_client.py`, care rulează un client de iperf și desenează un grafic interactiv cu throughput-ul și congestion window-ul (cwnd) clientului. Adresa IP a lui H2 este `ip address show -> 172.16.0.100`. Din `topo.py` puteți modifica parametrii link-urilor.
 
 **1.** Pe `h2` rulați un server de iperf. Pe `h1` rulați scriptul `run_client.py` și urmăriți graficul. După
 30 de secunde deschideți pe `h3` un al doilea client de iperf. Urmăriți cele două grafice, ce se întâmplă cu
 throughput-ul și cwnd? Cum sunt impartite intre `h1` si `h3`?
 
 **2.** Vom reproduce scenariul anterior, doar că pe H1 vom rula scriptul `run_client.py`, iar pe `h3`
-vom porni `n` instanțe de clienți folosind `iperf -c 172.168.0.100`. Ce putem spune că se întâmplă în acest caz?
+vom porni `n` instanțe de clienți folosind `iperf -c 172.16.0.100`. Ce putem spune că se întâmplă în acest caz?
 
 **3.** De data aceasta vom rula două servere iperf pe `h2`, unul de UDP și unul de TCP. Pe `h1` vom
 rula `run_client.py`, iar pe `h3` vom rula un client de UDP cu un bandwidth (-b) cu valori cuprinse
