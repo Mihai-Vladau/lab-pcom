@@ -17,7 +17,7 @@ Acest lucru va rezulta în pierderea segmentelor și retransmisia.
 
 > Pierderile apar de la faptul ca buffer-ul din router se umple.
 El poate trimite catre `h2` cu 50 Mb/s in timp ce primeste
-pachete la 100 Mb/s.
+pachete la 100 Mb/s de la `h1` si `h3`.
 
 Pentru a evita acest colaps al rețelei cauzat de congestie, transmițătorul
 va trebui să își limiteze dimensiunea ferestrei de transmisie. În acest
