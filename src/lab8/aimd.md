@@ -16,6 +16,8 @@ onAck(bytes_acked - numărul de octeți confirmați de receptor)
 ```
 De-a lungul unui round-trip time, suma bytes_acked va fi egală cu CWND; astfel, creșterea totală va fi MSS per RTT (additive increase).
 
+Variabila `ssthresh` face trecerea dintre Slow Start și Additive Increase. Atunci când conexiunea începe, Slow Start va avea valoarea MAXINT. După fiecare pierdere, `ssthresh` este actualizată pentru a memora o valoare "sigură" a ferestrei de congestie; atunci când valoarea CWND este sub ssthresh, creșterea este exponențială. Aceasta asigura că fereastra crește rapid la începutul conexiunii pentru a utiliza rapid capacitatea rețelei.
+
 ---
 **Atenție!**
 
@@ -40,7 +42,12 @@ onTimeout():
 ```
 
 Comportamentul dat de AIMD de evitare a congestiei este surprins în figura de mai jos
-și se mai numește "dinți de fierăstrău". Variabila `ssthresh` face trecerea dintre Slow Start și Additive Increase. Atunci când conexiunea începe, Slow Start va avea valoarea MAXINT. După fiecare pierdere, ssthresh este actualizată pentru a memora o valoare "sigură" a ferestrei de congestie; atunci când valoarea CWND este sub ssthresh, creșterea este exponențială. Aceasta asigura că fereastra crește rapid la începutul conexiunii pentru a utiliza rapid capacitatea rețelei.
+și se mai numește "dinți de fierăstrău". 
 
 ![](images/sawtooth.png)
+
+
+
+
+
 
