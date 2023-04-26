@@ -30,6 +30,6 @@ rula `run_client.py`, iar pe `h3` vom rula un client de UDP cu un bandwidth (-b)
 **4.** Parcurgeti subsectiunea [Modeling TCP congestion control](https://beta.computer-networking.info/syllabus/default/protocols/congestion.html#modeling-tcp-congestion-control). Vom modifica delay-ul din `topo.py` pe link-ul dintre router si `h3` sa fie 5ms.
 Cum va fi impartit throughput-ul intre `h1` si `h3`?
 
-Hint: CWND = k/sqrt(p) si throughput = sqrt(3/2) * MSS/(RTT * sqrt(p))
+Hint: \\( CWND=\sqrt{\frac{8}{3 * p}}=\frac{k}{\sqrt{p}} \\) și \\( Throughput = \sqrt{\frac{3}{2}} * \frac{MSS}{RTT * \sqrt{p}} \\)
 
 **5.** Vom face un client de iperf. Acesta este un simplu program ce se conectează la un server, trimite un număr de bytes pentru `t` secunde și la final afișează throughput-ul.
