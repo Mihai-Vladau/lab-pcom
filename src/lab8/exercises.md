@@ -2,7 +2,7 @@
 
 > **Scheletul laboratorului se regaseste la adresa de
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab8).
-Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie de tip dumbell: `sudo python3 topo.py`.**
+Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie formată din 3 host-uri conectate la un router: `sudo python3 topo.py`.**
 
 Astăzi vom folosi `matplotlib` pentru a desena grafice.
 
@@ -17,7 +17,7 @@ Vă punem la dispoziție un script de Python, `run_client.py`, care rulează un 
 
 **1.** Pe `h2` rulați un server de iperf. Pe `h1` rulați scriptul `run_client.py` și urmăriți graficul. După
 30 de secunde deschideți pe `h3` un al doilea client de iperf. Urmăriți cele două grafice, ce se întâmplă cu
-throughput-ul și cwnd? Cum sunt impartite intre `h1` si `h3`? Modificati valorile bandwidth-ului la `30mbp/s`,
+throughput-ul și cwnd? Cum sunt impartite intre `h1` si `h3`? Modificati valorile bandwidth-ului la `30Mbps`,
 se modifica comportamentul?
 
 **2.** Vom reproduce scenariul anterior, doar că pe H1 vom rula scriptul `run_client.py`, iar pe `h3`
