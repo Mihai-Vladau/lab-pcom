@@ -15,7 +15,7 @@ destinatie.
 Veti interactiona cu doua servere:
 
   - Serverul principal scris de noi aflat la adresa
-    *34.241.4.235* pe portul *8080*
+    *34.254.242.81* pe portul *8080*
   - API-ul oferit de Openweather Map aflat la adresa *api.openweathermap.org* pe portul *80*
 
 # Exerciții
@@ -25,7 +25,7 @@ Pornind de la codul disponibil
 aveți de implementat următoarele cerințe:
 
 1\. Implementati folosind instrucțiunile din îndrumarul de laborator o
-cerere dummy de tip GET pentru adresa* /api/v1/dummy* de la serverul principal.
+cerere dummy de tip GET pentru adresa */api/v1/dummy* de la serverul principal.
 
 ---
 **Note**
@@ -59,7 +59,7 @@ Similar cu task-ul precedent datele trebuie să fie de forma
 
 4\. Folosind cookie-ul obtinut la pasul precedent, care poate fi
 **hardcodat**, implmentați o cerere de tip GET către adresa */api/v1/weather/key* a serverului
-principal pentru a obține un cheia de conectare la serverul *34.241.4.235*.
+principal pentru a obține un cheia de conectare la serverul *34.254.242.81*.
 
 ---
 **Note**
@@ -76,7 +76,7 @@ datele despre vreme. Pentru acest task trebuie specificate coordonatele
 (lat,lon) pentru care se dorește obținerea datelor.
 
 6\. Cu date obținute la punctul precedent, implementați o cerere de tip
-**POST** la serverul principal (34.241.4.235) pentru verificarea. Pentru
+**POST** la serverul principal (34.254.242.81) pentru verificarea. Pentru
 acest task trebuie să țineți cont de faptul că datele servite de
 serverul *Openweather Map* sunt în format **JSON**.
 
