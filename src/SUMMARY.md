@@ -127,13 +127,13 @@
 
 # 09. Protocolul HTTP
 ----
-- [Lectură laborator](lab10/lecture.md)
-- [Protocolul HTTP](lab10/http.md)
-- [Cereri HTTP](lab10/http_req.md)
-- [Cookies](lab10/cookies.md)
-- [Raspunsuri HTTP](lab10/responses.md)
-- [Sesiune si autentificare](lab10/session.md)
-- [Exerciții](lab10/exercises.md)
+- [Lectură laborator](lab9/lecture.md)
+- [Protocolul HTTP](lab9/http.md)
+- [Cereri HTTP](lab9/http_req.md)
+- [Cookies](lab9/cookies.md)
+- [Raspunsuri HTTP](lab9/responses.md)
+- [Sesiune si autentificare](lab9/session.md)
+- [Exerciții](lab9/exercises.md)
 
 
 # 10. (Draft) DNS & E-mail
