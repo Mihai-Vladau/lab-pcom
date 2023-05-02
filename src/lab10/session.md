@@ -15,6 +15,6 @@ clientul trebuie să trimită antetul de autorizare împreună cu fiecare
 solicitare pe care o face.
 
 Implementarea mecanismului de autentificare folosind codul
-[skelet](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/bogdan_costel.mocanu-master-patch-08393/lab10)
+[skelet](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab9)
 implică construirea unui mesaj de tip POST care include cei doi
 parametrii **nume** și **parolă** sub forma unui vectori de stringuri.

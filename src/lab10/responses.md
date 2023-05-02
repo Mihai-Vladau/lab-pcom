@@ -20,7 +20,7 @@ cererile din punct de vedere al organizarii. Formatul este urmatorul:
 **Linia de start** contine 3 elemente.
 
 Pentru implemenatrea unei răspuns de tip **HTTP POST** pe baza codului
-[skelet](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/bogdan_costel.mocanu-master-patch-08393/lab10),
+[skelet](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab9),
 trebuie aplelată funcția *compute\_post\_request* cu parametrul
 *content\_type = application/x-www-form-urlencoded*.
 

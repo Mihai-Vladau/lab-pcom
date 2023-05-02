@@ -1,7 +1,7 @@
 # Suportul de laborator
 
 Va oferim
-[aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/bogdan_costel.mocanu-master-patch-08393/lab10)
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab9)
 un cod sursă schelet pentru realizarea unui client HTTP scris in C.
 Aveti deja implementata partea de realizare de conexiune, partea de
 trimitere, respectiv receptionare bytes de la server in *helpers.c* si
@@ -21,7 +21,7 @@ Veti interactiona cu doua servere:
 # Exerciții
 
 Pornind de la codul disponibil
-[aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/bogdan_costel.mocanu-master-patch-08393/lab10),
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab9),
 aveți de implementat următoarele cerințe:
 
 1\. Implementati folosind instrucțiunile din îndrumarul de laborator o
