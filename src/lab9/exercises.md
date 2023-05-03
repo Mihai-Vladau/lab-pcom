@@ -59,7 +59,7 @@ Similar cu task-ul precedent datele trebuie să fie de forma
 
 4\. Folosind cookie-ul obtinut la pasul precedent, care poate fi
 **hardcodat**, implmentați o cerere de tip GET către adresa */api/v1/weather/key* a serverului
-principal pentru a obține un cheia de conectare la serverul *34.254.242.81*.
+principal pentru a obține un cheia cu care vom obține informații despre vreme de la **api.openweathermap.org**.
 
 ---
 **Note**
