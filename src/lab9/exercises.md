@@ -70,10 +70,15 @@ exemplu de mesaj GET cu cookie.
 ---
 
 5\. Folosind cheia de sesiune, implmentați o cerere de tip **GET** la
-serverul *Openweather Map* cu adrese
-*/data/2.5/weather* pentru a obține
-datele despre vreme. Pentru acest task trebuie specificate coordonatele
-(lat,lon) pentru care se dorește obținerea datelor.
+serverul *Openweather Map* pentru a obține
+datele despre vreme, specificând un set de coordonate (latitudine, longitudine) la alegere.
+
+---
+**Note**
+
+Mai multe informații despre funcționarea API-ului puteți găsi [aici](https://openweathermap.org/current).
+
+---
 
 6\. Cu date obținute la punctul precedent, implementați o cerere de tip
 **POST** la serverul 34.254.242.81, calea `/api/v1/weather/{latitudine}/{longitudine}` (ex. `/api/v1/weather/44.7398/22.2767`) pentru verificare. 
@@ -86,8 +91,8 @@ efectuarea delogări (LogOut) la `/api/v1/auth/logout`
 
 #### Bonus
 
-1.  Implementați un mecanism prin care dacă clientul este deja
-    autentificat să primească un mesaj de forma *"Already logged in\!"*.
+1.  Implementați mecanismul necesar de păstrare a cookies-urilor, astfel încât dacă un client deja
+    autentificat încearcă să facă login, el să primească un mesaj de forma *"Already logged in\!"*.
 2.  Folositi [Postman](https://www.postman.com/) pentru a testa
     comenzile HTTP pe care le-ati implementat la laborator. Analizati
     cererile si raspunsurile primite si identificati elementele din
