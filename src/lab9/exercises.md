@@ -65,7 +65,7 @@ principal pentru a obține un cheia de conectare la serverul *34.254.242.81*.
 **Note**
 
 Gasiti [aici](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies) un
-exemplu de mesaj GET cu cookie\]\].
+exemplu de mesaj GET cu cookie.
 
 ---
 
@@ -76,8 +76,9 @@ datele despre vreme. Pentru acest task trebuie specificate coordonatele
 (lat,lon) pentru care se dorește obținerea datelor.
 
 6\. Cu date obținute la punctul precedent, implementați o cerere de tip
-**POST** la serverul 34.254.242.81*, calea `/api/v1/weather/{latitudine}/{longitudine}` (ex. `/api/v1/weather/44.7398/22.2767`) pentru verificare. Pentru
-acest task trebuie să țineți cont de faptul că datele servite de
+**POST** la serverul 34.254.242.81, calea `/api/v1/weather/{latitudine}/{longitudine}` (ex. `/api/v1/weather/44.7398/22.2767`) pentru verificare. 
+
+Pentru acest task trebuie să țineți cont de faptul că datele servite de
 serverul *Openweather Map* sunt în format **JSON**.
 
 7\. Implementați o cerere de tip GET către serverul principal pentru
