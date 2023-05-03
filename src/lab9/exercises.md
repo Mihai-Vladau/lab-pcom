@@ -69,7 +69,7 @@ exemplu de mesaj GET cu cookie.
 
 ---
 
-5\. Folosind cheia de sesiune, implmentați o cerere de tip **GET** la
+5\. Folosind cheia obținută la exercițiul anterior, implmentați o cerere de tip **GET** la
 serverul *Openweather Map* pentru a obține
 datele despre vreme, specificând un set de coordonate (latitudine, longitudine) la alegere.
 
