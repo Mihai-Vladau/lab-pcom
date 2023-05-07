@@ -1,7 +1,7 @@
 # Exerciții DNS
 
 Pornind de la codul disponibil
-[aici](https://gitlab.cs.pub.ro/protocoale-de-comunicatie/pcom-laboratoare-public/-/tree/master/lab11),
+[aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab10/Dns),
 implementați următoatrea cerință:
 
 1\. Scrieți un program care să afișeze numele și adresele IP pentru un
