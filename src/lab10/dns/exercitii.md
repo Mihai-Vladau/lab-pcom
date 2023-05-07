@@ -19,7 +19,7 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 2\. Folosind utilitarul *dig*, realizați următoarele sarcini:
 
  - realizați cereri de adresă (A) pentru fiecare gazdă din tabelul de mai jos
- - pentru serverul de mail din tabelul de mai jos, realizați o cerere de tip MX
+ - pentru a afla serverul de mail pentru domeniul din tabel, realizați o cerere de tip MX
 
 <table>
 	<tbody>
