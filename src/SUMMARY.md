@@ -136,8 +136,27 @@
 - [Exerciții](lab9/exercises.md)
 
 
-# 10. (Draft) DNS & E-mail
+# 10. DNS & E-mail
 ----
+- [Lectură laborator](lab10/lectura.md)
+- [Obiective](lab10/obiective.md)
+- [Protocolul DNS](lab10/dns/protocolul.md)
+  - [Spațiul de nume](lab10/dns/spatiul.md)
+  - [Algoritmul de interogare](lab10/dns/algo.md)
+  - [Înregistrări de resurse (records)](lab10/dns/records.md)
+  - [Servere de nume](lab10/dns/ns.md)
+  - [API DNS](lab10/dns/api.md)
+  - [Cereri DNS în Linux](lab10/dns/terminal.md)
+    - [Utilitarul dig](lab10/dns/dig.md)
+- [E-mail](lab10/mail/email.md)
+  - [Protocoalele SMTP, POP3 și IMAP](lab10/mail/protocoale.md)
+    - [SMTP](lab10/mail/smtp.md)
+    - [POP3](lab10/mail/pop3.md)
+    - [IMAP](lab10/mail/imap.md)
+- [Exerciții](lab10/exercitii.md)
+  - [Exerciții DNS](lab10/dns/exercitii.md)
+  - [Exerciții E-mail](lab10/mail/exercitii.md)
+
 
 # Networking avansat
 
