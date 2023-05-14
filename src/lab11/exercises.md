@@ -1,40 +1,5 @@
 # Lectură laborator
 
-## Explorare
-
-Pentru analiză traficului, va recomandăm să folosiți
-[wireshark](https://www.wireshark.org/).
-
-1\. Obțineți certificatul de la google.com și identificați următoarele
-câmpuri:
-
-  * algoritmul folosit pentru semnarea certificatului\
-  * entitatea care a eliberat certificatul\
-  * intervalul de timp în care certificatul e valid\
-  * cheia publică
-
-2\. Porniți o unealtă de monitorizare a traficului și logați-vă pe o
-pagină prin http, apoi prin https (nu este nevoie de un login legitim,
-puteți introduce orice în câmpurile de credentiale). Analizați
-informația disponibilă în captura de trafic.
-
-Exemplu de pagină http cu formular de login:
-
-  * [http://login.onlineplanservice.com/Login.aspx?ReturnUrl=%2f](http://login.onlineplanservice.com/Login.aspx?ReturnUrl=%2f)
-
-3\. Pentru login prin https, analizați porțiunea de TLS handshake și
-identificați următoarele câmpuri:
-
-  * versiunea de TLS folosită\
-  * suitele de cifruri (cipher suits) suportate de client\
-  * suită aleasă de server
-
-4\. Porniți o unealtă de monitorizare a traficului și obțineți acces la
-un shell logandu-va prin telnet, apoi prin SSH; dați niște comenzi de
-shell. Analizați informația disponibilă în captura de trafic.
-
-## Scenarii de atac
-
 Pentru a observa anumite probleme și soluții legate de securitate, vom avea în
 vedere următorul scenariu:
 

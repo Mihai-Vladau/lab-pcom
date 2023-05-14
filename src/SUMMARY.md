@@ -169,7 +169,6 @@
     - [Hasing](lab11/crypto/hashing.md)
     - [Semnături digitale](lab11/crypto/signatures.md)
     - [Entități de încredere](lab11/crypto/trust.md)
-- [OpenSSL](lab11/openssl.md)
 - [Exerciții](lab11/exercises.md)
 
 
