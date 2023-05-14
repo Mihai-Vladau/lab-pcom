@@ -20,3 +20,5 @@ hashing.
   - Bob calculează propriul rezumat R = H(M)\
   - Bob decripteaza C folosind cheia publică R0 = D(C, PA)\
   - Dacă R = R0, Bob are garanția că mesajul a fost semnat de Alice și nimeni nu l-a modificat
+
+![](images/key_signing.png)
