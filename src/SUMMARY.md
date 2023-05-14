@@ -160,7 +160,19 @@
 
 # Networking avansat
 
-# 11. (Draft) Securitate
+# 11. Securitate
+- [Lectură laborator](lab11/lecture.md)
+- [Primitive criptografice](lab11/crypto/primitives.md)
+    - [Principiul lui Kerckhoffs](lab11/crypto/kerckhoffs.md)
+    - [Criptare simetrică](lab11/crypto/symmetric.md)
+    - [Criptare asimetrică](lab11/crypto/asymmetric.md)
+    - [Hasing](lab11/crypto/hashing.md)
+    - [Semnături digitale](lab11/crypto/signatures.md)
+    - [Entități de încredere](lab11/crypto/trust.md)
+- [OpenSSL](lab11/openssl.md)
+- [Exerciții](lab11/exercises.md)
+
+
 ----
 
 # 12. (Draft) Masurarea performantei
