@@ -175,7 +175,7 @@
 
 ----
 
-# 12. (Draft) Masurarea performantei
+# 12. (Draft) Transport Layer Security (TLS)
 ----
 
 # 13. (Draft) QUIC
