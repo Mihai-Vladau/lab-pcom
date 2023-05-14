@@ -14,7 +14,7 @@ să-i trimită mesajul M lui Bob:
  - Bob primește C și aplică algoritmul de decriptie pentru a recupera mesajul original M = D(C, K)
 
 
-![](images/criptare_simetrica.png)
+![](images/symmetric_key_encryption.png)
 
 Exemple de algoritmi de criptare simetrică:
 
@@ -25,12 +25,15 @@ Exemple de algoritmi de criptare simetrică:
 [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher) "wikilink")
 
 ---
-**Notă**:
+**Notă**
+
 În cazul criptarii simetrice dificultatea provine din necesitatea
 existenței unui mecanism de securitate pentru distribuirea cheii secrete.
 În plus, nu este fezabil ca orice pereche de entități care doresc să
 comunice criptat să împărtășească un secret (e.g. google ar trebui să
-aibă câte o cheie pentru fiecare client). Există protocoale de schimbare
+aibă câte o cheie pentru fiecare client). 
+
+Există protocoale de schimbare
 de chei (_key exchange_), astfel încât două entități să poată
 alege împreună o cheie privată peste un canal de comunicare nesigur,
 astfel încât nimeni altcineva care poate vedea informația transmisă să
@@ -40,4 +43,4 @@ DiffieHellman. Acesta este totuși nesigur în cazul atacurilor de tipul
 Man-in-the-Middle când atacatorul poate intercepta mesaje și produce propriile
 mesaje.
 
---
+---
