@@ -1,4 +1,4 @@
-# Lectură laborator
+# Exerciții
 
 Pentru a observa anumite probleme și soluții legate de securitate, vom avea în
 vedere următorul scenariu:
