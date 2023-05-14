@@ -1,4 +1,4 @@
-#### OpenSSL
+# OpenSSL
 
 OpenSSL este o implementare open-source a protocoalelor SSL și TLS. Pe lângă
 API-uri pentru diverse limbaje de programare, această oferă și un utiliatar CLI,

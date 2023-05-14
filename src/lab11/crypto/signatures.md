@@ -1,4 +1,4 @@
-#### Semnături digitale
+# Semnături digitale
 
 Semnăturile digitale asigură autenticitatea mesajelor, verificarea
 semnăturilor oferind garanțiile:

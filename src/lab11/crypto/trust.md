@@ -1,4 +1,4 @@
-==== Entități de încredere ====
+# Entități de încredere
 
 Pentru că două entități să poată comunica sigur utilizând sistemul de criptare
 asimetrică, fiecare trebuie să cunoască cheia publică a celeilalte și să nu

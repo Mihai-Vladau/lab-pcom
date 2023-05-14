@@ -1,4 +1,4 @@
-#### Rezumate de mesaje {#rezumate_de_mesaje}
+# Rezumate de mesaje {#rezumate_de_mesaje}
 
 Rezumatul (hash) unui mesaj este un șir de biți de lungime fixă, generat
 cu ajutorul unei funcții de dispersie neinversabile aplicată mesajului.

@@ -1,6 +1,6 @@
-#### Exerciții
+# Lectură laborator
 
-##### Explorare
+## Explorare
 
 Pentru analiză traficului, va recomandăm să folosiți
 [wireshark](https://www.wireshark.org/).
@@ -33,7 +33,7 @@ identificați următoarele câmpuri:
 un shell logandu-va prin telnet, apoi prin SSH; dați niște comenzi de
 shell. Analizați informația disponibilă în captura de trafic.
 
-###### Scenarii de atac
+## Scenarii de atac
 
 Pentru a observa anumite probleme și soluții legate de securitate, vom avea în
 vedere următorul scenariu:
@@ -86,5 +86,5 @@ Modificați atacatorul astfel încât să modifice mesajele în tranzit și să 
 să facă DH cu Alice și Bob; apoi folosiți cheile obținute pentru a decripta
 mesajele transmise.
 
-Pentrua a prevenit MitM în internet, e nevoie ca valorile publice interschimbate
+Pentru a a preveni MitM în internet, e nevoie ca valorile publice interschimbate
 să fie însoțite de un certificat semnat de o entitate de încredere.

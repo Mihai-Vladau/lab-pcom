@@ -1,4 +1,4 @@
-#### Criptare Simetrică
+# Criptare Simetrică
 
 Criptarea simetrică implică folosirea unei singure chei atât pentru
 criptarea cât și pentru decriptarea datelor. Astfel, pentru orice mesaj
@@ -13,6 +13,8 @@ să-i trimită mesajul M lui Bob:
  - Alice trimite C către Bob. Oricine interceptează acest mesaj, nu poate obține mesajul original M
  - Bob primește C și aplică algoritmul de decriptie pentru a recupera mesajul original M = D(C, K)
 
+
+![](images/criptare_simetrica.png)
 
 Exemple de algoritmi de criptare simetrică:
 

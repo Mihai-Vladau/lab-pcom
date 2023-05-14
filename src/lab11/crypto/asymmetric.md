@@ -1,4 +1,4 @@
-#### Criptare Asimetrică
+# Criptare Asimetrică
 
 Criptarea asimetrică presupune folosirea unei perechi de chei: una
 pentru encriptie, cealaltă pentru decriptie. Ambii participanți la
