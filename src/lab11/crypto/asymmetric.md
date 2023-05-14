@@ -30,11 +30,15 @@ poate decripta C. Nici măcar Alice nu mai poate recupera mesajul
 original din C. Similar, dacă Bob dorește să trimită un răspuns, el
 trebuie să obțînă cheia publică a lui Alice.
 
+![](images/public_key.png)
+
 Un algoritm de criptare asimetrică larg utilizat este
 [RSA](https://www.britannica.com/topic/RSA-encryption).
 
 ---
-**Notă:** Pentru sistemele de criptare asimetrică, există problema: cum putem fi
+**Notă:** 
+
+Pentru sistemele de criptare asimetrică, există problema: cum putem fi
 siguri că cheia publică primită chiar aparține cui credem că aparține? (un
 atacator ar putea folosi un atac Man-in-the-Middle pentru a ne livra propria să
 cheie).
