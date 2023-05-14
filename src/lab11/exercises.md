@@ -1,5 +1,7 @@
 # Exerciții
 
+> Scheletul laboratorului se regaseste la adresa de [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab11). Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie formată din 3 host-uri conectate la un router: sudo python3 topo.py.
+
 Pentru a observa anumite probleme și soluții legate de securitate, vom avea în
 vedere următorul scenariu:
 
