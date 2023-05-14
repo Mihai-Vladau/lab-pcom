@@ -26,23 +26,23 @@ Rulați `make` și rulați topologia (`sudo python3 topo.py`):
    transmite înapoi răspunsul.
  - observați cum atacatorul poate vedea tot ce comunică Alice și Bob
 
-5\. **Comunicare criptată.** Pentru ca atacatorul să nu mai poată vedea ce
+1\. **Comunicare criptată.** Pentru ca atacatorul să nu mai poată vedea ce
 comunică Alice și Bob între ei, modificați atât clientul cât și serverul astfel
 încât toate datele să fie criptate.
 Pentru ca Alice și Bob să aibă aceeași cheie, aceasta va fi generată de Alice și
 transmisă în primul mesaj către Bob.
 
-6\. **Interceptare cheie.** La exercițiul anterior am criptat toate mesajele
+2\. **Interceptare cheie.** La exercițiul anterior am criptat toate mesajele
 dintre Alice și Bob; dar cheia de criptare a fost transmisă prin același canal de
 comunicare compromis. Modificați codul atacatorului astfel încât să intercepteze
 cheia transmisă și apoi să decripteze fiecare mesaj.
 
-7\. **Diffie-Hellmann key-exchange.** Implementați mecanismul Diffie-Hellmann de
+3\. **Diffie-Hellmann key-exchange.** Implementați mecanismul Diffie-Hellmann de
 schimbare de cheie peste un canal nesecurizat. Astfel Alice și Bob vor ajunge să
 aibă aceeași cheie de criptare, fără a fi nevoiți să o transfere explicit peste
 canalul compromis.
 
-8\. **Man-in-the-Middle.** Deși atacatorul nu poate determina cheia schimbată cu
+4\. **Man-in-the-Middle.** Deși atacatorul nu poate determina cheia schimbată cu
 DH, el poate altera mesajele din tranzit, încât să transmită valori derivate din
 propriul secret. Atfel, el poate să facă două instanțe de DH: una cu Alice și
 una cu Bob; în urma cărora va împărți cu fiecare câte un secret.
