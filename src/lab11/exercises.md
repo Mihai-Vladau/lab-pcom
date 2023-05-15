@@ -7,10 +7,10 @@ vedere următorul scenariu:
 
 - Bob oferă un serviciu de capitalizare a datelor; un client se poate conecta la
   severul său, să îi trimită pe rând șiruri de date și să primească varianta
-  capitalizată a inputului.
-- Alice vrea să folosească serviciul lui Bob.
+  capitalizată a inputului. (`server.c`)
+- Alice vrea să folosească serviciul lui Bob. (`client.c`)
 - Comunicarea dintre cei doi este intermediată de un router compromis, sub
-  controlul unui atacator.
+  controlul unui atacator. (`attacker.c`)
 
 Găsiți în scheletul de laborator o topologie `topo.py` care descrie o topologie
 cu un singur router compromis, situat între Alice și Bob.
