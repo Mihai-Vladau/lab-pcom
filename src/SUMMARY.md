@@ -177,6 +177,3 @@
 
 # 12. (Draft) Transport Layer Security (TLS)
 ----
-
-# 13. (Draft) QUIC
-----
