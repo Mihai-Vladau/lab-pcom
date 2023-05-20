@@ -1,7 +1,8 @@
 # Server HTTPS
 
-In acest exercitiu vom dezvolta un server de `HTTPS`. Pentru a realiza acest lucru
-va trebui sa avem la dispozitie certificatele pe care sa le trimitem clientilor.
+In acest exercitiu vom dezvolta un server de `HTTPS`. Pentru a realiza acest
+lucru va trebui sa avem la dispozitie certificatele create la exercitiul
+anterior pe care sa le trimitem clientilor.
 
 ```python
 #!/usr/bin/python3
