@@ -44,13 +44,13 @@ site-ului `vine-vacanta.com`. Vom folosi `wget` sau `curl` pentru a testa implem
 **folosind un browser**, cum ar fi Firefox. În primul rând, vom accesa `vine-vacanta.com` din 
 browserul. Ce se inampla?  
 
-Pentru ca browserele să poată comunica cu serverul dvs. TLS, browserul trebuie
-să verifice certificatul serverului dvs. Trebuie să utilizeze certificatul
-Autorității de Certificare care a emis certificatul pentru a face verificarea,
-dar deoarece această Autoritate de Certificare este creată în laboratorul
-nostru, browserul nu o are în lista sa de certificate de încredere. Trebuie să
-adăugăm manual certificatul Autorității noastre de Certificare în aceasta.
-Pentru browserul Firefox, faceți clic pe următoarea secvență de meniu:
+Pentru ca un browser sa poata stabili o conexiune cu serverul HTTPS, acesta
+trebuie să verifice certificatul. Trebuie să aiba certificatul CA-ului care a
+emis certificatul serverului. In cazul nostru, CA authority este creat în de noi
+si browserul nu o are în lista sa de certificate de încredere.  Trebuie să
+adăugăm manual certificatul CA-ului nostru în lista de certificate ale
+browserului. Pentru browserul Firefox, faceți clic pe următoarea secvență de
+meniu:
 
 ```
 Edit -> Preference -> Privacy & Security -> View Certificates
