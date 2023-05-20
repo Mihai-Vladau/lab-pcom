@@ -47,10 +47,10 @@ X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
     ```
 
 
-**Exercitiu 3**. Generati un certificat pentru domeniul `pcom-best.com`. Vom adauga
+**Exercitiu 3**. Generati un certificat pentru domeniul `vine-vacanta.com`. Vom adauga
 urmatoarea intrare in `/etc/hosts` pentru a il face pe Linux sa faca legatura
 dintre `vine-vacanta.com` si `127.0.0.1`.
 
 ```
-127.0.0.1 pcom-best.com
+127.0.0.1 vine-vacanta.com
 ```
