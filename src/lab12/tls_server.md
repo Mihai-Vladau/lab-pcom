@@ -1,4 +1,4 @@
-# Server TLS
+# Server HTTPS
 
 In acest exercitiu vom dezvolta un server de `HTTPS`. Pentru a realiza acest lucru
 va trebui sa avem la dispozitie certificatele pe care sa le trimitem clientilor.
@@ -34,5 +34,30 @@ while True:
 ```
 
 **Exercitiu 4**. Creeati un server HTTPS care reprezinta pagina principala a
-site-ului `vine-vacanta.com`.
+site-ului `vine-vacanta.com`. Vom folosi `wget` sau `curl` pentru a testa implementarea.
+
+> Pentru a nu rula serverul cu sudo, nu vom folosi protul `443` folosit implicit de HTTPS. Din cod observam ca folosim portul 4433 pentru server, asa ca o sa rulam cu vine-vacanta.com:4433
+
+
+**Exercitiu 5**. În aceast exercitiu, vom testa implementarea serverului nostru de HTTPS
+**folosind un browser**, cum ar fi Firefox. În primul rând, vom accesa `vine-vacanta.com` din 
+browserul. Ce se inampla?  
+
+Pentru ca browserele să poată comunica cu serverul dvs. TLS, browserul trebuie
+să verifice certificatul serverului dvs. Trebuie să utilizeze certificatul
+Autorității de Certificare care a emis certificatul pentru a face verificarea,
+dar deoarece această Autoritate de Certificare este creată în laboratorul
+nostru, browserul nu o are în lista sa de certificate de încredere. Trebuie să
+adăugăm manual certificatul Autorității noastre de Certificare în aceasta.
+Pentru browserul Firefox, faceți clic pe următoarea secvență de meniu:
+
+```
+Edit -> Preference -> Privacy & Security -> View Certificates
+```
+
+Veți vedea o listă de certificate care sunt deja acceptate de Firefox. De aici,
+putem "importa" propriul nostru certificat. Vă rugăm să importați ca.crt și să
+selectați următoarea opțiune: "Trust this CA to identify web sites". Veți vedea
+că certificatul Autorității noastre de Certificare se află acum în lista Firefox
+a certificatelor acceptate.
 
