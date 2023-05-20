@@ -1,0 +1,56 @@
+# Creearea unui certificat
+
+In uruma acestor configuratii, acum putem actiona ca un root CA, suntem gata să
+semnăm certificate digitale pentru clienții noștri. 
+
+Primul nostru client este o companie ce vrea sa administreze domeniul
+`vine-vacanta.com`. Pentru ca această companie să obțină un certificat digital de
+la o Autoritate de Certificare, trebuie să parcurgă trei pași.
+
+1. **Generarea unei perechi de chei publica/privata.** Compania trebuie mai
+întâi să-și creeze propria pereche de chei public/privat. Putem rula următoarea
+comandă pentru a genera o pereche de chei RSA (atât cheia privată, cât și cea
+publică). De asemenea, vi se va solicita să furnizați o parolă pentru a cripta
+cheia privată (folosind algoritmul de criptare AES-128, așa cum este specificat
+în opțiunea de comandă). Cheile vor fi stocate în fișierul server.key.
+
+    ```bash
+    $ openssl genrsa -aes128 -out server.key 1024
+    ```
+
+    > Pentru a vedea continutul in format text a lui server.key puteti
+    folosi comanda `openssl rsa -in server.key -text`.
+
+2. **Generarea unui Certificate Signing Request (CSR)**. Odată ce compania are
+fișierul cheie, ar trebui să genereze o Cerere de Semnare a Certificatului
+(CSR), care include în esență cheia publică a companiei. CSR va fi trimisă
+Autorității de Certificare, care va genera un certificat pentru cheie (de
+obicei, după ce se asigură că informațiile de identitate din CSR corespund cu
+adevărata identitate a serverului). Vom folosi `vine-vacanta.com` ca
+nume comun al cererii de certificat.
+
+    ```bash
+    $ openssl req -new -key server.key -out server.csr -config openssl.cnf
+    ```
+
+3. **Generarea certificatelor.** Fișierul CSR trebuie să aibă semnătura
+Autorității de Certificare pentru a forma un certificat. În lumea reală,
+fișierele CSR sunt de obicei trimise unei Autorități de Certificare de încredere
+pentru semnătura lor. În acest laborator, vom folosi propria noastră Autoritate
+de Certificare de încredere pentru a genera certificate. Următoarea comandă
+transformă cererea de semnătură a certificatului (server.csr) într-un certificat
+X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
+
+    ```
+    $ openssl ca -in server.csr -out server.crt -cert ca.crt -keyfile ca.key \
+    -config openssl.cnf
+    ```
+
+
+**Exercitiu 3**. Generati un certificat pentru domeniul `pcom-best.com`. Vom adauga
+urmatoarea intrare in `/etc/hosts` pentru a il face pe Linux sa faca legatura
+dintre `vine-vacanta.com` si `127.0.0.1`.
+
+```
+127.0.0.1 pcom-best.com
+```

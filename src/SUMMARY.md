@@ -159,9 +159,10 @@
 
 
 # Networking avansat
+---
 
 # 11. Securitate
----
+----
 - [Lectură laborator](lab11/lecture.md)
 - [Primitive criptografice](lab11/crypto/primitives.md)
 - [Principiul lui Kerckhoffs](lab11/crypto/kerckhoffs.md)
@@ -173,7 +174,11 @@
 - [Exerciții](lab11/exercises.md)
 
 
+# 12. Transport Layer Security (TLS)
 ----
-
-# 12. (Draft) Transport Layer Security (TLS)
-----
+- [Lectură laborator](lab12/lecture.md)
+- [Transport Layer Security](lab12/tls.md)
+- [TLS Handshake](lab12/tls_handshake.md)
+  - [Implementare](lab12/handshake_exercise.md)
+- [Certificate](lab12/create_certificate.md)
+- [Server HTTPS](lab12/tls_server.md)
