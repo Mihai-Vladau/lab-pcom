@@ -178,7 +178,7 @@
 ----
 - [Lectură laborator](lab12/lecture.md)
 - [Transport Layer Security](lab12/tls.md)
-- [Transport Layer Security](lab12/openssl.md)
+- [OpenSSL](lab12/openssl.md)
 - [TLS Handshake](lab12/tls_handshake.md)
   - [Implementare](lab12/handshake_exercise.md)
 - [Certificate](lab12/create_certificate.md)
