@@ -9,10 +9,7 @@ anterior pe care sa le trimitem clientilor.
 import socket
 import ssl
 
-html = """
-HTTP/1.1 200 OK\r\nContent-Type: text/html\r\n\r\n
-<!DOCTYPE html><html><body><h1>Hello, world!</h1></body></html>
-"""
+html = """HTTP/1.1 200 OK\r\nContent-Type: text/html\r\n\r\n<!DOCTYPE html><html><body><h1>Hello, world!</h1></body></html>"""
 
 SERVER_CERT = './certs/server.crt'
 SERVER_PRIVATE = './certs/server.key'
