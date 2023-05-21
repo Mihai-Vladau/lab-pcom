@@ -34,6 +34,10 @@ while True:
 **Exercitiu 4**. Creeati un server HTTPS care reprezinta pagina principala a
 site-ului `vine-vacanta.com`. Vom folosi `wget` sau `curl` pentru a testa implementarea.
 
+```
+sudo curl --cacert ca.crt https://vine-vacanta.com:4433
+```
+
 > Pentru a nu rula serverul cu sudo, nu vom folosi protul `443` folosit implicit de HTTPS. Din cod observam ca folosim portul 4433 pentru server, asa ca o sa rulam cu vine-vacanta.com:4433
 
 
