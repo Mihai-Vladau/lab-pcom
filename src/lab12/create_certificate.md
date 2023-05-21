@@ -52,7 +52,13 @@ X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
     $ openssl ca -in server.csr -out server.crt -cert ca.crt -keyfile ca.key \
     -config openssl.cnf
     ```
+    > Cel mai probabil o sa primiti o eroare legata de lipsa unui fisier `index.txt`
+    si `serial`. Va trebui sa le creati astfel (atentie, directorul poate fi diferit)
 
+    ```
+    sudo touch /etc/pki/CA/index.txt
+    sudo echo "1000" > /etc/pki/CA/serial
+    ```
 
 **Exercitiu 3**. Generati un certificat pentru domeniul `vine-vacanta.com`. Vom adauga
 urmatoarea intrare in `/etc/hosts` pentru a il face pe Linux sa faca legatura
