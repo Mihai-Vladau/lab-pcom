@@ -1,6 +1,13 @@
 # Creearea unui certificat
 
-In uruma acestor configuratii, acum putem actiona ca un root CA, suntem gata să
+Pentru a actiona ca un root CA, va trebui sa creeam certificatul. Fisierul `ca.key`
+contine cheia privata a CA-ului, pe cand `ca.crt` este certificatul public.
+
+```
+openssl req -new -x509 -keyout ca.key -out ca.crt
+```
+
+Acum putem actiona ca un root CA, suntem gata să
 semnăm certificate digitale pentru clienții noștri. 
 
 Primul nostru client este o companie ce vrea sa administreze domeniul
