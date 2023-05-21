@@ -37,7 +37,7 @@ adevărata identitate a serverului). Vom folosi `vine-vacanta.com` ca
 nume comun al cererii de certificat.
 
     ```bash
-    $ openssl req -new -key server.key -out server.csr -config openssl.cnf
+    $ openssl req -new -key server.key -out server.csr
     ```
 
 3. **Generarea certificatelor.** Fișierul CSR trebuie să aibă semnătura
@@ -49,8 +49,7 @@ transformă cererea de semnătură a certificatului (server.csr) într-un certif
 X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
 
     ```
-    $ openssl ca -in server.csr -out server.crt -cert ca.crt -keyfile ca.key \
-    -config openssl.cnf
+    $ openssl ca -in server.csr -out server.crt -cert ca.crt -keyfile ca.key
     ```
     > Cel mai probabil o sa primiti o eroare legata de lipsa unui fisier `index.txt`
     si `serial`. Va trebui sa le creati astfel (atentie, directorul poate fi diferit)
@@ -63,6 +62,11 @@ X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
 **Exercitiu 3**. Generati un certificat pentru domeniul `vine-vacanta.com`. Vom adauga
 urmatoarea intrare in `/etc/hosts` pentru a il face pe Linux sa faca legatura
 dintre `vine-vacanta.com` si `127.0.0.1`.
+
+Pentru a putea folosi certificatul in directorul curent, vom rula:
+```
+openssl x509 -in server.crt -noout -subject_hash
+```
 
 ```
 127.0.0.1 vine-vacanta.com
