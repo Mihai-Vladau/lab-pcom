@@ -52,7 +52,7 @@ transformă cererea de semnătură a certificatului (server.csr) într-un certif
 X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
 
     ```
-    $ openssl ca -in server.csr -out server.crt -cert ca.crt -keyfile ca.key
+    $ sudo openssl ca -in server.csr -out server.crt -cert ca.crt -keyfile ca.key
     ```
     > Cel mai probabil o sa primiti o eroare legata de lipsa unui fisier `index.txt`
     si `serial`. Va trebui sa le creati astfel (atentie, directorul poate fi diferit)
