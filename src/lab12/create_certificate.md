@@ -22,7 +22,7 @@ cheia privată (folosind algoritmul de criptare AES-128, așa cum este specifica
 în opțiunea de comandă). Cheile vor fi stocate în fișierul server.key.
 
     ```bash
-    $ openssl genrsa -aes128 -out server.key 1024
+    $ openssl genrsa -aes128 -out server.key 2048
     ```
 
     > Pentru a vedea continutul in format text a lui server.key puteti
