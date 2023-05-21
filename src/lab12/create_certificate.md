@@ -7,6 +7,8 @@ contine cheia privata a CA-ului, pe cand `ca.crt` este certificatul public.
 openssl req -new -x509 -keyout ca.key -out ca.crt
 ```
 
+> Va trebui sa completati toate campurile. La domain puneti `upb-cert-sign.com`
+
 Acum putem actiona ca un root CA, suntem gata să
 semnăm certificate digitale pentru clienții noștri. 
 
@@ -39,6 +41,7 @@ nume comun al cererii de certificat.
     ```bash
     $ openssl req -new -key server.key -out server.csr
     ```
+    > Va trebui sa completati toate campurile.
 
 3. **Generarea certificatelor.** Fișierul CSR trebuie să aibă semnătura
 Autorității de Certificare pentru a forma un certificat. În lumea reală,
