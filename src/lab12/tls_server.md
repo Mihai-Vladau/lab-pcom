@@ -63,3 +63,8 @@ selectați următoarea opțiune: "Trust this CA to identify web sites". Veți ve
 că certificatul Autorității noastre de Certificare se află acum în lista Firefox
 a certificatelor acceptate.
 
+**Exercitiu 6**. Conectativa in aceasi retea cu mai multi colegi. Unul dintre voi
+va rula serverul, iar ceilalti il vor putea accesa din browser.
+
+> Va trebui sa modificati adresa IP a lui `vine-vacanta.com` in functie de
+cine ruleaza serverul.
