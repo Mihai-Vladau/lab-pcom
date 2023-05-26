@@ -12,6 +12,12 @@ import socket, ssl, sys, pprint
 hostname = sys.argv[1]
 
 port = 443
+
+# Create TCP connection
+sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+sock.connect((hostname, port))
+input("After making TCP connection. Press any key to continue ...")
+
 # You may need to change this depending on your Linux distro
 cadir = '/etc/ssl/certs'
 
@@ -21,11 +27,6 @@ context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
 context.load_verify_locations(capath=cadir)
 context.verify_mode = ssl.CERT_REQUIRED
 context.check_hostname = True
-
-# Create TCP connection
-sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-sock.connect((hostname, port))
-input("After making TCP connection. Press any key to continue ...")
 
 # Add the TLS
 ssock = context.wrap_socket(sock, server_hostname=hostname,
