@@ -62,6 +62,33 @@ X509 (server.crt), folosind ca.crt și ca.key ale Autorității de Certificare:
     sudo echo "1000" > /etc/pki/CA/serial
     ```
 
+    > Pe unele versiuni de **Ubuntu/Debian**, OpenSSL se așteaptă ca aceste fișiere să existe
+    sub directorul `demoCA` din folderul curent, iar în el să existe subdirectorul `newcerts`. În acest caz, problema se rezolva cu următoarele
+    comenzi:
+
+    ```
+    mkdir -p demoCA/newcerts
+    touch demoCA/index.txt
+    echo "1000" > demoCA/serial
+    ```
+
+    Până la acest moment, ierarhia de fișiere ar trebui să arate ca mai jos:
+
+    ```
+    dorinel@new-buntu:~/pki$ tree -F
+    ./
+    ├── ca.crt
+    ├── ca.key
+    ├── demoCA/
+    │   ├── index.txt
+    │   ├── newcerts/
+    │   └── serial
+    ├── server.csr
+    └── server.key
+
+    3 directories, 6 files
+    ```
+
 **Exercitiu 3**. Generati un certificat pentru domeniul `vine-vacanta.com`. Vom adauga
 urmatoarea intrare in `/etc/hosts` pentru a il face pe Linux sa faca legatura
 dintre `vine-vacanta.com` si `127.0.0.1`.
