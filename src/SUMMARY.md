@@ -39,9 +39,10 @@
 
 - [Lectură laborator](lab3/lecture.md)
 - [Detectarea și corectarea erorilor de transmisie](lab3/error_detection.md)
+- [Redundanță](lab3/redundancy.md)
 - [Sume de control](lab3/checksum.md)
-- [Endianness](lab3/endianness.md)
 - [Cyclic Redundancy Codes (CRCs)](lab3/crc.md)
+- [Endianness](lab3/endianness.md)
 - [Exerciții](lab3/exercises.md)
 
 # Nivelul Retea
