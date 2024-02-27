@@ -41,6 +41,8 @@ intalnite:
   - **404** - Resource Not Found
   - **500** - Internal Server Error
 
+[Un ghid vizual pentru a vă aminti semnificația codurilor.](https://http.cat/)
+
 Al treilea element descrie textul care insoteste statusul.
 
 **Headerele** urmeaza aceeasi structura si descriu acelasi lucru ca si
