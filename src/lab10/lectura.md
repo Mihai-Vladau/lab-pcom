@@ -9,10 +9,13 @@ De citit înainte de laborator:
 
 Lectură video
 
--   [Email Protocols: SMTP, POP and
-    IMAP](https://www.youtube.com/watch?v=0F1JP78JAPE) (3 min)
--   [What is DNS (Domain Name System)? (IBM
-    Technology)](https://www.youtube.com/watch?v=nyH0nYhMW9M) (8 min)
+<div style="display: flex; justify-content: space-around;">
+
+<iframe width="320" height="240" src="https://www.youtube.com/embed/0F1JP78JAPE" title="Email Protocols: SMTP, POP and IMAP" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+<iframe width="320" height="240" src="https://www.youtube.com/embed/nyH0nYhMW9M" title="What is DNS (Domain Name System)?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+</div>
 
 Lectură opțională
 

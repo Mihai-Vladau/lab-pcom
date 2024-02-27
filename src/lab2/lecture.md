@@ -3,7 +3,8 @@
 ---
 **De parcurs înainte de laborator:**
 
-  - [The importance of framing (9 minute)](https://www.youtube.com/watch?v=xrVN9jKjIKQ&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=5)
+<iframe width="640" height="480" src="https://www.youtube.com/embed/xrVN9jKjIKQ?list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW" title="The importance of framing | Networking tutorial (5 of 13)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
   - [Framing](https://beta.computer-networking.info/syllabus/default/principles/reliability.html#framing)
 ---
 

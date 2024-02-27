@@ -3,8 +3,8 @@
 ---
 **De parcurs înainte de laborator:**
 
-  - [Sending digital information over a wire (4
-    minute)](https://www.youtube.com/watch?v=XaGXPObx2Gs&list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW&index=2)
+<iframe width="640" height="480" src="https://www.youtube.com/embed/XaGXPObx2Gs?list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW" title="Sending digital information over a wire | Networking tutorial (1 of 13)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ---
 
 Materiale video opționale:
