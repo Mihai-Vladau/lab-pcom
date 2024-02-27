@@ -10,6 +10,36 @@ instalat astfel:
 sudo apt install wireshark
 ```
 
+În timpul instalării, veți vedea un mesaj interactiv:
+
+![](images/wireshark_configure.png)
+
+Vă recomandăm să selectați opțiunea "Yes" care va permite nu doar utilizatorului
+`root` să utilizeze Wireshark ci și oricărui utilizator din grupul `wireshark`.
+
+După instalare, asigurați-vă că există grupul `wireshark`:
+
+```
+$ sudo addgroup wireshark
+```
+
+și că utilizatorul vostru e parte al acestui grup:
+
+```
+$ sudo usermod -a -G wireshark $(whoami)
+```
+
+Apoi va trebui să vă logați din nou.
+Puteți obține un shell de login, rulând:
+
+```
+$ su $(whoami)
+```
+
+(Pe mașina virtuală, Wireshark este deja instalat, iar utilizatorul `student`
+este deja membru al grupului `wireshark`).
+
+
 Pe Linux întâlnim conceptul de **network interface**. De exemplu `eth0` este
 interfață pentru Ethernet (cablu), iar `wlp0s20f3` este de wireless. Pentru a
 putea intercepta traficul pe o astfel de interfață trebuie să rulăm ca root.
