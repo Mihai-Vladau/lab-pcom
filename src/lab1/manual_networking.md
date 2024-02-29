@@ -30,7 +30,7 @@ La finalul cursului de PCom, veți înțelege ce s-a întâmplat în spatele ace
 Am văzut că telnet poate acționa ca un client care se conectează la un server.
 Acum vom vedea cum implementam propriul nostru server.
 
-- Într-un terminal vom rula `netcat -v -l -p 9090` pentru a porni un server
+- Într-un terminal vom rula `netcat -n -v -l -p 9090` pentru a porni un server
 simplu care ascultă pe portul 9090.
 - În alt terminal, vom rula `telnet localhost 9090` pentru a ne conecta local,
 pe calculator, la serverul care rulează pe portul 9090.
