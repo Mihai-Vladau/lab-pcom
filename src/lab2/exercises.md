@@ -75,6 +75,15 @@ struct __attribute__((packed)) Frame {
 în receiver câmpul destinație. Protocolul Point-to-Point Protocol face ceva
 similar, are în header un câmp address ce nu este folosit :).
 
+**Optional.** Vom rula implementarea protoclului nostru cu o alta persoana din sala. Mai exact,
+cineva va juca rolul receiver-ul si va modifica macro-ul `HOST` in `0.0.0.0`. De asemenea,
+va rula `ip address show` pentru a determina adresa IP pe care o are asignata. La popul opus, sender-ul
+va modifica `HOST` in adresa IP a receiver-ului.
+
+> Acest exercitiu functioneaza doar daca sender-ul si receiver-ul se afla in aceasi retea (e.g. pe acelasi IP)
+si au o adresa din acelasi spatiu de adrese `ip address show` arata o adresa de retea similara.
+
+
 **3\.**
 Vrem să măsurăm delay-ul pentru a transmite un frame de 100 bytes și unul de
 300. În sender vom trimite un frame ce conține un timestamp, în receiver vom
