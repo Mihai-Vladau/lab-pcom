@@ -21,6 +21,8 @@ anumit moment de timp este: Bandwidth × Delay.
 
 ![](images/bdp.png)
 
+![](images/bdp2.png)
+
 Tabelul de mai jos prezinta mai multe metrici pentru link-uri existente.
 
 | Tip Link            | Bandwidth | One-Way Distance | Delay   | Bandwidth x Delay (BDP) |
