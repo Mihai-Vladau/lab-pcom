@@ -1,7 +1,18 @@
 # Exerciții
 
 În cele ce urmează vom punele bazele unui mic protocol de nivel DataLink peste un **mediu fizic
-ideal** (fără pierderi/coruperi).
+ideal** (fără pierderi/coruperi). Protocolul va pune la dispozitie utilizatorilor acestui protocol
+functionalitatea de a trimite un sir de octeti intre doua dispozitive. O sa avem un sender si un receiver.
+ Avem la dispozitie peste un mediu de transmisie doua functii `send_byte` si `recv_byte`.
+
+```
+	sender(send.c)       receiver(recv.c)
+	  |                      |
+  Physical layer	   Physical layer		
+    protocol 		      protocol
+	  |______________________|
+		Physical (wire)
+```
 
 > **Scheletul laboratorului se găsește
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab2),
@@ -9,9 +20,9 @@ tot acolo se găsește și un README.md cu funcționalitatea disponibilă**.
 
 **1\.** Vrem să implementăm un protocol de nivel DataLink care folosește tehnică byte
 stuffing pentru a trimite șiruri de caractere ca payload. La acest exercițiu o
-să presupunem o transmisie de tip Point-to-Point, așa că nu trebuie să
-specificăm destinația în protocol. Pentru simplitate, payload-ul va avea mereu
-30 de bytes și nu vom include un câmp `size` în header. Frame-ul îl putem
+să presupunem o transmisie de tip `Point-to-Point`, așa că nu trebuie să
+specificăm destinația în protocol. Pentru simplitate, **payload-ul va avea mereu
+30 de bytes** și nu vom include un câmp `size` în header. Frame-ul îl putem
 structura astfel:
 
 ```C
