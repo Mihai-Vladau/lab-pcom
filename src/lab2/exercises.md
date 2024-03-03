@@ -85,9 +85,7 @@ si au o adresa din acelasi spatiu de adrese `ip address show` arata o adresa de 
 
 
 **3\.**
-Vrem să măsurăm delay-ul pentru a transmite un frame de 100 bytes și unul de
-300. În sender vom trimite un frame ce conține un timestamp, în receiver vom
-măsura latența (diferența de timp între timestamp și timpul curent). Ce
-observăm? (Puteți folosi orice metodă de măsurare a timpului, precum cele
+Vrem să măsurăm delay-ul si bandwidth-ul link-ului peste care rulam. Pentru a masura latenta, o posibila implementare ar presupun ca in sender vom trimite un frame ce conține un timestamp, în receiver vom
+măsura latența (diferența de timp între timestamp și timpul curent). (Puteți folosi orice metodă de măsurare a timpului, precum cele
 prezente în [articolul următor](https://levelup.gitconnected.com/8-ways-to-measure-execution-time-în-c-c-48634458d0f9).
 
