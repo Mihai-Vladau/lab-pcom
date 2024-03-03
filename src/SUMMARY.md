@@ -32,7 +32,7 @@
   - [Point-to-Point](lab2/point_to_point.md)
   - [Point-to-Multipoint](lab2/point_to_multipoint.md)
 - [Metrici](lab2/metrics.md)
-- [Ce se foloseste in Internet](labs2/ethernet.md)
+- [Ce se foloseste in Internet?](lab2/ethernet.md)
 - [Exerciții](lab2/exercises.md)
 
 # 03. Transfer de date peste un link imperfect.
