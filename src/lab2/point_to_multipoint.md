@@ -6,3 +6,5 @@ receptor. Cel mai popular mod de a identifica destinația este de a include un
 protocolul Ethernet). În imaginea de mai jos sunt două exemple de comunicații multipoint.
 
 ![](images/multipoint.png)
+
+![](images/hub.gif)
