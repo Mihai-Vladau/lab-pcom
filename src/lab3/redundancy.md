@@ -12,7 +12,7 @@ _detecția și corecția erorilor_.
 Vom folosi ca exemplu ilustrativ familiarul joc Sudoku.
 
 <iframe frameborder="0" scrolling="no"
-src="resources/sudoku.html" style="border:0px solid #eee;
+src="resources/sudoku.html" style="border:5px solid white;
 overflow:hidden; width:400px; height:550px;" width="400"></iframe>
 
 Scopul jocului este completarea unei grile de 9x9 căsuțe cu cifrele de la 1 la
