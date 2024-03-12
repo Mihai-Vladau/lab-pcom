@@ -23,7 +23,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 And then we install mdbook
 ```
-cargo install mdbook
+cargo install mdbook mdbook-toc
 ```
 
 And finally in the source folder
