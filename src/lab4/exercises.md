@@ -43,10 +43,10 @@ header. Dacă acesta nu este bun, vom da drop la pachet.
 va trebui să trimitem pachetul.
 
 > Continutul tabelei de rutare este in network order. In cazul unei comparatii,
-vom trece valorile in host order (e.g. ntohl(mas1) > ntohl(mask2)).
+vom trece valorile in host order (e.g. `ntohl(mas1) > ntohl(mask2)`).
 
-**2.3.** Pentru fiecare pachet scădeți TTL-ul sau Hop Limit-ul; dacă TTL-ul
-este pozitiv, recalculați checksum-ul.
+**2.3.** Pentru fiecare pachet vom decrementa TTL-ul; dacă TTL-ul
+este pozitiv, recalculați checksum-ul. De ce decrementam TTL-ul?
 
 **2.4.** Actualizați header-ul Ethernet al pachetului. În funcție de adresa IP a
 destinației, vom căuta în tabela MAC adresa MAC a următorului hop. Tabela
@@ -54,7 +54,7 @@ este statică și putem interacționa cu ea folosind funcțiile din `lib.h`.
 
 > Pentru a putea trimite pachetul IP mai departe, trebuie să completăm adresa MAC
 a hostului următor. În mode normal, tabela MAC este populată folosind protocolul ARP,
-în cadrul acestui laborator vom considera o tabelă statică deja populată folosind ARP
+în cadrul acestui laborator vom considera o tabelă statică deja populată folosind ARP.
 
 ---
 **Note**
@@ -66,4 +66,3 @@ Funcția int `get_interface_mac(int interface, uint8_t *mac)` întoarce adresa M
 a interfeței router-ului.
 
 ---
-
