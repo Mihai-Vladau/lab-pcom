@@ -53,6 +53,7 @@
 ----
 
 - [Lectură laborator](lab4/lecture.md)
+- [Nivelul Retea](lab4/network.md)
 - [Routing](lab4/routing.md)
 - [Protocoale utilizate](lab4/protocols.md)
   - [Ethernet](lab4/ethernet.md)
