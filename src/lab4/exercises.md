@@ -12,6 +12,17 @@ depanare vom folosi `Wireshark`.
 Pe router va fi rulat manual programul rezultat în urma rulării comenzii
 **make**. În cadrul laboratorului vom lucra în fișierul **router.c**.
 
+Topologia de astazi este formata dintr-un router si 4 hosts direct conectati la acesta.
+```
+h0 <------>(r-0)|--------|(r-1) <---------> h1
+                |        |
+                | Router |
+                |        |
+h3 <------>(r-3)|--------|(r-2) <---------> h2
+
+r-1, r-2, r-3, r-4 interfaces
+```
+
 **1\.** Vom deschide o instanță
 de Wireshark pe router. Din oricare dintre hoști, trimiteți un `ping` către un
 alt host. Din Wireshark studiați pachetul primit. Ce protocoale sunt utilizate
