@@ -37,6 +37,7 @@ net.stop()
 Vom folosi python pentru a rula topologia, presupunem că topologia se află în fișierul topo.py.
 
 ```bash
+❯ pkill ovs-test # Doar prima data
 ❯ sudo python3 topo.py
 mininet>
 ```
