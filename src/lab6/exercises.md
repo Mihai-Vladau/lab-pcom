@@ -1,5 +1,7 @@
 # Exercitii
 
+## Scheletul de laborator
+
 > **Scheletul laboratorului se regaseste la adresa de
 [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/tree/master/lab6).
 Funcționalitatea disponibilă este descrisă în README.md. În continuare, vom folosi Mininet pentru a simula o topologie simplă: `sudo python3 topo.py`.**
@@ -10,7 +12,20 @@ Antetul protocolului pe care îl dezvoltăm astăzi este descris mai jos. Protoc
 |Seq Number|Length|
 ```
 
-**1.** Vom dezvolta un protocol simplu de retransmisie. Vom trimite un segment, dacă primim un ACK, trimitem segmentul cu secvența precedentă + 1. Vom folosi o opțiune specială pe socket pentru a seta un timer de o secundă pe el. Astfel, dacă `recv` nu primește date într-un anumit timp, o să expire timer-ul și o să retransmitem toate segmentele din fereastra.
+## Exercițiul 1 - Protocolul start-stop
+
+**1.** Vom dezvolta un protocol simplu de retransmisie, ce reprezintă o extindere a protocolului Start-Stop implementat în laboratorul 5, pentru a avea în vedere segmentele (și ACK-urile) ce se pot pierde. 
+
+Pentru fiecare segment, dacă primim ACK, trimitem segmentul următor (cu secventa seq + 1), iar în cazul în care nu primim ACK (într-un interval de timp ales pentru timeout) vom retrasmite segmentul curent. 
+
+Numărul de secvență va fi folosit de către receiver pentru a identifica transmisiile duplicate realizate pentru segmente care s-au trimis corect, dar pentru care ACK-ul s-a pierdut creând senderului iluzia unui pachet pierdut. 
+
+În cele mai multe implementări, dacă primește un segment duplicat receiverul retrimite ACK-ul pentru pachetul anterior (lucru care nu este absolut necesar putând și să se aștepte ca senderul să dea timeout în așteptarea ACK-ului). În acest caz, senderul trebuie să verifice și că ACK-ul primit este pentru pachetul abia trimis, în caz contrar făcându-se tot repetarea trasmiterii mesajului.
+
+---
+**Observație**
+
+Vom folosi o opțiune specială pe socket pentru a seta un timeout pentru operația de receive. Astfel, dacă `recv` nu primește date într-un anumit timp, o să expire timer-ul și vom putea trata acest caz.
 
 ```c
 struct timeval timeout;      
@@ -39,9 +54,15 @@ if(rc < 0) {
 }
 ```
 
+---
+
+## Exercițiul 2 - Go-Back-N ARQ
+
 **2.** Vom extinde implementarea precedentă de protocol pentru a folosi tehnică de fereastră glisantă. Vom implementa Go-Back-N. Vom calcula dimensiunea ferestrei de transmisie în funcție de lățimea de bandă și latență.
 
 <img src="images/Go-Back-N.png"   height="500">
+
+## Exercițiul 3/Bonus - Verificarea funcționării pe computere diferite, fără Mininet
 
 **3** Ne vom conecta toți în aceași rețea (e.g. pe acelasi WiFi) pentru
 a trimite fișiere către alți colegi din sala. Nu vom mai rula peste Mininet.
