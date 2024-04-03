@@ -64,7 +64,7 @@ if(rc < 0) {
 
 ## Exercițiul 3/Bonus - Verificarea funcționării pe computere diferite, fără Mininet
 
-**3** Ne vom conecta toți în aceași rețea (e.g. pe acelasi WiFi) pentru
+**3.** Ne vom conecta toți în aceași rețea (e.g. pe acelasi WiFi) pentru
 a trimite fișiere către alți colegi din sala. Nu vom mai rula peste Mininet.
 Ne vom **grupa câte doi** pentru a trimite un fișier de la unul la celalalt. 
 Mai exact, unul dintre voi va porni un server cu bind pe `INADDR_ANY`
