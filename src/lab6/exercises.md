@@ -22,9 +22,24 @@ if (setsockopt (sockfd, SOL_SOCKET, SO_RCVTIMEO, &timeout,
 error("setsockopt failed\n");
 ```
 
-> Vom rula Wireshark pe router pentru a face depanarea.
+Ulterior, pentru a face un `recvfrom` și a diferenția timeout de alte excepții ce pot apărea, putem apela la un cod similar celui de mai jos:
+```c
+int ack;
+rc = recvfrom(sockfd, &ack, sizeof(ack), 0, NULL, NULL);
+if(rc < 0) {
+	if(errno == EWOULDBLOCK || errno == EAGAIN) {
+		// TODO: Trateaza caz de timeout la asteptarea unui ACK
 
-**2.** Vom extinde implementarea precedentă de protocol pentru a folosi tehnica de fereastra glisantă. Vom implementa Go-Back-N. Vom calcula dimensiunea ferestrei de transmisie în funcție de lungimea de bandă și latență.
+	} else {
+		// Eroare generala, diferita de timeout
+		DIE(rc < 0, "recv-ack");
+	}
+} else {
+	// TODO: Trateaza primirea unui ACK (sau a unei datagrame UDP, in general)
+}
+```
+
+**2.** Vom extinde implementarea precedentă de protocol pentru a folosi tehnică de fereastră glisantă. Vom implementa Go-Back-N. Vom calcula dimensiunea ferestrei de transmisie în funcție de lățimea de bandă și latență.
 
 <img src="images/Go-Back-N.png"   height="500">
 
