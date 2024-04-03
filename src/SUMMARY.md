@@ -32,7 +32,7 @@
   - [Point-to-Point](lab2/point_to_point.md)
   - [Point-to-Multipoint](lab2/point_to_multipoint.md)
 - [Metrici](lab2/metrics.md)
-- [Ce se foloseste in Internet?](lab2/ethernet.md)
+- [Ce se folosește în Internet?](lab2/ethernet.md)
 - [Exerciții](lab2/exercises.md)
 
 # 03. Transfer de date peste un link imperfect.
@@ -53,7 +53,7 @@
 ----
 
 - [Lectură laborator](lab4/lecture.md)
-- [Nivelul Retea](lab4/network.md)
+- [Nivelul Rețea](lab4/network.md)
 - [Routing](lab4/routing.md)
 - [Protocoale utilizate](lab4/protocols.md)
   - [Ethernet](lab4/ethernet.md)
@@ -81,9 +81,9 @@
   - [bind()](lab5/bind.md)
   - [recvfrom()/ sendto()](lab5/recv.md)
   - [close()/ shutdown()](lab5/close.md)
-- [Sockets in alte limbaje](lab5/beyond.md)
+- [Sockets în alte limbaje](lab5/beyond.md)
 - [Stop-And-Wait](lab5/stop_and_wait.md)
-- [Fereastra Glisanta](lab5/sliding_window.md)
+- [Fereastra Glisantă](lab5/sliding_window.md)
   - [Dimensiuena Ferestrei](lab5/window_size.md)
 - [Exerciții](lab5/exercises.md)
 
@@ -92,8 +92,8 @@
 - [Lectură laborator](lab6/lecture.md)
 - [Retransmisie](lab6/reliable_udp.md)
 - [Go-Back-N ARQ](lab6/go_back_n.md)
-- [Implementare fereastra glisanta](lab6/sliding_window.md)
-- [Numar de secventa](lab6/seq_num.md)
+- [Implementare fereastră glisantă](lab6/sliding_window.md)
+- [Număr de secvență](lab6/seq_num.md)
 - [Exerciții](lab6/exercises.md)
 
 # 07. Protocolul TCP. Multiplexare IO.
@@ -134,8 +134,8 @@
 - [Protocolul HTTP](lab9/http.md)
 - [Cereri HTTP](lab9/http_req.md)
 - [Cookies](lab9/cookies.md)
-- [Raspunsuri HTTP](lab9/responses.md)
-- [Sesiune si autentificare](lab9/session.md)
+- [Răspunsuri HTTP](lab9/responses.md)
+- [Sesiune și autentificare](lab9/session.md)
 - [Exerciții](lab9/exercises.md)
 
 
