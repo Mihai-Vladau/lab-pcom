@@ -15,7 +15,7 @@ destinatie.
 Veti interactiona cu doua servere:
 
   - Serverul principal scris de noi aflat la adresa
-    *34.254.242.81* pe portul *8080*
+    *54.170.241.232* pe portul *8080*
   - API-ul oferit de Openweather Map aflat la adresa *api.openweathermap.org* pe portul *80*
 
 # Exerciții
