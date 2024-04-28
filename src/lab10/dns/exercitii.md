@@ -35,7 +35,7 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>single-v4.protocoale.life&nbsp;</td>
+			<td>single-v4.protocoale.xyz&nbsp;</td>
 			<td>127.0.0.1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
@@ -45,7 +45,7 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>single-v6.protocoale.life&nbsp;</td>
+			<td>single-v6.protocoale.xyz&nbsp;</td>
 			<td>::1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
@@ -55,25 +55,53 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>single.protocoale.life&nbsp;</td>
+			<td>single.protocoale.xyz&nbsp;</td>
 			<td>127.0.0.1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>single.protocoale.life&nbsp;</td>
+			<td>single.protocoale.xyz&nbsp;</td>
 			<td>::1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td colspan="5" style="text-align:center"><strong>Spațiul dorinel.protocoale.life este delegat către un alt server de nume ce rulează la adresa potato.dfilip.xyz</strong></td>
+			<td colspan="5" style="text-align:center"><strong>Spațiul dorinel.protocoale.xyz este delegat către alte server de nume ce rulează la adresele {ns1,ns2,ns3,ns4,ns5}.he.net</strong></td>
 		</tr>
 		<tr>
 			<td>NS&nbsp;</td>
-			<td>dorinel.protocoale.life&nbsp;</td>
-			<td>potato.dfilip.xyz&nbsp;</td>
+			<td>dorinel.protocoale.xyz&nbsp;</td>
+			<td>ns1.he.net&nbsp;</td>
+			<td>300&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>NS&nbsp;</td>
+			<td>dorinel.protocoale.xyz&nbsp;</td>
+			<td>ns2.he.net&nbsp;</td>
+			<td>300&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>NS&nbsp;</td>
+			<td>dorinel.protocoale.xyz&nbsp;</td>
+			<td>ns3.he.net&nbsp;</td>
+			<td>300&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>NS&nbsp;</td>
+			<td>dorinel.protocoale.xyz&nbsp;</td>
+			<td>ns4.he.net&nbsp;</td>
+			<td>300&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>NS&nbsp;</td>
+			<td>dorinel.protocoale.xyz&nbsp;</td>
+			<td>ns5.he.net&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
@@ -82,28 +110,28 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi-v4.protocoale.life&nbsp;</td>
+			<td>multi-v4.protocoale.xyz&nbsp;</td>
 			<td>127.1.1.1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi-v4.protocoale.life&nbsp;</td>
+			<td>multi-v4.protocoale.xyz&nbsp;</td>
 			<td>127.2.2.2&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi-v4.protocoale.life&nbsp;</td>
+			<td>multi-v4.protocoale.xyz&nbsp;</td>
 			<td>127.3.3.3&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi-v4.protocoale.life&nbsp;</td>
+			<td>multi-v4.protocoale.xyz&nbsp;</td>
 			<td>127.4.4.4&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
@@ -113,28 +141,28 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi-v6.protocoale.life&nbsp;</td>
+			<td>multi-v6.protocoale.xyz&nbsp;</td>
 			<td>::1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi-v6.protocoale.life&nbsp;</td>
+			<td>multi-v6.protocoale.xyz&nbsp;</td>
 			<td>::2&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi-v6.protocoale.life&nbsp;</td>
+			<td>multi-v6.protocoale.xyz&nbsp;</td>
 			<td>::3&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi-v6.protocoale.life&nbsp;</td>
+			<td>multi-v6.protocoale.xyz&nbsp;</td>
 			<td>::4&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
@@ -144,56 +172,56 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>127.1.1.1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>127.2.2.2&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>127.3.3.3&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>127.4.4.4&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>::1&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>::2&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>::3&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
-			<td>multi.protocoale.life&nbsp;</td>
+			<td>multi.protocoale.xyz&nbsp;</td>
 			<td>::4&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
@@ -203,21 +231,21 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>CNAME&nbsp;</td>
-			<td>pc.protocoale.life&nbsp;</td>
-			<td>pcom.protocoale.life&nbsp;</td>
+			<td>pc.protocoale.xyz&nbsp;</td>
+			<td>pcom.protocoale.xyz&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>CNAME&nbsp;</td>
-			<td>pcom.protocoale.life&nbsp;</td>
-			<td>protocoale.protocoale.life&nbsp;</td>
+			<td>pcom.protocoale.xyz&nbsp;</td>
+			<td>protocoale.protocoale.xyz&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
-			<td>protocoale.protocoale.life&nbsp;</td>
+			<td>protocoale.protocoale.xyz&nbsp;</td>
 			<td>127.42.42.42&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>&nbsp;</td>
@@ -227,21 +255,21 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 		</tr>
 		<tr>
 			<td>MX&nbsp;</td>
-			<td>protocoale.life&nbsp;</td>
+			<td>protocoale.xyz&nbsp;</td>
 			<td>alt1.gmail-smtp-in.l.google.com&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>10&nbsp;</td>
 		</tr>
 		<tr>
 			<td>MX&nbsp;</td>
-			<td>protocoale.life&nbsp;</td>
+			<td>protocoale.xyz&nbsp;</td>
 			<td>alt2.gmail-smtp-in.l.google.com&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>20&nbsp;</td>
 		</tr>
 		<tr>
 			<td>MX&nbsp;</td>
-			<td>protocoale.life&nbsp;</td>
+			<td>protocoale.xyz&nbsp;</td>
 			<td>alt3.gmail-smtp-in.l.google.com&nbsp;</td>
 			<td>300&nbsp;</td>
 			<td>30&nbsp;</td>
