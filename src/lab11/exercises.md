@@ -30,8 +30,8 @@ Rulați `make` și rulați topologia (`sudo python3 topo.py`):
 comunică Alice și Bob între ei, modificați atât clientul cât și serverul astfel
 încât toate datele să fie criptate.
 Pentru ca Alice și Bob să aibă aceeași cheie, aceasta va fi generată de Alice și
-transmisă în primul mesaj către Bob. Vim folosi urmatorul API din `tea.h`. Vom
-face lucra in `client.c` si `server.c`.
+transmisă în primul mesaj către Bob. Vom folosi urmatorul API din `tea.h`. Vom
+lucra in `client.c` si `server.c`.
 
 ```c
 /* Cripteaza un mesaj cu cheia k */

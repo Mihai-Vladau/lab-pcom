@@ -15,7 +15,7 @@ hashing.
   - Alice calculează rezumatul mesajului R = H(M)\
   - Alice criptează acest rezumat cu cheia secretă obținând un cifru C = E(R, SA)\
   - Alice trimite perechea (M, C) către Bob\
-  - Bob obține cheia publică PĂ a lui Alice\
+  - Bob obține cheia publică PA a lui Alice\
   - Bob primește perechea (M, C)\
   - Bob calculează propriul rezumat R = H(M)\
   - Bob decripteaza C folosind cheia publică R0 = D(C, PA)\
