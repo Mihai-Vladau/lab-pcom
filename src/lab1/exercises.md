@@ -18,8 +18,6 @@ din textul ce apare în terminal.
 ---
 **Note**
 
-In Wireshark o sa vedeti foarte mult trafic. Urmariti sectiunea de filtering din acest [ghid](https://github.com/dvanmosselbeen/TryHackMe_writeups/blob/main/wireshark-101/README.md#basic-filtering) pentru a filtra traficul catre host-ul telehack.com.
-
 În exemplele de filtre pe care le-am văzut până acuma erau utilizate doar
 adrese IP (e.g. `ip.addr == 127.0.0.1`). Pentru a afla adresa ip a
 `telehack.com` vom folosi `host telehack.com`.
