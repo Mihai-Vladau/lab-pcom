@@ -4,7 +4,7 @@
 
 **1\.** Vrem să ne pregătim pentru a trimite date în format binar
     peste un mediu de transmisie. În fișierul de
-    [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/blob/master/lab1/ex3.txt)
+    [aici](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/blob/master/lab1/ex1.bin)
     avem un array de structuri de tipul `Packet` în format binar.  Realizați un
     program în C/C++ care să citească array-ul cu elemente de tip `Packet` din
     acest fișier și să afișeze conținutul din payload al fiecărei intrări.
