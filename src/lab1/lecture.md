@@ -13,3 +13,4 @@ Materiale video opționale:
     Kleinrock](https://www.youtube.com/watch?v=vuiBTJZfeo8&t=)
   - [UCLA's Leonard Kleinrock displays Internet's first
     router.](https://www.youtube.com/watch?v=yU9oMOcRsuE)
+  - [Wireshark 101: A Beginner's Guide to Network Traffic Analysis](https://www.youtube.com/watch?v=5nS_2zA-kDw)
