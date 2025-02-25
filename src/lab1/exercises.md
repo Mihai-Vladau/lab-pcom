@@ -2,7 +2,7 @@
 
 -----
 
-**1\.** Vom folosi `telnet -6 telehack.com` pentru a ne conecta
+**1\.** Vom folosi `telnet -4 telehack.com` pentru a ne conecta
 la un **server TCP**. Telnet este un protocol peste TCP care 
 permite unui utilizator să se conecteze și să controleze de la
 distanță un terminal virtual.
@@ -24,7 +24,7 @@ adrese IP (e.g. `ip.addr == 127.0.0.1`). Pentru a afla adresa ip a
 
 > Daca nu aveti utilitarul host, il puteti instala folosind `apt install dnsutils`
 
-Tip: De la ce vine acel -6 in comanda de telnet?
+Tip: De la ce vine acel -4 in comanda de telnet?
 Tip: ipv6.addr
 
 ---
