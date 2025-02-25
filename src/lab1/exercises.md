@@ -25,13 +25,13 @@ adrese IP (e.g. `ip.addr == 127.0.0.1`). Pentru a afla adresa ip a
 > Daca nu aveti utilitarul host, il puteti instala folosind `apt install dnsutils`
 
 Tip: De la ce vine acel -4 in comanda de telnet?
-Tip: ipv6.addr
+Tip: ip.addr vs ipv6.addr
 
 ---
 
 **3\.** Pornind de la laboratorul de [Comunicare Inter-proces (IPC) din cursul de SO](https://cs-pub-ro.github.io/operating-systems/IO/lab10#client-server-udp), vom scrie un server si un client care comunica peste protocolul UDP. Clientul va trimite mesajul `Hello World`, iar server-ul il va afisa la `stdout`. Pentru a observa comunicarea dintre cele două componente, vom folosi Wireshark pentru a captura și analiza pachetul UDP transmis.
 
-> Codul sursă de referință de la SO poate fi găsit [aici](https://github.com/cs-pub-ro/operating-systems/blob/main/chapters/io/ipc/drills/tasks/network-socket/solution/src/udp_socket.c).
+> De [aici](code/udp_socket.c) puteți descărca soluția exercițiului cu UDP din laboratorul de la SO ca un singur fișier sursă.
 
 > Tip: Codul de la SO trimite pachetul către propriul nostru calculator, mai exact localhost, 127.0.0.1. Din Wireshark, dacă avem selectată interfața de WiFi nu vom putea vedea aceste pachete, ele nefiind trimise de sistemul de operare către placa de rețea. Va trebui să facem capture pe interfața loopback sau any.
 
