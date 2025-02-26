@@ -33,6 +33,8 @@ Tip: ipv6.addr
 
 > Codul sursă de referință de la SO poate fi găsit [aici](https://github.com/cs-pub-ro/operating-systems/blob/main/chapters/io/ipc/drills/tasks/network-socket/solution/src/udp_socket.c).
 
+> Tip: Codul de la SO trimite pachetul către propriul nostru calculator, mai exact localhost, 127.0.0.1. Din Wireshark, dacă avem selectată interfața de WiFi nu vom putea vedea aceste pachete, ele nefiind trimise de sistemul de operare către placa de rețea. Va trebui să facem capture pe interfața loopback sau any.
+
 **4\.**  Pentru a ne obișnui cu programarea low level, scrieți un utilitar
 similar cu `cat` în C/C++. Acesta trebuie să afișeze conținutul unui fișier,
 linie cu linie, la `stdout`. Vom folosi API-ul direct peste file
