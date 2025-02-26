@@ -37,7 +37,7 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>A&nbsp;</td>
 			<td>single-v4.protocoale.space&nbsp;</td>
 			<td>127.0.0.1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -47,7 +47,7 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>AAAA&nbsp;</td>
 			<td>single-v6.protocoale.space&nbsp;</td>
 			<td>::1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -57,14 +57,14 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>A&nbsp;</td>
 			<td>single.protocoale.space&nbsp;</td>
 			<td>127.0.0.1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>single.protocoale.space&nbsp;</td>
 			<td>::1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -74,35 +74,35 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>NS&nbsp;</td>
 			<td>dorinel.protocoale.space&nbsp;</td>
 			<td>ns1.he.net&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>NS&nbsp;</td>
 			<td>dorinel.protocoale.space&nbsp;</td>
 			<td>ns2.he.net&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>NS&nbsp;</td>
 			<td>dorinel.protocoale.space&nbsp;</td>
 			<td>ns3.he.net&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>NS&nbsp;</td>
 			<td>dorinel.protocoale.space&nbsp;</td>
 			<td>ns4.he.net&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>NS&nbsp;</td>
 			<td>dorinel.protocoale.space&nbsp;</td>
 			<td>ns5.he.net&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -112,28 +112,28 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>A&nbsp;</td>
 			<td>multi-v4.protocoale.space&nbsp;</td>
 			<td>127.1.1.1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>multi-v4.protocoale.space&nbsp;</td>
 			<td>127.2.2.2&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>multi-v4.protocoale.space&nbsp;</td>
 			<td>127.3.3.3&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>multi-v4.protocoale.space&nbsp;</td>
 			<td>127.4.4.4&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -143,28 +143,28 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>AAAA&nbsp;</td>
 			<td>multi-v6.protocoale.space&nbsp;</td>
 			<td>::1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi-v6.protocoale.space&nbsp;</td>
 			<td>::2&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi-v6.protocoale.space&nbsp;</td>
 			<td>::3&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi-v6.protocoale.space&nbsp;</td>
 			<td>::4&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -174,56 +174,56 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>A&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>127.1.1.1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>127.2.2.2&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>127.3.3.3&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>127.4.4.4&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>::1&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>::2&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>::3&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>AAAA&nbsp;</td>
 			<td>multi.protocoale.space&nbsp;</td>
 			<td>::4&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -233,21 +233,21 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>CNAME&nbsp;</td>
 			<td>pc.protocoale.space&nbsp;</td>
 			<td>pcom.protocoale.space&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>CNAME&nbsp;</td>
 			<td>pcom.protocoale.space&nbsp;</td>
 			<td>protocoale.protocoale.space&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>A&nbsp;</td>
 			<td>protocoale.protocoale.space&nbsp;</td>
 			<td>127.42.42.42&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
@@ -257,21 +257,21 @@ Testați-va programul comparând rezultatele cu cele oferite de **nslookup** sau
 			<td>MX&nbsp;</td>
 			<td>protocoale.space&nbsp;</td>
 			<td>alt1.gmail-smtp-in.l.google.com&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>10&nbsp;</td>
 		</tr>
 		<tr>
 			<td>MX&nbsp;</td>
 			<td>protocoale.space&nbsp;</td>
 			<td>alt2.gmail-smtp-in.l.google.com&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>20&nbsp;</td>
 		</tr>
 		<tr>
 			<td>MX&nbsp;</td>
 			<td>protocoale.space&nbsp;</td>
 			<td>alt3.gmail-smtp-in.l.google.com&nbsp;</td>
-			<td>300&nbsp;</td>
+			<td>600&nbsp;</td>
 			<td>30&nbsp;</td>
 		</tr>
 		<tr>
