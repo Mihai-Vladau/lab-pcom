@@ -36,5 +36,6 @@ Tip: ip.addr vs ipv6.addr
 > Tip: Codul de la SO trimite pachetul către propriul nostru calculator, mai exact localhost, 127.0.0.1. Din Wireshark, dacă avem selectată interfața de WiFi nu vom putea vedea aceste pachete, ele nefiind trimise de sistemul de operare către placa de rețea. Va trebui să facem capture pe interfața loopback sau any.
 
 **4\.**  Pentru exersa programarea apeluri low level (apeluri de sistem), scrieți un utilitar
-similar cu `cat` în C/C++. Acesta trebuie să afișeze conținutul unui fișier primit ca parametru,
-linie cu linie, la `stdout`, folosind API-ul direct peste file descriptors (e.g. read, open).
+similar cu `cat` în C/C++. Acesta trebuie să afișeze conținutul unui fișier primit ca parametru la `stdout`, folosind API-ul direct peste file descriptors (e.g. read, open).
+
+> Programul trebuie să funcționeze și pentru fișiere mai mari decât buffer-ul în care faceți citirea. Acordați atenție verificării valorilor întoarse de către apelurile de sistem.
