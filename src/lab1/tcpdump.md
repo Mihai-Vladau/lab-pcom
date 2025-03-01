@@ -30,7 +30,7 @@ tcpdump permite utilizarea filtrelor precum:
 # Afișează doar pachete ce au ca IP sursă sau destinație 8.8.8.8
 tcpdump host 8.8.8.8
 # Afișează doar pachete ce au ca port destinație 80
-tcpdump src port 80
+tcpdump dst port 80
 ```
 
 Tcpdump poate salva traficul interceptat într-un fișier `.pcap` ce poate fi deschis cu Wireshark.
