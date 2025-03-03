@@ -4,6 +4,8 @@ Pentru a importa mașina pentru procesoare ARM/Apple Silicon în cadrul VMware F
 
 1. Instalați [VMware Fusion](https://blogs.vmware.com/teamfusion/2024/05/fusion-pro-now-available-free-for-personal-use.html);
 
+> Descărcarea în scop necomercial a VMware Fusion se poate face [de la această adresă](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion&freeDownloads=true).
+
 2. Descărcați mașina virtuală și dezarhivați fișierele sale în folderul dedicat mașinilor virtuale (într-un subfolder cu extensia `.vmwarevm`):
 
 ```sh
