@@ -27,6 +27,6 @@ Tabelul de mai jos prezinta mai multe metrici pentru link-uri existente.
 
 | Tip Link            | Bandwidth | One-Way Distance | Delay   | Bandwidth x Delay (BDP) |
 |---------------------|-----------|------------------|---------|-------------------------|
-| Wireless LAN        | 54 Mbps   | 50 m             | 0.15 us | 18 bits                 |
-| Satellite           | 1 Gbps    | 35000 km         | 115 ms  | 230 Mb                  |
+| Wireless LAN        | 54 Mbps   | 50 m             | 0.33 us | 18 bits                 |
+| Satellite           | 1 Gbps    | 35000 km         | 230 ms  | 230 Mb                  |
 | Cross-country fiber | 10 Gbps   | 4000 km          | 40 ms   | 400 Mb                  |
