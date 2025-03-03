@@ -186,3 +186,7 @@
   - [Implementare](lab12/handshake_exercise.md)
 - [Certificate](lab12/create_certificate.md)
 - [Server HTTPS](lab12/tls_server.md)
+
+#  Tutoriale
+----
+- [Import VM ARM în VMware Fusion](tutorials/pcomvmarm.md)
