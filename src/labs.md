@@ -26,7 +26,7 @@ O mașină virtuală echipată cu toate uneltele necesare pe parcursul semestrul
 
 > Instrucțiuni pentru import-ul ei în __VirtualBox__ puteți găsi [aici](https://ocw.cs.pub.ro/courses/so/info/mv).
 
-- Mașina virtuală pentru **Intel/AMD (x86_64)** vine preinstalată cu tool-uri de guest tools soluțiile de virtualizare ale __VMware__. 
+- Mașina virtuală pentru **ARM/Apple Silicon** vine preinstalată cu tool-uri de guest tools soluțiile de virtualizare ale __VMware__. 
 
 Aceasta a fost testată pe computere Apple/MacOS, folosind VMware Fusion, dar ar trebui să funcționeze și pe alte platforme cu procesoare ARM, folosind VMware Workstation.
 
