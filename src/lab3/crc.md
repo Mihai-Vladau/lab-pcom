@@ -1,17 +1,23 @@
 ### Cyclic Redundancy Codes (CRCs)
 
-Dacă reprezentăm datele transmise ca pe un număr, atunci restul împărțirii este valoarea pe care o putem introduce în header, iar receptorul poate verifica dacă datele primite au același rest.
+Putem reprezenta datele transmise ca pe un număr, care trebuie
+împărțit la o valoare fixă, prestabilită.
+Restul împărțirii este valoarea pe care o putem introduce în header,
+iar receptorul poate verifica dacă datele primite, împărțite la
+valoarea convenită, dau același rest.
 
 ```
 De exemplu, atât transmițătorul cât și receptorul sunt de acord să folosească
-13131 că și împărțitor.
-REST = 123131(PAYLOAD) % 13131 = 200
+13131 ca și împărțitor.
+Transmițătorul dorește să trimită datele "123131"
+
+REST = 123131 % 13131 = 200
 
 |DELIM|PAYLOAD|REST|DELIM|
 
 ```
 
-În practică, nu folosim numere ci polinoame, printre altele fiind mult mai ușor de lucrat cu ele (nu o să avem carry). **Cyclic Redundancy Codes (CRC) reprezintă restul
+În practică, nu folosim numere, ci polinoame, printre altele fiind mult mai ușor de lucrat cu ele (nu o să avem carry). **Cyclic Redundancy Codes (CRC) reprezintă restul
 împărțirii polinomiale modulo 2 a datelor pe care vrem să le trimitem**. 
 Putem vedea payload-ul ca și reprezentarea unui polinom.
 ```
@@ -25,15 +31,14 @@ Cu reprezentarea matematică
 
 De ce modulo 2 (inelul claselor de resturi modulo 2)? Deoarce vrem ca
 indicii în urma calculelor să fie 1 sau 0, altfel, atunci când facem împărțirea,
-am ajunge la valori reale, iar noi, putem folosi doar valori binare.
+am ajunge la valori reale, iar noi putem folosi doar valori binare.
 
-Pentru optimizări, operațiile în
+Operațiile în
 acest inel sunt echivalente cu XOR (e.g. 1 + 1 = 0).  În funcție de polinomul la
 care o să ne raportăm, avem diferite implementări de CRC.
 [Aici](https://en.wikipedia.org/wiki/Cyclic_redundancy_check#Polynomial_representations_of_cyclic_redundancy_checks)
 gășiți mai multe exemple de polinoame si la ce sunt folosite. CRC 32 folosește
 următorul polinom:
-
 
 \\( x^{32} + x^{26} + x^{23} + x^{22} + x^{16} + x^{12} + x^{11} + x^{10} + x^{8} + x^{7} + x^{5} + x^{4} + x^{2} + x + 1 \\)
 
@@ -46,17 +51,17 @@ Cum avem doar 32 de biți, nu ne interesează indicele lui x^32. Polinomul a fos
 
 Pentru string-ul `"123456789"`, valoarea CRC32 este `0xCBF43926`.
 
-Un exemplu de imartire de polinoame modulo 2 este acesta:
+Un exemplu de împărțire de polinoame modulo 2 este acesta:
 
 ```
 10011 ) 11010110110000 = Bits of payload
 =Poly   10011,,.,,....
         -----,,.,,....
-         10011,.,,....  (operatia de xor cand primul bit e 1)
+         10011,.,,....  (operația de xor cand primul bit e 1)
          10011,.,,....
          -----,.,,....
-          00001.,,....  (cand primul bit e zero, doar face un shift stanga
-          00000.,,....   pentru a lua urmatorul indice de exponent)
+          00001.,,....  (când primul bit e zero, doar face un shift stânga
+          00000.,,....   pentru a lua următorul indice de exponent)
           -----.,,....
            00010,,....
            00000,,....
