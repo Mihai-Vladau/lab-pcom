@@ -24,10 +24,15 @@ căsuțelor fiind goale; jucătorul trebuie să pornească de la aceste indicii
 inițiale și să descopere _soluția unică_.
 
 Faptul că putem șterge multe cifre dintr-un careu complet pentru a obține un
-puzzle cu soluție unică, înseamnă că avem de-a face cu un nivel ridicat de
+puzzle cu soluție unică înseamnă că avem de-a face cu un nivel ridicat de
 redundanță.
-Dacă un emițător ar dicta un careu anume prin telefon, dar unele dintre cife ar
+Dacă un emițător ar dicta un careu anume prin telefon, dar unele cifre ar
 fi inaudibile, am putea totuși să obținem careul inițial.
+
+Contrastați asta cu un careu de 81 de cifre arbitrare, fără nicio
+restricție -- complet fără redundanță.
+Dacă un emițător ar dicta un astfel de careu prin telefon, orice cifră
+inaudibilă ar fi pierdută.
 
 > Evident, nu putem elimina oricâte cifre și să păstrăm unicitatea soluției.
 > [Este nevoie de minim 17 cifre pentru a avea soluție
