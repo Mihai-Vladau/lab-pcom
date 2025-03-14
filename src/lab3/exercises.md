@@ -35,7 +35,7 @@ de corupere a pachetelor.
 ---
 
 > Daca primiti stack smash inseamna ca ati facut payload-ul prea mare. El al trebui sa fie
-maxim 1500 - `sizeof(header)`
+maxim [MAX_LEN](https://gitlab.cs.pub.ro/pcom/pcom-laboratoare-public/-/blob/master/common/link_emulator/lib.h?ref_type=heads#L7) - `sizeof(header)`
 
 **2\.** Vom modifica implementarea precedentă pentru a folosi **CRC 32** în
 loc de checksum. 
