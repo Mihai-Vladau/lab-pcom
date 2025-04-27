@@ -15,7 +15,7 @@ destinatie.
 Veti interactiona cu doua servere:
 
   - Serverul principal scris de noi aflat la adresa
-    *54.170.241.232* pe portul *8080*
+    *54.217.160.10* pe portul *8080*
   - API-ul oferit de Openweather Map aflat la adresa *api.openweathermap.org* pe portul *80*
 
 # Exerciții
@@ -81,7 +81,7 @@ Mai multe informații despre funcționarea API-ului puteți găsi [aici](https:/
 ---
 
 6\. Cu date obținute la punctul precedent, implementați o cerere de tip
-**POST** la serverul 54.170.241.232, calea `/api/v1/weather/{latitudine}/{longitudine}` (ex. `/api/v1/weather/44.7398/22.2767`) pentru verificare. 
+**POST** la serverul `54.217.160.10`, tot portul `8080`, calea `/api/v1/weather/{latitudine}/{longitudine}` (ex. `/api/v1/weather/44.7398/22.2767`) pentru verificare. 
 
 Pentru acest task, pentru identificarea mai facilă a începutului payload-ului, puteți să țineți cont de faptul că datele servite de
 serverul *Openweather Map* încep cu o acoladă (`{`), fiind un obiect în formatul JSON și nu vor apărea alte acolade în antetul răspunsului. Desigur, nu este obligatoriu să vă folosiți de asta, parsarea răspunsului HTTP fiind o alternativă cel puțin la fel de bună.
