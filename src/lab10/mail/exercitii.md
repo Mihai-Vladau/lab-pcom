@@ -15,6 +15,14 @@ acestui utiliar pe portul 25 se face astfel:
     sudo python -m smtpd -n -c DebuggingServer 127.0.0.1:25
 
 
+Începând cu Python 3.12 modulul smtpd a fost eliminat, motiv pentru care (dacă rulați cu comanda de mai sus), veți primi eroarea `No module named smtpd`.
+Din acest motiv, pentru Python >=3.12 vom instala `aiostmtpd` și vom rula ca mai jos:
+
+```shell
+pip install aiostmtpd
+python3 -m aiosmtpd -l 127.0.0.1:25
+```
+
 **Atenție!** Pentru a putea rula serverul *smtpd* pe un
 port mai mic de 1024, trebuie să aveți drepturi de *root*, deci vom rula cu **sudo**.
 
