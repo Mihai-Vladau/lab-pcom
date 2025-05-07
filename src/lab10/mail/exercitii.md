@@ -19,7 +19,7 @@ acestui utiliar pe portul 25 se face astfel:
 Din acest motiv, pentru Python >=3.12 vom instala `aiostmtpd` și vom rula ca mai jos:
 
 ```shell
-pip install aiostmtpd
+pip install aiosmtpd
 python3 -m aiosmtpd -l 127.0.0.1:25
 ```
 
