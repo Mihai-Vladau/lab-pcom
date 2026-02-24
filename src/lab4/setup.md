@@ -7,7 +7,6 @@ de kernel, switch și cod de aplicații.
 ```bash
 sudo apt update
 sudo apt install mininet openvswitch-testcontroller tshark python3-click python3-scapy xterm python3-pip
-sudo pip3 install mininet
 ```
 
 După ce am instalat Mininet, vom folosi următoarea comandă pentru a crește
@@ -18,7 +17,12 @@ echo "xterm*font: *-fixed-*-*-*-18-*" >> ~/.Xresources
 xrdb -merge ~/.Xresources
 ```
 
-Când o să rulăm simularea, e posibil să întâlniți următoarea eroare:
+Pentru a testa ca totul a fost instalat, vom rula:
+```bash
+sudo mn
+```
+
+> Când o să rulăm simularea, e posibil să întâlniți următoarea eroare:
 `Exception: Please shut down the controller which is running on port 6653:`.
 Pentru a rezolva problema, va trebui să rulați `pkill ovs-test`.
 
