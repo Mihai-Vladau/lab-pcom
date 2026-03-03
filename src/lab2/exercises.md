@@ -73,7 +73,7 @@ struct __attribute__((packed)) Frame {
 
 > În simulatorul nostru avem o conexiune PPP, la acest exercițiu doar vom verifica
 în receiver câmpul destinație. Protocolul Point-to-Point Protocol face ceva
-similar, are în header un câmp address ce nu este folosit :).
+similar, are în header un câmp address ce nu este folosit :). Putem pune orice identificator in header.
 
 **Optional.** Vom rula implementarea protoclului nostru cu o alta persoana din sala. Mai exact,
 cineva va juca rolul receiver-ul si va modifica macro-ul `HOST` in `0.0.0.0`. De asemenea,
