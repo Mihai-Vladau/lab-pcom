@@ -41,3 +41,9 @@ Imaginea de VM oferită este obținută folosind un proces automatizat (folosind
 Puteți consulta codul sursă de [aici](https://gitlab.cs.pub.ro/pcom/pcom-vm) dacă doriți să aflați cum este generată sau care sunt particularitățile ei.
 
 ---
+
+## Orarul activităților de curs și laborator
+
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTAkUYpael7wxc8h5PHFYT06OZ7KtodFWmzbLyILNQh8EcJfZVflpdq8X7FqwIzpiTabqTUORMN5CKF/pubhtml?widget=true&amp;headers=false" style="width: 100%; height: 600px; border: none;"></iframe>
+
+**Înainte de a considera orarul de mai sus, vă rugăm să vă asigurați că este cel din anul universitar curent și că nu există o versiune mai nouă pe [site-ul oficial cu orare](https://acs.pub.ro/educatie/lista-orare/listare/?q=orare_sem2).**
