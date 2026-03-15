@@ -45,7 +45,7 @@ struct iphdr {
     uint32_t   daddr;    // the destination of the packet
 };
 ```
-Observăm că o adresa IP precum `10.30.4.2` poate fi reprezentată în memorie ca
+Observăm că o adresă IP precum `10.30.4.2` poate fi reprezentată în memorie ca
 un integer pe 32 de biți, `uint32_t`.
 
 Câmpul `checksum` este complementul față de 1 al sumei tuturor cuvintelor de 16
@@ -67,18 +67,18 @@ HC' = ~(C + (-m) + m') = HC + (m - m') = HC + m + ~m'
         mesaj
 ```
 
-Cum header-ul IP o sa aiba mereu un camp diferit de zero, iar checksumul este complementul sumei,
-valoarea checksumului nu o sa ajunga niciodata -0 (0xFFFF). Astfel, formula precedenta
-poate ajunge sa returneze -0 cand ar trebui sa fie +0 (0x0000). Pentru a rezolva aceasta problema
-vom face urmatoarea modificare:
+Cum header-ul IP o să aibă mereu un câmp diferit de zero, iar checksumul este complementul sumei,
+valoarea checksumului nu o să ajungă niciodată -0 (0xFFFF). Astfel, formula precedentă
+poate ajunge să returneze -0 când ar trebui sa fie +0 (0x0000). Pentru a rezolva această problemă
+vom face următoarea modificare:
 ```
 HC' = ~(C + (-m) + m')
      = ~(~HC + ~m + m')
 ```
 
-Avem astfel formula finala:
+Avem astfel formula finală:
 ```c
 new_checksum = ~(~old_check +  ~((uint16_t)old_ttl) + (uint16_t)ip_hdr->ttl) - 1;
 ```
 
-Acel `-1` de la final apare pentru a evita translatia din network order in host order pentru valorile de ttl pe 16 biti.
+Acel `-1` de la final apare pentru a evita translația din network order în host order pentru valorile de ttl pe 16 biți.
