@@ -138,7 +138,7 @@ int main() {
 	socklen_t len = sizeof(cliaddr); 
 
 	n = recvfrom(sockfd, (char *)buffer, MAXLINE, 
-				MSG_WAITALL, (struct sockaddr *) &cliaddr, 
+				0, (struct sockaddr *) &cliaddr, 
 				&len); 
 	buffer[n] = '\0';
 	printf("Client : %s\n", buffer); 
