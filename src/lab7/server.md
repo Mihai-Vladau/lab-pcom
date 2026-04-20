@@ -55,7 +55,13 @@ int main(void)
     printf("[SERV] Client connected at IP: %s and port: %i\n", 
             inet_ntoa(client_addr.sin_addr), ntohs(client_addr.sin_port));
     
-    /* Receive message from clients. Note that we use client_sock, not socket_desc */
+    /* Receive message from clients. Note that we use client_sock, not socket_desc 
+       Warning! Such usage does not guarantee that the message was received in full.
+       Also, two smaller messages might be (partly) received by the same recv() call.
+    
+       MSG_WAITALL might me a solution for fixed size messages (in this example, they are not), 
+       but it is blocking and bad things might happen due to a malicious or slow client.
+    */
     if (recv(client_sock, client_message, sizeof(client_message), 0) < 0){
         printf("[SERV] Couldn't receive\n");
         return -1;

@@ -55,7 +55,13 @@ int main(void)
         return -1;
     }
     
-    /* Receive the response from server */
+    /* Receive the response from server.
+       Warning! Such usage does not guarantee that the message was received in full.
+       Also, two smaller messages might be (partly) received by the same recv() call.
+    
+       MSG_WAITALL might me a solution for fixed size messages (in this example, they are not), 
+       but it is blocking and bad things might happen due to a malicious or slow client.
+    */
     if(recv(socket_desc, server_message, sizeof(server_message), 0) < 0){
         printf("[CLIENT] Error while receiving server's msg\n");
         return -1;

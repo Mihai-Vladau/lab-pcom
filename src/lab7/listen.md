@@ -12,7 +12,9 @@ Setarea unui socket pentru a fi pasiv se face prin intermediul funcției nebloca
 
 int listen(int sockfd, int backlog);
 
-/* Usage example: After calling bind in the server, we listen at most 5 connections */
+/* Usage example: After calling bind in the server, 
+we create a queue for most 5 connections. 
+More than 5 connections might be accepted, but not waiting for connection at the same time. */
 if ((listen(sockfd, 5)) != 0) {
   printf("Listen failed...\n");
   exit(0);
